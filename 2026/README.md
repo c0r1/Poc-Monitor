@@ -13343,6 +13343,7 @@
 - [YoussefMami/CVE2026_21509](https://github.com/YoussefMami/CVE2026_21509)	<img alt="forks" src="https://img.shields.io/github/forks/YoussefMami/CVE2026_21509">	<img alt="stars" src="https://img.shields.io/github/stars/YoussefMami/CVE2026_21509">
 - [razureink/cve-2026-21509-office_security_bypass_reproduction](https://github.com/razureink/cve-2026-21509-office_security_bypass_reproduction)	<img alt="forks" src="https://img.shields.io/github/forks/razureink/cve-2026-21509-office_security_bypass_reproduction">	<img alt="stars" src="https://img.shields.io/github/stars/razureink/cve-2026-21509-office_security_bypass_reproduction">
 - [maxprog-svg/CVE-2026-21509](https://github.com/maxprog-svg/CVE-2026-21509)	<img alt="forks" src="https://img.shields.io/github/forks/maxprog-svg/CVE-2026-21509">	<img alt="stars" src="https://img.shields.io/github/stars/maxprog-svg/CVE-2026-21509">
+- [debugactiveprocess/MaldocTrace](https://github.com/debugactiveprocess/MaldocTrace)	<img alt="forks" src="https://img.shields.io/github/forks/debugactiveprocess/MaldocTrace">	<img alt="stars" src="https://img.shields.io/github/stars/debugactiveprocess/MaldocTrace">
 
 ---
 ## CVE-2026-21508 ()
@@ -14165,6 +14166,7 @@
 ## CVE-2026-18322 ()
 > 
 - [im0xfay/CVE-2026-18322](https://github.com/im0xfay/CVE-2026-18322)	<img alt="forks" src="https://img.shields.io/github/forks/im0xfay/CVE-2026-18322">	<img alt="stars" src="https://img.shields.io/github/stars/im0xfay/CVE-2026-18322">
+- [I3IT/CVE-2026-18322](https://github.com/I3IT/CVE-2026-18322)	<img alt="forks" src="https://img.shields.io/github/forks/I3IT/CVE-2026-18322">	<img alt="stars" src="https://img.shields.io/github/stars/I3IT/CVE-2026-18322">
 
 ---
 ## CVE-2026-18315 ()
@@ -14698,6 +14700,11 @@
 ## CVE-2026-137974 ()
 > 
 - [D7EAD/CVE-2026-137974](https://github.com/D7EAD/CVE-2026-137974)	<img alt="forks" src="https://img.shields.io/github/forks/D7EAD/CVE-2026-137974">	<img alt="stars" src="https://img.shields.io/github/stars/D7EAD/CVE-2026-137974">
+
+---
+## CVE-2026-137907 ()
+> 
+- [googlesky/CVE-2026-137907](https://github.com/googlesky/CVE-2026-137907)	<img alt="forks" src="https://img.shields.io/github/forks/googlesky/CVE-2026-137907">	<img alt="stars" src="https://img.shields.io/github/stars/googlesky/CVE-2026-137907">
 
 ---
 ## CVE-2026-13768 ()
@@ -15342,6 +15349,11 @@
 ## CVE-2026-133430 ()
 > 
 - [LLCForge/CVE-2026-133430](https://github.com/LLCForge/CVE-2026-133430)	<img alt="forks" src="https://img.shields.io/github/forks/LLCForge/CVE-2026-133430">	<img alt="stars" src="https://img.shields.io/github/stars/LLCForge/CVE-2026-133430">
+
+---
+## CVE-2026-133336 ()
+> 
+- [Rayaauy/CVE-2026-133336](https://github.com/Rayaauy/CVE-2026-133336)	<img alt="forks" src="https://img.shields.io/github/forks/Rayaauy/CVE-2026-133336">	<img alt="stars" src="https://img.shields.io/github/stars/Rayaauy/CVE-2026-133336">
 
 ---
 ## CVE-2026-133325 ()
@@ -17748,6 +17760,7 @@
 - [OrnisLab/2shell-advisories](https://github.com/OrnisLab/2shell-advisories)	<img alt="forks" src="https://img.shields.io/github/forks/OrnisLab/2shell-advisories">	<img alt="stars" src="https://img.shields.io/github/stars/OrnisLab/2shell-advisories">
 - [jianghang8421/fix-cve-2026-111497](https://github.com/jianghang8421/fix-cve-2026-111497)	<img alt="forks" src="https://img.shields.io/github/forks/jianghang8421/fix-cve-2026-111497">	<img alt="stars" src="https://img.shields.io/github/stars/jianghang8421/fix-cve-2026-111497">
 - [eduxcode/node2shell-lab](https://github.com/eduxcode/node2shell-lab)	<img alt="forks" src="https://img.shields.io/github/forks/eduxcode/node2shell-lab">	<img alt="stars" src="https://img.shields.io/github/stars/eduxcode/node2shell-lab">
+- [Tenrion618/brscan](https://github.com/Tenrion618/brscan)	<img alt="forks" src="https://img.shields.io/github/forks/Tenrion618/brscan">	<img alt="stars" src="https://img.shields.io/github/stars/Tenrion618/brscan">
 
 ---
 ## CVE-2026-111444 ()
