@@ -2782,6 +2782,7 @@
 - [xlondra/CVE-2021-41773](https://github.com/xlondra/CVE-2021-41773)	<img alt="forks" src="https://img.shields.io/github/forks/xlondra/CVE-2021-41773">	<img alt="stars" src="https://img.shields.io/github/stars/xlondra/CVE-2021-41773">
 - [YunesMa/CVE-2021-41773](https://github.com/YunesMa/CVE-2021-41773)	<img alt="forks" src="https://img.shields.io/github/forks/YunesMa/CVE-2021-41773">	<img alt="stars" src="https://img.shields.io/github/stars/YunesMa/CVE-2021-41773">
 - [TheoCerveraLede/auditoria-ciberseguridad-ypf](https://github.com/TheoCerveraLede/auditoria-ciberseguridad-ypf)	<img alt="forks" src="https://img.shields.io/github/forks/TheoCerveraLede/auditoria-ciberseguridad-ypf">	<img alt="stars" src="https://img.shields.io/github/stars/TheoCerveraLede/auditoria-ciberseguridad-ypf">
+- [Axe1592-code/CVE-2021-41773](https://github.com/Axe1592-code/CVE-2021-41773)	<img alt="forks" src="https://img.shields.io/github/forks/Axe1592-code/CVE-2021-41773">	<img alt="stars" src="https://img.shields.io/github/stars/Axe1592-code/CVE-2021-41773">
 
 ---
 ## CVE-2021-41771 (2021-11-08T06:15:00)
