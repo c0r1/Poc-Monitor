@@ -2780,6 +2780,8 @@
 - [twq0316/work1-secure-rest-api](https://github.com/twq0316/work1-secure-rest-api)	<img alt="forks" src="https://img.shields.io/github/forks/twq0316/work1-secure-rest-api">	<img alt="stars" src="https://img.shields.io/github/stars/twq0316/work1-secure-rest-api">
 - [itsDav804/CVE-2021-41773](https://github.com/itsDav804/CVE-2021-41773)	<img alt="forks" src="https://img.shields.io/github/forks/itsDav804/CVE-2021-41773">	<img alt="stars" src="https://img.shields.io/github/stars/itsDav804/CVE-2021-41773">
 - [xlondra/CVE-2021-41773](https://github.com/xlondra/CVE-2021-41773)	<img alt="forks" src="https://img.shields.io/github/forks/xlondra/CVE-2021-41773">	<img alt="stars" src="https://img.shields.io/github/stars/xlondra/CVE-2021-41773">
+- [YunesMa/CVE-2021-41773](https://github.com/YunesMa/CVE-2021-41773)	<img alt="forks" src="https://img.shields.io/github/forks/YunesMa/CVE-2021-41773">	<img alt="stars" src="https://img.shields.io/github/stars/YunesMa/CVE-2021-41773">
+- [TheoCerveraLede/auditoria-ciberseguridad-ypf](https://github.com/TheoCerveraLede/auditoria-ciberseguridad-ypf)	<img alt="forks" src="https://img.shields.io/github/forks/TheoCerveraLede/auditoria-ciberseguridad-ypf">	<img alt="stars" src="https://img.shields.io/github/stars/TheoCerveraLede/auditoria-ciberseguridad-ypf">
 
 ---
 ## CVE-2021-41771 (2021-11-08T06:15:00)

@@ -1258,6 +1258,7 @@
 > 
 - [songzzzz/CVE-2026-8933](https://github.com/songzzzz/CVE-2026-8933)	<img alt="forks" src="https://img.shields.io/github/forks/songzzzz/CVE-2026-8933">	<img alt="stars" src="https://img.shields.io/github/stars/songzzzz/CVE-2026-8933">
 - [yifengchen-cc/CVE-2026-8933](https://github.com/yifengchen-cc/CVE-2026-8933)	<img alt="forks" src="https://img.shields.io/github/forks/yifengchen-cc/CVE-2026-8933">	<img alt="stars" src="https://img.shields.io/github/stars/yifengchen-cc/CVE-2026-8933">
+- [d4ytox/CVE-2026-8933](https://github.com/d4ytox/CVE-2026-8933)	<img alt="forks" src="https://img.shields.io/github/forks/d4ytox/CVE-2026-8933">	<img alt="stars" src="https://img.shields.io/github/stars/d4ytox/CVE-2026-8933">
 
 ---
 ## CVE-2026-89324 ()
@@ -16892,6 +16893,11 @@
 - [Toddoward/chromium-audit](https://github.com/Toddoward/chromium-audit)	<img alt="forks" src="https://img.shields.io/github/forks/Toddoward/chromium-audit">	<img alt="stars" src="https://img.shields.io/github/stars/Toddoward/chromium-audit">
 
 ---
+## CVE-2026-11824 ()
+> 
+- [googlesky/CVE-2026-11824](https://github.com/googlesky/CVE-2026-11824)	<img alt="forks" src="https://img.shields.io/github/forks/googlesky/CVE-2026-11824">	<img alt="stars" src="https://img.shields.io/github/stars/googlesky/CVE-2026-11824">
+
+---
 ## CVE-2026-118238 ()
 > 
 - [Cushz/CVE-2026-118238](https://github.com/Cushz/CVE-2026-118238)	<img alt="forks" src="https://img.shields.io/github/forks/Cushz/CVE-2026-118238">	<img alt="stars" src="https://img.shields.io/github/stars/Cushz/CVE-2026-118238">
@@ -17791,6 +17797,11 @@
 ## CVE-2026-11119 ()
 > 
 - [George0Papasotiriou/CVE-2026-11119-Padding-Oracle-Attack-on-CBC-Mode-Encryption](https://github.com/George0Papasotiriou/CVE-2026-11119-Padding-Oracle-Attack-on-CBC-Mode-Encryption)	<img alt="forks" src="https://img.shields.io/github/forks/George0Papasotiriou/CVE-2026-11119-Padding-Oracle-Attack-on-CBC-Mode-Encryption">	<img alt="stars" src="https://img.shields.io/github/stars/George0Papasotiriou/CVE-2026-11119-Padding-Oracle-Attack-on-CBC-Mode-Encryption">
+
+---
+## CVE-2026-111183 ()
+> 
+- [googlesky/CVE-2026-111183](https://github.com/googlesky/CVE-2026-111183)	<img alt="forks" src="https://img.shields.io/github/forks/googlesky/CVE-2026-111183">	<img alt="stars" src="https://img.shields.io/github/stars/googlesky/CVE-2026-111183">
 
 ---
 ## CVE-2026-11118 ()
