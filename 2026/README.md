@@ -17960,6 +17960,7 @@
 - [Iceman2050/cve-2026-110447-checker](https://github.com/Iceman2050/cve-2026-110447-checker)	<img alt="forks" src="https://img.shields.io/github/forks/Iceman2050/cve-2026-110447-checker">	<img alt="stars" src="https://img.shields.io/github/stars/Iceman2050/cve-2026-110447-checker">
 - [CyRouteWolf/cve-2026-110447-poc](https://github.com/CyRouteWolf/cve-2026-110447-poc)	<img alt="forks" src="https://img.shields.io/github/forks/CyRouteWolf/cve-2026-110447-poc">	<img alt="stars" src="https://img.shields.io/github/stars/CyRouteWolf/cve-2026-110447-poc">
 - [maxprog-svg/CVE-2026-110447](https://github.com/maxprog-svg/CVE-2026-110447)	<img alt="forks" src="https://img.shields.io/github/forks/maxprog-svg/CVE-2026-110447">	<img alt="stars" src="https://img.shields.io/github/stars/maxprog-svg/CVE-2026-110447">
+- [sstrobl-osm/php2shell-tools](https://github.com/sstrobl-osm/php2shell-tools)	<img alt="forks" src="https://img.shields.io/github/forks/sstrobl-osm/php2shell-tools">	<img alt="stars" src="https://img.shields.io/github/stars/sstrobl-osm/php2shell-tools">
 
 ---
 ## CVE-2026-110372 ()
