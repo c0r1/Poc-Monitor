@@ -82,6 +82,11 @@
 - [Aoki-Shinshi/CVE-2026-99489](https://github.com/Aoki-Shinshi/CVE-2026-99489)	<img alt="forks" src="https://img.shields.io/github/forks/Aoki-Shinshi/CVE-2026-99489">	<img alt="stars" src="https://img.shields.io/github/stars/Aoki-Shinshi/CVE-2026-99489">
 
 ---
+## CVE-2026-99477 ()
+> 
+- [Adiakys/CVE-2026-99477](https://github.com/Adiakys/CVE-2026-99477)	<img alt="forks" src="https://img.shields.io/github/forks/Adiakys/CVE-2026-99477">	<img alt="stars" src="https://img.shields.io/github/stars/Adiakys/CVE-2026-99477">
+
+---
 ## CVE-2026-99362 ()
 > 
 - [ashrafzaryouh/CVE-2026-99362](https://github.com/ashrafzaryouh/CVE-2026-99362)	<img alt="forks" src="https://img.shields.io/github/forks/ashrafzaryouh/CVE-2026-99362">	<img alt="stars" src="https://img.shields.io/github/stars/ashrafzaryouh/CVE-2026-99362">
@@ -1471,6 +1476,12 @@
 > 
 - [funixone/EXPLOIT-CVE-2026-8832](https://github.com/funixone/EXPLOIT-CVE-2026-8832)	<img alt="forks" src="https://img.shields.io/github/forks/funixone/EXPLOIT-CVE-2026-8832">	<img alt="stars" src="https://img.shields.io/github/stars/funixone/EXPLOIT-CVE-2026-8832">
 - [funixone/EXPLOIT-CVE-2026-8832-](https://github.com/funixone/EXPLOIT-CVE-2026-8832-)	<img alt="forks" src="https://img.shields.io/github/forks/funixone/EXPLOIT-CVE-2026-8832-">	<img alt="stars" src="https://img.shields.io/github/stars/funixone/EXPLOIT-CVE-2026-8832-">
+
+---
+## CVE-2026-88235 ()
+> 
+- [wa6n3r/CVE-2026-88235](https://github.com/wa6n3r/CVE-2026-88235)	<img alt="forks" src="https://img.shields.io/github/forks/wa6n3r/CVE-2026-88235">	<img alt="stars" src="https://img.shields.io/github/stars/wa6n3r/CVE-2026-88235">
+- [crisprss/CVE-2026-88235](https://github.com/crisprss/CVE-2026-88235)	<img alt="forks" src="https://img.shields.io/github/forks/crisprss/CVE-2026-88235">	<img alt="stars" src="https://img.shields.io/github/stars/crisprss/CVE-2026-88235">
 
 ---
 ## CVE-2026-88009 ()
@@ -15376,6 +15387,8 @@
 ## CVE-2026-133323 ()
 > 
 - [mehmet-emir-eroglu/CVE-2026-133323](https://github.com/mehmet-emir-eroglu/CVE-2026-133323)	<img alt="forks" src="https://img.shields.io/github/forks/mehmet-emir-eroglu/CVE-2026-133323">	<img alt="stars" src="https://img.shields.io/github/stars/mehmet-emir-eroglu/CVE-2026-133323">
+- [foxcornlab/mitel-micollab-scanner](https://github.com/foxcornlab/mitel-micollab-scanner)	<img alt="forks" src="https://img.shields.io/github/forks/foxcornlab/mitel-micollab-scanner">	<img alt="stars" src="https://img.shields.io/github/stars/foxcornlab/mitel-micollab-scanner">
+- [cveForge/CVE-2026-133323](https://github.com/cveForge/CVE-2026-133323)	<img alt="forks" src="https://img.shields.io/github/forks/cveForge/CVE-2026-133323">	<img alt="stars" src="https://img.shields.io/github/stars/cveForge/CVE-2026-133323">
 
 ---
 ## CVE-2026-133305 ()
@@ -17475,6 +17488,7 @@
 ## CVE-2026-113425 ()
 > 
 - [LLCForge/CVE-2026-113425](https://github.com/LLCForge/CVE-2026-113425)	<img alt="forks" src="https://img.shields.io/github/forks/LLCForge/CVE-2026-113425">	<img alt="stars" src="https://img.shields.io/github/stars/LLCForge/CVE-2026-113425">
+- [OV-0-VO/CVE-2026-113425-RCE-PoC](https://github.com/OV-0-VO/CVE-2026-113425-RCE-PoC)	<img alt="forks" src="https://img.shields.io/github/forks/OV-0-VO/CVE-2026-113425-RCE-PoC">	<img alt="stars" src="https://img.shields.io/github/stars/OV-0-VO/CVE-2026-113425-RCE-PoC">
 
 ---
 ## CVE-2026-113408 ()
@@ -17591,6 +17605,11 @@
 ## CVE-2026-112403 ()
 > 
 - [al4n4n/CVE-2026-112403](https://github.com/al4n4n/CVE-2026-112403)	<img alt="forks" src="https://img.shields.io/github/forks/al4n4n/CVE-2026-112403">	<img alt="stars" src="https://img.shields.io/github/stars/al4n4n/CVE-2026-112403">
+
+---
+## CVE-2026-112393 ()
+> 
+- [googlesky/CVE-2026-112393](https://github.com/googlesky/CVE-2026-112393)	<img alt="forks" src="https://img.shields.io/github/forks/googlesky/CVE-2026-112393">	<img alt="stars" src="https://img.shields.io/github/stars/googlesky/CVE-2026-112393">
 
 ---
 ## CVE-2026-112325 ()

@@ -7482,6 +7482,11 @@
 - [b4d-53ct0r/CVE-2025-3616](https://github.com/b4d-53ct0r/CVE-2025-3616)	<img alt="forks" src="https://img.shields.io/github/forks/b4d-53ct0r/CVE-2025-3616">	<img alt="stars" src="https://img.shields.io/github/stars/b4d-53ct0r/CVE-2025-3616">
 
 ---
+## CVE-2025-36129 ()
+> 
+- [securifera/CVE-2025-36129_CVE-2023-27869](https://github.com/securifera/CVE-2025-36129_CVE-2023-27869)	<img alt="forks" src="https://img.shields.io/github/forks/securifera/CVE-2025-36129_CVE-2023-27869">	<img alt="stars" src="https://img.shields.io/github/stars/securifera/CVE-2025-36129_CVE-2023-27869">
+
+---
 ## CVE-2025-3605 ()
 > 
 - [Nxploited/CVE-2025-3605](https://github.com/Nxploited/CVE-2025-3605)	<img alt="forks" src="https://img.shields.io/github/forks/Nxploited/CVE-2025-3605">	<img alt="stars" src="https://img.shields.io/github/stars/Nxploited/CVE-2025-3605">
@@ -10589,7 +10594,7 @@
 > 
 - [usjnx72726w/CVE-2025-21042](https://github.com/usjnx72726w/CVE-2025-21042)	<img alt="forks" src="https://img.shields.io/github/forks/usjnx72726w/CVE-2025-21042">	<img alt="stars" src="https://img.shields.io/github/stars/usjnx72726w/CVE-2025-21042">
 - [B1ack4sh/Blackash-CVE-2025-21042](https://github.com/B1ack4sh/Blackash-CVE-2025-21042)	<img alt="forks" src="https://img.shields.io/github/forks/B1ack4sh/Blackash-CVE-2025-21042">	<img alt="stars" src="https://img.shields.io/github/stars/B1ack4sh/Blackash-CVE-2025-21042">
-- [patricnilackshan/cve-2025-21042-analysis](https://github.com/patricnilackshan/cve-2025-21042-analysis)	<img alt="forks" src="https://img.shields.io/github/forks/patricnilackshan/cve-2025-21042-analysis">	<img alt="stars" src="https://img.shields.io/github/stars/patricnilackshan/cve-2025-21042-analysis">
+- [patricnilackshan/CVE-2025-21042-Analysis](https://github.com/patricnilackshan/CVE-2025-21042-Analysis)	<img alt="forks" src="https://img.shields.io/github/forks/patricnilackshan/CVE-2025-21042-Analysis">	<img alt="stars" src="https://img.shields.io/github/stars/patricnilackshan/CVE-2025-21042-Analysis">
 
 ---
 ## CVE-2025-2082 ()
