@@ -389,6 +389,9 @@
 - [Zanex360/cdt-vulnsamba-deploy](https://github.com/Zanex360/cdt-vulnsamba-deploy)	<img alt="forks" src="https://img.shields.io/github/forks/Zanex360/cdt-vulnsamba-deploy">	<img alt="stars" src="https://img.shields.io/github/stars/Zanex360/cdt-vulnsamba-deploy">
 - [Zanex360/cdt-samba-deploy](https://github.com/Zanex360/cdt-samba-deploy)	<img alt="forks" src="https://img.shields.io/github/forks/Zanex360/cdt-samba-deploy">	<img alt="stars" src="https://img.shields.io/github/stars/Zanex360/cdt-samba-deploy">
 - [CyberCTF/vulhub-samba-cve-2017-7494](https://github.com/CyberCTF/vulhub-samba-cve-2017-7494)	<img alt="forks" src="https://img.shields.io/github/forks/CyberCTF/vulhub-samba-cve-2017-7494">	<img alt="stars" src="https://img.shields.io/github/stars/CyberCTF/vulhub-samba-cve-2017-7494">
+- [TarunYenni/Sambacry-exploit-CVE-2017-7494-go](https://github.com/TarunYenni/Sambacry-exploit-CVE-2017-7494-go)	<img alt="forks" src="https://img.shields.io/github/forks/TarunYenni/Sambacry-exploit-CVE-2017-7494-go">	<img alt="stars" src="https://img.shields.io/github/stars/TarunYenni/Sambacry-exploit-CVE-2017-7494-go">
+- [JA-Cyber365/home-network-security-assessment](https://github.com/JA-Cyber365/home-network-security-assessment)	<img alt="forks" src="https://img.shields.io/github/forks/JA-Cyber365/home-network-security-assessment">	<img alt="stars" src="https://img.shields.io/github/stars/JA-Cyber365/home-network-security-assessment">
+- [HarshithM834/CYSE425-Lab1-Samba-Security-Assessment](https://github.com/HarshithM834/CYSE425-Lab1-Samba-Security-Assessment)	<img alt="forks" src="https://img.shields.io/github/forks/HarshithM834/CYSE425-Lab1-Samba-Security-Assessment">	<img alt="stars" src="https://img.shields.io/github/stars/HarshithM834/CYSE425-Lab1-Samba-Security-Assessment">
 
 ---
 ## CVE-2017-7410 (2017-04-03T22:59:00)
