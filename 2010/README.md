@@ -46,6 +46,11 @@
 - [Live-Hack-CVE/CVE-2010-4295](https://github.com/Live-Hack-CVE/CVE-2010-4295)	<img alt="forks" src="https://img.shields.io/github/forks/Live-Hack-CVE/CVE-2010-4295">	<img alt="stars" src="https://img.shields.io/github/stars/Live-Hack-CVE/CVE-2010-4295">
 
 ---
+## CVE-2010-4239 ()
+> 
+- [Jonathan1010/CVE-2010-4239](https://github.com/Jonathan1010/CVE-2010-4239)	<img alt="forks" src="https://img.shields.io/github/forks/Jonathan1010/CVE-2010-4239">	<img alt="stars" src="https://img.shields.io/github/stars/Jonathan1010/CVE-2010-4239">
+
+---
 ## CVE-2010-4231 (2010-11-17T01:00:00)
 > Directory traversal vulnerability in the web-based administration interface on the Camtron CMNC-200 Full HD IP Camera and TecVoz CMNC-200 Megapixel IP Camera with firmware 1.102A-008 allows remote attackers to read arbitrary files via a .. (dot dot) in the URI.
 - [K3ysTr0K3R/CVE-2010-4231-EXPLOIT](https://github.com/K3ysTr0K3R/CVE-2010-4231-EXPLOIT)	<img alt="forks" src="https://img.shields.io/github/forks/K3ysTr0K3R/CVE-2010-4231-EXPLOIT">	<img alt="stars" src="https://img.shields.io/github/stars/K3ysTr0K3R/CVE-2010-4231-EXPLOIT">
@@ -194,6 +199,11 @@ Any Unreal3.2.8.1.tar.gz downloaded BEFORE November 10 2009 should be safe, but 
 ## CVE-2010-10002 (2023-01-01T17:15:00)
 > ** UNSUPPPORTED WHEN ASSIGNED **** UNSUPPORTED WHEN ASSIGNED ** A vulnerability classified as problematic has been found in SimpleSAMLphp simplesamlphp-module-openid. Affected is an unknown function of the file templates/consumer.php of the component OpenID Handler. The manipulation of the argument AuthState leads to cross site scripting. It is possible to launch the attack remotely. Upgrading to version 1.0 is able to address this issue. The name of the patch is d652d41ccaf8c45d5707e741c0c5d82a2365a9a3. It is recommended to upgrade the affected component. VDB-217170 is the identifier assigned to this vulnerability. NOTE: This vulnerability only affects products that are no longer supported by the maintainer.
 - [Live-Hack-CVE/CVE-2010-10002](https://github.com/Live-Hack-CVE/CVE-2010-10002)	<img alt="forks" src="https://img.shields.io/github/forks/Live-Hack-CVE/CVE-2010-10002">	<img alt="stars" src="https://img.shields.io/github/stars/Live-Hack-CVE/CVE-2010-10002">
+
+---
+## CVE-2010-0738 ()
+> 
+- [Jonathan1010/CVE-2010-0738](https://github.com/Jonathan1010/CVE-2010-0738)	<img alt="forks" src="https://img.shields.io/github/forks/Jonathan1010/CVE-2010-0738">	<img alt="stars" src="https://img.shields.io/github/stars/Jonathan1010/CVE-2010-0738">
 
 ---
 ## CVE-2010-0434 (2010-03-05T19:30:00)

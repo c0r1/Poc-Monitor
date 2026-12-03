@@ -7380,6 +7380,11 @@
 - [nanabingies/cve-2025-38618](https://github.com/nanabingies/cve-2025-38618)	<img alt="forks" src="https://img.shields.io/github/forks/nanabingies/cve-2025-38618">	<img alt="stars" src="https://img.shields.io/github/stars/nanabingies/cve-2025-38618">
 
 ---
+## CVE-2025-38616 ()
+> 
+- [nanabingies/cve-2025-38616](https://github.com/nanabingies/cve-2025-38616)	<img alt="forks" src="https://img.shields.io/github/forks/nanabingies/cve-2025-38616">	<img alt="stars" src="https://img.shields.io/github/stars/nanabingies/cve-2025-38616">
+
+---
 ## CVE-2025-38561 ()
 > 
 - [toshithh/CVE-2025-38561](https://github.com/toshithh/CVE-2025-38561)	<img alt="forks" src="https://img.shields.io/github/forks/toshithh/CVE-2025-38561">	<img alt="stars" src="https://img.shields.io/github/stars/toshithh/CVE-2025-38561">
@@ -10142,6 +10147,9 @@
 - [rxerium/CVE-2025-24016](https://github.com/rxerium/CVE-2025-24016)	<img alt="forks" src="https://img.shields.io/github/forks/rxerium/CVE-2025-24016">	<img alt="stars" src="https://img.shields.io/github/stars/rxerium/CVE-2025-24016">
 - [B1ack4sh/Blackash-CVE-2025-24016](https://github.com/B1ack4sh/Blackash-CVE-2025-24016)	<img alt="forks" src="https://img.shields.io/github/forks/B1ack4sh/Blackash-CVE-2025-24016">	<img alt="stars" src="https://img.shields.io/github/stars/B1ack4sh/Blackash-CVE-2025-24016">
 - [alinaclark672377250/CVE-2025-24016](https://github.com/alinaclark672377250/CVE-2025-24016)	<img alt="forks" src="https://img.shields.io/github/forks/alinaclark672377250/CVE-2025-24016">	<img alt="stars" src="https://img.shields.io/github/stars/alinaclark672377250/CVE-2025-24016">
+- [Jonathan1010/CVE-2025-24016](https://github.com/Jonathan1010/CVE-2025-24016)	<img alt="forks" src="https://img.shields.io/github/forks/Jonathan1010/CVE-2025-24016">	<img alt="stars" src="https://img.shields.io/github/stars/Jonathan1010/CVE-2025-24016">
+- [guinea-offensive-security/Wazuh-RCE](https://github.com/guinea-offensive-security/Wazuh-RCE)	<img alt="forks" src="https://img.shields.io/github/forks/guinea-offensive-security/Wazuh-RCE">	<img alt="stars" src="https://img.shields.io/github/stars/guinea-offensive-security/Wazuh-RCE">
+- [GloStarRx1/CVE-2025-24016](https://github.com/GloStarRx1/CVE-2025-24016)	<img alt="forks" src="https://img.shields.io/github/forks/GloStarRx1/CVE-2025-24016">	<img alt="stars" src="https://img.shields.io/github/stars/GloStarRx1/CVE-2025-24016">
 
 ---
 ## CVE-2025-24011 ()
@@ -10218,6 +10226,7 @@
 ## CVE-2025-23211 ()
 > 
 - [IIxoskeletonII/DataPrivacy-CVE-2025-23211](https://github.com/IIxoskeletonII/DataPrivacy-CVE-2025-23211)	<img alt="forks" src="https://img.shields.io/github/forks/IIxoskeletonII/DataPrivacy-CVE-2025-23211">	<img alt="stars" src="https://img.shields.io/github/stars/IIxoskeletonII/DataPrivacy-CVE-2025-23211">
+- [Jonathan1010/CVE-2025-23211](https://github.com/Jonathan1010/CVE-2025-23211)	<img alt="forks" src="https://img.shields.io/github/forks/Jonathan1010/CVE-2025-23211">	<img alt="stars" src="https://img.shields.io/github/stars/Jonathan1010/CVE-2025-23211">
 
 ---
 ## CVE-2025-23167 ()
@@ -10326,6 +10335,7 @@
 - [r0otk3r/CVE-2025-2294](https://github.com/r0otk3r/CVE-2025-2294)	<img alt="forks" src="https://img.shields.io/github/forks/r0otk3r/CVE-2025-2294">	<img alt="stars" src="https://img.shields.io/github/stars/r0otk3r/CVE-2025-2294">
 - [iteride/CVE-2025-2294](https://github.com/iteride/CVE-2025-2294)	<img alt="forks" src="https://img.shields.io/github/forks/iteride/CVE-2025-2294">	<img alt="stars" src="https://img.shields.io/github/stars/iteride/CVE-2025-2294">
 - [fumioryoto/CVE-2025-2294-Kubio-2.5.1-LFi-Checker](https://github.com/fumioryoto/CVE-2025-2294-Kubio-2.5.1-LFi-Checker)	<img alt="forks" src="https://img.shields.io/github/forks/fumioryoto/CVE-2025-2294-Kubio-2.5.1-LFi-Checker">	<img alt="stars" src="https://img.shields.io/github/stars/fumioryoto/CVE-2025-2294-Kubio-2.5.1-LFi-Checker">
+- [Jonathan1010/CVE-2025-2294](https://github.com/Jonathan1010/CVE-2025-2294)	<img alt="forks" src="https://img.shields.io/github/forks/Jonathan1010/CVE-2025-2294">	<img alt="stars" src="https://img.shields.io/github/stars/Jonathan1010/CVE-2025-2294">
 
 ---
 ## CVE-2025-22870 ()
@@ -10350,6 +10360,7 @@
 - [RandomRobbieBF/CVE-2025-22777](https://github.com/RandomRobbieBF/CVE-2025-22777)	<img alt="forks" src="https://img.shields.io/github/forks/RandomRobbieBF/CVE-2025-22777">	<img alt="stars" src="https://img.shields.io/github/stars/RandomRobbieBF/CVE-2025-22777">
 - [gduma-phData/patch-CVE-2025-22777](https://github.com/gduma-phData/patch-CVE-2025-22777)	<img alt="forks" src="https://img.shields.io/github/forks/gduma-phData/patch-CVE-2025-22777">	<img alt="stars" src="https://img.shields.io/github/stars/gduma-phData/patch-CVE-2025-22777">
 - [wcnmwcis/CVE-2026-22777](https://github.com/wcnmwcis/CVE-2026-22777)	<img alt="forks" src="https://img.shields.io/github/forks/wcnmwcis/CVE-2026-22777">	<img alt="stars" src="https://img.shields.io/github/stars/wcnmwcis/CVE-2026-22777">
+- [Jonathan1010/CVE-2025-22777](https://github.com/Jonathan1010/CVE-2025-22777)	<img alt="forks" src="https://img.shields.io/github/forks/Jonathan1010/CVE-2025-22777">	<img alt="stars" src="https://img.shields.io/github/stars/Jonathan1010/CVE-2025-22777">
 
 ---
 ## CVE-2025-22710 ()
@@ -10398,6 +10409,7 @@
 - [B1ack4sh/Blackash-CVE-2025-22457](https://github.com/B1ack4sh/Blackash-CVE-2025-22457)	<img alt="forks" src="https://img.shields.io/github/forks/B1ack4sh/Blackash-CVE-2025-22457">	<img alt="stars" src="https://img.shields.io/github/stars/B1ack4sh/Blackash-CVE-2025-22457">
 - [benmevic/cve-2025-22457](https://github.com/benmevic/cve-2025-22457)	<img alt="forks" src="https://img.shields.io/github/forks/benmevic/cve-2025-22457">	<img alt="stars" src="https://img.shields.io/github/stars/benmevic/cve-2025-22457">
 - [donofly/CVE-2025-22457-vulnserver-lab](https://github.com/donofly/CVE-2025-22457-vulnserver-lab)	<img alt="forks" src="https://img.shields.io/github/forks/donofly/CVE-2025-22457-vulnserver-lab">	<img alt="stars" src="https://img.shields.io/github/stars/donofly/CVE-2025-22457-vulnserver-lab">
+- [Jonathan1010/CVE-2025-22457](https://github.com/Jonathan1010/CVE-2025-22457)	<img alt="forks" src="https://img.shields.io/github/forks/Jonathan1010/CVE-2025-22457">	<img alt="stars" src="https://img.shields.io/github/stars/Jonathan1010/CVE-2025-22457">
 
 ---
 ## CVE-2025-22381 ()
@@ -10443,6 +10455,11 @@
 ## CVE-2025-22223 ()
 > 
 - [1ucky7/cve-2025-22223-demo-1.0.0](https://github.com/1ucky7/cve-2025-22223-demo-1.0.0)	<img alt="forks" src="https://img.shields.io/github/forks/1ucky7/cve-2025-22223-demo-1.0.0">	<img alt="stars" src="https://img.shields.io/github/stars/1ucky7/cve-2025-22223-demo-1.0.0">
+
+---
+## CVE-2025-22214 ()
+> 
+- [Jonathan1010/CVE-2025-22214](https://github.com/Jonathan1010/CVE-2025-22214)	<img alt="forks" src="https://img.shields.io/github/forks/Jonathan1010/CVE-2025-22214">	<img alt="stars" src="https://img.shields.io/github/stars/Jonathan1010/CVE-2025-22214">
 
 ---
 ## CVE-2025-22167 ()
@@ -10679,6 +10696,7 @@
 ## CVE-2025-20282 ()
 > 
 - [skadevare/CiscoISE-CVE-2025-20282-POC](https://github.com/skadevare/CiscoISE-CVE-2025-20282-POC)	<img alt="forks" src="https://img.shields.io/github/forks/skadevare/CiscoISE-CVE-2025-20282-POC">	<img alt="stars" src="https://img.shields.io/github/stars/skadevare/CiscoISE-CVE-2025-20282-POC">
+- [Jonathan1010/CVE-2025-20282](https://github.com/Jonathan1010/CVE-2025-20282)	<img alt="forks" src="https://img.shields.io/github/forks/Jonathan1010/CVE-2025-20282">	<img alt="stars" src="https://img.shields.io/github/stars/Jonathan1010/CVE-2025-20282">
 
 ---
 ## CVE-2025-20281 ()
@@ -10687,6 +10705,7 @@
 - [grupooruss/CVE-2025-20281-Cisco](https://github.com/grupooruss/CVE-2025-20281-Cisco)	<img alt="forks" src="https://img.shields.io/github/forks/grupooruss/CVE-2025-20281-Cisco">	<img alt="stars" src="https://img.shields.io/github/stars/grupooruss/CVE-2025-20281-Cisco">
 - [ill-deed/Cisco-CVE-2025-20281-illdeed](https://github.com/ill-deed/Cisco-CVE-2025-20281-illdeed)	<img alt="forks" src="https://img.shields.io/github/forks/ill-deed/Cisco-CVE-2025-20281-illdeed">	<img alt="stars" src="https://img.shields.io/github/stars/ill-deed/Cisco-CVE-2025-20281-illdeed">
 - [B1ack4sh/Blackash-CVE-2025-20281](https://github.com/B1ack4sh/Blackash-CVE-2025-20281)	<img alt="forks" src="https://img.shields.io/github/forks/B1ack4sh/Blackash-CVE-2025-20281">	<img alt="stars" src="https://img.shields.io/github/stars/B1ack4sh/Blackash-CVE-2025-20281">
+- [Jonathan1010/CVE-2025-20281](https://github.com/Jonathan1010/CVE-2025-20281)	<img alt="forks" src="https://img.shields.io/github/forks/Jonathan1010/CVE-2025-20281">	<img alt="stars" src="https://img.shields.io/github/stars/Jonathan1010/CVE-2025-20281">
 
 ---
 ## CVE-2025-20260 ()
@@ -10744,6 +10763,7 @@
 - [Sratet/CVE-2025-20188](https://github.com/Sratet/CVE-2025-20188)	<img alt="forks" src="https://img.shields.io/github/forks/Sratet/CVE-2025-20188">	<img alt="stars" src="https://img.shields.io/github/stars/Sratet/CVE-2025-20188">
 - [voyagken/CVE-2025-20188](https://github.com/voyagken/CVE-2025-20188)	<img alt="forks" src="https://img.shields.io/github/forks/voyagken/CVE-2025-20188">	<img alt="stars" src="https://img.shields.io/github/stars/voyagken/CVE-2025-20188">
 - [takeshirisulu/CVE-2025-20188](https://github.com/takeshirisulu/CVE-2025-20188)	<img alt="forks" src="https://img.shields.io/github/forks/takeshirisulu/CVE-2025-20188">	<img alt="stars" src="https://img.shields.io/github/stars/takeshirisulu/CVE-2025-20188">
+- [Jonathan1010/CVE-2025-20188](https://github.com/Jonathan1010/CVE-2025-20188)	<img alt="forks" src="https://img.shields.io/github/forks/Jonathan1010/CVE-2025-20188">	<img alt="stars" src="https://img.shields.io/github/stars/Jonathan1010/CVE-2025-20188">
 
 ---
 ## CVE-2025-20124 ()
@@ -10762,6 +10782,11 @@
 - [X3RX3SSec/CVE-2025-2011](https://github.com/X3RX3SSec/CVE-2025-2011)	<img alt="forks" src="https://img.shields.io/github/forks/X3RX3SSec/CVE-2025-2011">	<img alt="stars" src="https://img.shields.io/github/stars/X3RX3SSec/CVE-2025-2011">
 - [Ashwesker/Ashwesker-CVE-2025-2011](https://github.com/Ashwesker/Ashwesker-CVE-2025-2011)	<img alt="forks" src="https://img.shields.io/github/forks/Ashwesker/Ashwesker-CVE-2025-2011">	<img alt="stars" src="https://img.shields.io/github/stars/Ashwesker/Ashwesker-CVE-2025-2011">
 - [zsy107u/CVE-2025-2011-poc](https://github.com/zsy107u/CVE-2025-2011-poc)	<img alt="forks" src="https://img.shields.io/github/forks/zsy107u/CVE-2025-2011-poc">	<img alt="stars" src="https://img.shields.io/github/stars/zsy107u/CVE-2025-2011-poc">
+
+---
+## CVE-2025-2010 ()
+> 
+- [Jonathan1010/CVE-2025-2010](https://github.com/Jonathan1010/CVE-2025-2010)	<img alt="forks" src="https://img.shields.io/github/forks/Jonathan1010/CVE-2025-2010">	<img alt="stars" src="https://img.shields.io/github/stars/Jonathan1010/CVE-2025-2010">
 
 ---
 ## CVE-2025-2005 ()
@@ -10813,6 +10838,7 @@
 - [zsxen/cve-2025-1974-lab](https://github.com/zsxen/cve-2025-1974-lab)	<img alt="forks" src="https://img.shields.io/github/forks/zsxen/cve-2025-1974-lab">	<img alt="stars" src="https://img.shields.io/github/stars/zsxen/cve-2025-1974-lab">
 - [Ghost-Bx1/cve-2025-1974-ingress-nginx-rce](https://github.com/Ghost-Bx1/cve-2025-1974-ingress-nginx-rce)	<img alt="forks" src="https://img.shields.io/github/forks/Ghost-Bx1/cve-2025-1974-ingress-nginx-rce">	<img alt="stars" src="https://img.shields.io/github/stars/Ghost-Bx1/cve-2025-1974-ingress-nginx-rce">
 - [Ghost-Bx1/cve-2025-1974-ingress-nginx-rce](https://github.com/Ghost-Bx1/cve-2025-1974-ingress-nginx-rce)	<img alt="forks" src="https://img.shields.io/github/forks/Ghost-Bx1/cve-2025-1974-ingress-nginx-rce">	<img alt="stars" src="https://img.shields.io/github/stars/Ghost-Bx1/cve-2025-1974-ingress-nginx-rce">
+- [Jonathan1010/CVE-2025-1974](https://github.com/Jonathan1010/CVE-2025-1974)	<img alt="forks" src="https://img.shields.io/github/forks/Jonathan1010/CVE-2025-1974">	<img alt="stars" src="https://img.shields.io/github/stars/Jonathan1010/CVE-2025-1974">
 
 ---
 ## CVE-2025-1913 ()
@@ -10875,6 +10901,7 @@
 - [exploit-machine/PoC-EXPLOIT-CVE-2025-1661-Critical-Vulnerability-in-HUSKY-WooCommerce-Filter-Plugin](https://github.com/exploit-machine/PoC-EXPLOIT-CVE-2025-1661-Critical-Vulnerability-in-HUSKY-WooCommerce-Filter-Plugin)	<img alt="forks" src="https://img.shields.io/github/forks/exploit-machine/PoC-EXPLOIT-CVE-2025-1661-Critical-Vulnerability-in-HUSKY-WooCommerce-Filter-Plugin">	<img alt="stars" src="https://img.shields.io/github/stars/exploit-machine/PoC-EXPLOIT-CVE-2025-1661-Critical-Vulnerability-in-HUSKY-WooCommerce-Filter-Plugin">
 - [alinaclark672377250/CVE-2025-1661](https://github.com/alinaclark672377250/CVE-2025-1661)	<img alt="forks" src="https://img.shields.io/github/forks/alinaclark672377250/CVE-2025-1661">	<img alt="stars" src="https://img.shields.io/github/stars/alinaclark672377250/CVE-2025-1661">
 - [shahwarshah/CVE-2025-1661](https://github.com/shahwarshah/CVE-2025-1661)	<img alt="forks" src="https://img.shields.io/github/forks/shahwarshah/CVE-2025-1661">	<img alt="stars" src="https://img.shields.io/github/stars/shahwarshah/CVE-2025-1661">
+- [Jonathan1010/CVE-2025-1661](https://github.com/Jonathan1010/CVE-2025-1661)	<img alt="forks" src="https://img.shields.io/github/forks/Jonathan1010/CVE-2025-1661">	<img alt="stars" src="https://img.shields.io/github/stars/Jonathan1010/CVE-2025-1661">
 
 ---
 ## CVE-2025-1653 ()
