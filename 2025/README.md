@@ -6574,6 +6574,7 @@
 - [vobando007/cve-2025-4609-mojo-poc](https://github.com/vobando007/cve-2025-4609-mojo-poc)	<img alt="forks" src="https://img.shields.io/github/forks/vobando007/cve-2025-4609-mojo-poc">	<img alt="stars" src="https://img.shields.io/github/stars/vobando007/cve-2025-4609-mojo-poc">
 - [vobando0077/cve-2025-4609-mojo-poc](https://github.com/vobando0077/cve-2025-4609-mojo-poc)	<img alt="forks" src="https://img.shields.io/github/forks/vobando0077/cve-2025-4609-mojo-poc">	<img alt="stars" src="https://img.shields.io/github/stars/vobando0077/cve-2025-4609-mojo-poc">
 - [santiagovillalobos6900-commits/cve-2025-4609-mojo-poc](https://github.com/santiagovillalobos6900-commits/cve-2025-4609-mojo-poc)	<img alt="forks" src="https://img.shields.io/github/forks/santiagovillalobos6900-commits/cve-2025-4609-mojo-poc">	<img alt="stars" src="https://img.shields.io/github/stars/santiagovillalobos6900-commits/cve-2025-4609-mojo-poc">
+- [alexlingerie/cve-2025-4609-mojo-poc](https://github.com/alexlingerie/cve-2025-4609-mojo-poc)	<img alt="forks" src="https://img.shields.io/github/forks/alexlingerie/cve-2025-4609-mojo-poc">	<img alt="stars" src="https://img.shields.io/github/stars/alexlingerie/cve-2025-4609-mojo-poc">
 
 ---
 ## CVE-2025-46080 ()
@@ -8815,6 +8816,7 @@
 - [gabrielchv/seguranca-informacao-cve-2025-29927](https://github.com/gabrielchv/seguranca-informacao-cve-2025-29927)	<img alt="forks" src="https://img.shields.io/github/forks/gabrielchv/seguranca-informacao-cve-2025-29927">	<img alt="stars" src="https://img.shields.io/github/stars/gabrielchv/seguranca-informacao-cve-2025-29927">
 - [gabrielchv/trabalho-seguranca-cve-2025-29927](https://github.com/gabrielchv/trabalho-seguranca-cve-2025-29927)	<img alt="forks" src="https://img.shields.io/github/forks/gabrielchv/trabalho-seguranca-cve-2025-29927">	<img alt="stars" src="https://img.shields.io/github/stars/gabrielchv/trabalho-seguranca-cve-2025-29927">
 - [zColdWater/vibeshield-cli](https://github.com/zColdWater/vibeshield-cli)	<img alt="forks" src="https://img.shields.io/github/forks/zColdWater/vibeshield-cli">	<img alt="stars" src="https://img.shields.io/github/stars/zColdWater/vibeshield-cli">
+- [dante2798/nextjs-cve-2025-29927-lab](https://github.com/dante2798/nextjs-cve-2025-29927-lab)	<img alt="forks" src="https://img.shields.io/github/forks/dante2798/nextjs-cve-2025-29927-lab">	<img alt="stars" src="https://img.shields.io/github/stars/dante2798/nextjs-cve-2025-29927-lab">
 
 ---
 ## CVE-2025-29891 ()
