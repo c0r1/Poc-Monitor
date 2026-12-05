@@ -2784,6 +2784,7 @@
 - [TheoCerveraLede/auditoria-ciberseguridad-ypf](https://github.com/TheoCerveraLede/auditoria-ciberseguridad-ypf)	<img alt="forks" src="https://img.shields.io/github/forks/TheoCerveraLede/auditoria-ciberseguridad-ypf">	<img alt="stars" src="https://img.shields.io/github/stars/TheoCerveraLede/auditoria-ciberseguridad-ypf">
 - [Axe1592-code/CVE-2021-41773](https://github.com/Axe1592-code/CVE-2021-41773)	<img alt="forks" src="https://img.shields.io/github/forks/Axe1592-code/CVE-2021-41773">	<img alt="stars" src="https://img.shields.io/github/stars/Axe1592-code/CVE-2021-41773">
 - [SyedHanzilaHatim/Apache_CVE-2021-41773](https://github.com/SyedHanzilaHatim/Apache_CVE-2021-41773)	<img alt="forks" src="https://img.shields.io/github/forks/SyedHanzilaHatim/Apache_CVE-2021-41773">	<img alt="stars" src="https://img.shields.io/github/stars/SyedHanzilaHatim/Apache_CVE-2021-41773">
+- [oubellaismail/CVE-2021-41773-Lab](https://github.com/oubellaismail/CVE-2021-41773-Lab)	<img alt="forks" src="https://img.shields.io/github/forks/oubellaismail/CVE-2021-41773-Lab">	<img alt="stars" src="https://img.shields.io/github/stars/oubellaismail/CVE-2021-41773-Lab">
 
 ---
 ## CVE-2021-41771 (2021-11-08T06:15:00)
