@@ -1144,6 +1144,7 @@
 ## CVE-2025-67494 ()
 > 
 - [Chocapikk/CVE-2025-67494](https://github.com/Chocapikk/CVE-2025-67494)	<img alt="forks" src="https://img.shields.io/github/forks/Chocapikk/CVE-2025-67494">	<img alt="stars" src="https://img.shields.io/github/stars/Chocapikk/CVE-2025-67494">
+- [Augmaster/POC-CVE-2025-67494](https://github.com/Augmaster/POC-CVE-2025-67494)	<img alt="forks" src="https://img.shields.io/github/forks/Augmaster/POC-CVE-2025-67494">	<img alt="stars" src="https://img.shields.io/github/stars/Augmaster/POC-CVE-2025-67494">
 
 ---
 ## CVE-2025-67445 ()
