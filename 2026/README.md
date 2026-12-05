@@ -4787,6 +4787,7 @@
 ## CVE-2026-61500 ()
 > 
 - [aramosf/CVE-2026-61500](https://github.com/aramosf/CVE-2026-61500)	<img alt="forks" src="https://img.shields.io/github/forks/aramosf/CVE-2026-61500">	<img alt="stars" src="https://img.shields.io/github/stars/aramosf/CVE-2026-61500">
+- [Nostraxiten/CVE-2026-61500](https://github.com/Nostraxiten/CVE-2026-61500)	<img alt="forks" src="https://img.shields.io/github/forks/Nostraxiten/CVE-2026-61500">	<img alt="stars" src="https://img.shields.io/github/stars/Nostraxiten/CVE-2026-61500">
 
 ---
 ## CVE-2026-6145 ()
@@ -10973,6 +10974,11 @@
 - [malejdj/CVE-2026-30784-rustdesk-poc](https://github.com/malejdj/CVE-2026-30784-rustdesk-poc)	<img alt="forks" src="https://img.shields.io/github/forks/malejdj/CVE-2026-30784-rustdesk-poc">	<img alt="stars" src="https://img.shields.io/github/stars/malejdj/CVE-2026-30784-rustdesk-poc">
 
 ---
+## CVE-2026-30772 ()
+> 
+- [SangSenimanWartefak/CVE-2026-30772](https://github.com/SangSenimanWartefak/CVE-2026-30772)	<img alt="forks" src="https://img.shields.io/github/forks/SangSenimanWartefak/CVE-2026-30772">	<img alt="stars" src="https://img.shields.io/github/stars/SangSenimanWartefak/CVE-2026-30772">
+
+---
 ## CVE-2026-30741 ()
 > 
 - [Named1ess/CVE-2026-30741](https://github.com/Named1ess/CVE-2026-30741)	<img alt="forks" src="https://img.shields.io/github/forks/Named1ess/CVE-2026-30741">	<img alt="stars" src="https://img.shields.io/github/stars/Named1ess/CVE-2026-30741">
@@ -14279,6 +14285,7 @@
 > 
 - [im0xfay/CVE-2026-18322](https://github.com/im0xfay/CVE-2026-18322)	<img alt="forks" src="https://img.shields.io/github/forks/im0xfay/CVE-2026-18322">	<img alt="stars" src="https://img.shields.io/github/stars/im0xfay/CVE-2026-18322">
 - [I3IT/CVE-2026-18322](https://github.com/I3IT/CVE-2026-18322)	<img alt="forks" src="https://img.shields.io/github/forks/I3IT/CVE-2026-18322">	<img alt="stars" src="https://img.shields.io/github/stars/I3IT/CVE-2026-18322">
+- [SangSenimanWartefak/CVE-2026-18322](https://github.com/SangSenimanWartefak/CVE-2026-18322)	<img alt="forks" src="https://img.shields.io/github/forks/SangSenimanWartefak/CVE-2026-18322">	<img alt="stars" src="https://img.shields.io/github/stars/SangSenimanWartefak/CVE-2026-18322">
 
 ---
 ## CVE-2026-18315 ()
@@ -17763,6 +17770,11 @@
 ## CVE-2026-11450 ()
 > 
 - [Hunt-Benito/glinet-beryl-ax-triple-rce-cve-2026-11450-11451-11452-unauthenticated-root-on-travel-router](https://github.com/Hunt-Benito/glinet-beryl-ax-triple-rce-cve-2026-11450-11451-11452-unauthenticated-root-on-travel-router)	<img alt="forks" src="https://img.shields.io/github/forks/Hunt-Benito/glinet-beryl-ax-triple-rce-cve-2026-11450-11451-11452-unauthenticated-root-on-travel-router">	<img alt="stars" src="https://img.shields.io/github/stars/Hunt-Benito/glinet-beryl-ax-triple-rce-cve-2026-11450-11451-11452-unauthenticated-root-on-travel-router">
+
+---
+## CVE-2026-114432 ()
+> 
+- [5ilver-bullet/cve-2026-114432-lab](https://github.com/5ilver-bullet/cve-2026-114432-lab)	<img alt="forks" src="https://img.shields.io/github/forks/5ilver-bullet/cve-2026-114432-lab">	<img alt="stars" src="https://img.shields.io/github/stars/5ilver-bullet/cve-2026-114432-lab">
 
 ---
 ## CVE-2026-11417 ()
