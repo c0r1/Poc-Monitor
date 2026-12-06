@@ -32346,6 +32346,11 @@ The ping process runs in a capability mode sandbox on all affected versions of 
 ## CVE-2022-22706 ()
 > 
 - [byt3quester/CVE-2022-22706-poc](https://github.com/byt3quester/CVE-2022-22706-poc)	<img alt="forks" src="https://img.shields.io/github/forks/byt3quester/CVE-2022-22706-poc">	<img alt="stars" src="https://img.shields.io/github/stars/byt3quester/CVE-2022-22706-poc">
+- [color88/CVE-2022-22706-CVE-2026-43499-y70t-app](https://github.com/color88/CVE-2022-22706-CVE-2026-43499-y70t-app)	<img alt="forks" src="https://img.shields.io/github/forks/color88/CVE-2022-22706-CVE-2026-43499-y70t-app">	<img alt="stars" src="https://img.shields.io/github/stars/color88/CVE-2022-22706-CVE-2026-43499-y70t-app">
+- [color88/CVE-2022-22706-CVE-2026-43499-y70t](https://github.com/color88/CVE-2022-22706-CVE-2026-43499-y70t)	<img alt="forks" src="https://img.shields.io/github/forks/color88/CVE-2022-22706-CVE-2026-43499-y70t">	<img alt="stars" src="https://img.shields.io/github/stars/color88/CVE-2022-22706-CVE-2026-43499-y70t">
+- [emdzej/sony-bravia-mtk-root](https://github.com/emdzej/sony-bravia-mtk-root)	<img alt="forks" src="https://img.shields.io/github/forks/emdzej/sony-bravia-mtk-root">	<img alt="stars" src="https://img.shields.io/github/stars/emdzej/sony-bravia-mtk-root">
+- [hrx114514x/vivo-y70s-temp-root](https://github.com/hrx114514x/vivo-y70s-temp-root)	<img alt="forks" src="https://img.shields.io/github/forks/hrx114514x/vivo-y70s-temp-root">	<img alt="stars" src="https://img.shields.io/github/stars/hrx114514x/vivo-y70s-temp-root">
+- [BennyWaitWhat/Sony-XBR-65X850D](https://github.com/BennyWaitWhat/Sony-XBR-65X850D)	<img alt="forks" src="https://img.shields.io/github/forks/BennyWaitWhat/Sony-XBR-65X850D">	<img alt="stars" src="https://img.shields.io/github/stars/BennyWaitWhat/Sony-XBR-65X850D">
 
 ---
 ## CVE-2022-2268 (2022-07-04T13:15:00)
