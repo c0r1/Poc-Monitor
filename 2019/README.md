@@ -1862,6 +1862,7 @@ use after free.
 - [WJNKAC/CVE-2019-2215-vivo-Y66i](https://github.com/WJNKAC/CVE-2019-2215-vivo-Y66i)	<img alt="forks" src="https://img.shields.io/github/forks/WJNKAC/CVE-2019-2215-vivo-Y66i">	<img alt="stars" src="https://img.shields.io/github/stars/WJNKAC/CVE-2019-2215-vivo-Y66i">
 - [RxinnotRstar/CVE-2019-2215-ForMIpad4-NEW-GUI](https://github.com/RxinnotRstar/CVE-2019-2215-ForMIpad4-NEW-GUI)	<img alt="forks" src="https://img.shields.io/github/forks/RxinnotRstar/CVE-2019-2215-ForMIpad4-NEW-GUI">	<img alt="stars" src="https://img.shields.io/github/stars/RxinnotRstar/CVE-2019-2215-ForMIpad4-NEW-GUI">
 - [neohob/odinroot](https://github.com/neohob/odinroot)	<img alt="forks" src="https://img.shields.io/github/forks/neohob/odinroot">	<img alt="stars" src="https://img.shields.io/github/stars/neohob/odinroot">
+- [PerDaw/CVE-2019-2215-Samsung-SM-G930F](https://github.com/PerDaw/CVE-2019-2215-Samsung-SM-G930F)	<img alt="forks" src="https://img.shields.io/github/forks/PerDaw/CVE-2019-2215-Samsung-SM-G930F">	<img alt="stars" src="https://img.shields.io/github/stars/PerDaw/CVE-2019-2215-Samsung-SM-G930F">
 
 ---
 ## CVE-2019-2181 ()
@@ -3855,6 +3856,7 @@ use after free.
 - [NatteeSetobol/CVE-2019-0567-MS-Edge](https://github.com/NatteeSetobol/CVE-2019-0567-MS-Edge)	<img alt="forks" src="https://img.shields.io/github/forks/NatteeSetobol/CVE-2019-0567-MS-Edge">	<img alt="stars" src="https://img.shields.io/github/stars/NatteeSetobol/CVE-2019-0567-MS-Edge">
 - [ommadawn46/chakra-type-confusions](https://github.com/ommadawn46/chakra-type-confusions)	<img alt="forks" src="https://img.shields.io/github/forks/ommadawn46/chakra-type-confusions">	<img alt="stars" src="https://img.shields.io/github/stars/ommadawn46/chakra-type-confusions">
 - [jamezx32/CVE-2019-0567](https://github.com/jamezx32/CVE-2019-0567)	<img alt="forks" src="https://img.shields.io/github/forks/jamezx32/CVE-2019-0567">	<img alt="stars" src="https://img.shields.io/github/stars/jamezx32/CVE-2019-0567">
+- [00xAuto/MSEdge-CVE-2019-0567-Type-Confusion](https://github.com/00xAuto/MSEdge-CVE-2019-0567-Type-Confusion)	<img alt="forks" src="https://img.shields.io/github/forks/00xAuto/MSEdge-CVE-2019-0567-Type-Confusion">	<img alt="stars" src="https://img.shields.io/github/stars/00xAuto/MSEdge-CVE-2019-0567-Type-Confusion">
 
 ---
 ## CVE-2019-0257 (2019-02-15T18:29:00)
