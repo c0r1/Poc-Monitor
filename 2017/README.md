@@ -597,6 +597,7 @@
 - [Piyush-Tiwatne/struts-patch-gap-auditor](https://github.com/Piyush-Tiwatne/struts-patch-gap-auditor)	<img alt="forks" src="https://img.shields.io/github/forks/Piyush-Tiwatne/struts-patch-gap-auditor">	<img alt="stars" src="https://img.shields.io/github/stars/Piyush-Tiwatne/struts-patch-gap-auditor">
 - [GU-007/struts2-tool](https://github.com/GU-007/struts2-tool)	<img alt="forks" src="https://img.shields.io/github/forks/GU-007/struts2-tool">	<img alt="stars" src="https://img.shields.io/github/stars/GU-007/struts2-tool">
 - [NAIRBS/SC3010-Grp-33](https://github.com/NAIRBS/SC3010-Grp-33)	<img alt="forks" src="https://img.shields.io/github/forks/NAIRBS/SC3010-Grp-33">	<img alt="stars" src="https://img.shields.io/github/stars/NAIRBS/SC3010-Grp-33">
+- [initconf/CVE-2017-5638_struts](https://github.com/initconf/CVE-2017-5638_struts)	<img alt="forks" src="https://img.shields.io/github/forks/initconf/CVE-2017-5638_struts">	<img alt="stars" src="https://img.shields.io/github/stars/initconf/CVE-2017-5638_struts">
 
 ---
 ## CVE-2017-5618 ()
