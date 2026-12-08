@@ -7591,6 +7591,11 @@
 - [CyberCTF/vulhub-jetty-cve-2021-28164](https://github.com/CyberCTF/vulhub-jetty-cve-2021-28164)	<img alt="forks" src="https://img.shields.io/github/forks/CyberCTF/vulhub-jetty-cve-2021-28164">	<img alt="stars" src="https://img.shields.io/github/stars/CyberCTF/vulhub-jetty-cve-2021-28164">
 
 ---
+## CVE-2021-28139 ()
+> 
+- [guilhermefernandesk/CVE-2021-28139](https://github.com/guilhermefernandesk/CVE-2021-28139)	<img alt="forks" src="https://img.shields.io/github/forks/guilhermefernandesk/CVE-2021-28139">	<img alt="stars" src="https://img.shields.io/github/stars/guilhermefernandesk/CVE-2021-28139">
+
+---
 ## CVE-2021-28114 (2021-07-16T13:15:00)
 > Froala WYSIWYG Editor 3.2.6-1 is affected by XSS due to a namespace confusion during parsing.
 - [Live-Hack-CVE/CVE-2021-28114](https://github.com/Live-Hack-CVE/CVE-2021-28114)	<img alt="forks" src="https://img.shields.io/github/forks/Live-Hack-CVE/CVE-2021-28114">	<img alt="stars" src="https://img.shields.io/github/stars/Live-Hack-CVE/CVE-2021-28114">
