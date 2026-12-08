@@ -2414,6 +2414,9 @@
 - [CyberCTF/vulhub-httpd-cve-2021-42013](https://github.com/CyberCTF/vulhub-httpd-cve-2021-42013)	<img alt="forks" src="https://img.shields.io/github/forks/CyberCTF/vulhub-httpd-cve-2021-42013">	<img alt="stars" src="https://img.shields.io/github/stars/CyberCTF/vulhub-httpd-cve-2021-42013">
 - [mhd964/CVE-2021-42013](https://github.com/mhd964/CVE-2021-42013)	<img alt="forks" src="https://img.shields.io/github/forks/mhd964/CVE-2021-42013">	<img alt="stars" src="https://img.shields.io/github/stars/mhd964/CVE-2021-42013">
 - [wvverez/CVE-2021-42013](https://github.com/wvverez/CVE-2021-42013)	<img alt="forks" src="https://img.shields.io/github/forks/wvverez/CVE-2021-42013">	<img alt="stars" src="https://img.shields.io/github/stars/wvverez/CVE-2021-42013">
+- [moi404/CVE-2021-42013-PoC](https://github.com/moi404/CVE-2021-42013-PoC)	<img alt="forks" src="https://img.shields.io/github/forks/moi404/CVE-2021-42013-PoC">	<img alt="stars" src="https://img.shields.io/github/stars/moi404/CVE-2021-42013-PoC">
+- [oubellaismail/CVE-2021-41773-Lab](https://github.com/oubellaismail/CVE-2021-41773-Lab)	<img alt="forks" src="https://img.shields.io/github/forks/oubellaismail/CVE-2021-41773-Lab">	<img alt="stars" src="https://img.shields.io/github/stars/oubellaismail/CVE-2021-41773-Lab">
+- [buonguquaaa/soc-home-lab](https://github.com/buonguquaaa/soc-home-lab)	<img alt="forks" src="https://img.shields.io/github/forks/buonguquaaa/soc-home-lab">	<img alt="stars" src="https://img.shields.io/github/stars/buonguquaaa/soc-home-lab">
 
 ---
 ## CVE-2021-42010 (2022-10-24T14:15:00)
