@@ -3942,6 +3942,7 @@ This issue affects YARPP: from n/a through 5.30.10.
 - [remiBoudreau/CVE-2024-4367](https://github.com/remiBoudreau/CVE-2024-4367)	<img alt="forks" src="https://img.shields.io/github/forks/remiBoudreau/CVE-2024-4367">	<img alt="stars" src="https://img.shields.io/github/stars/remiBoudreau/CVE-2024-4367">
 - [SeVen-777777/cve-2024-4367-poc](https://github.com/SeVen-777777/cve-2024-4367-poc)	<img alt="forks" src="https://img.shields.io/github/forks/SeVen-777777/cve-2024-4367-poc">	<img alt="stars" src="https://img.shields.io/github/stars/SeVen-777777/cve-2024-4367-poc">
 - [toobunbo/CVE-2024-4367](https://github.com/toobunbo/CVE-2024-4367)	<img alt="forks" src="https://img.shields.io/github/forks/toobunbo/CVE-2024-4367">	<img alt="stars" src="https://img.shields.io/github/stars/toobunbo/CVE-2024-4367">
+- [crushforyou/CVE-2024-4367_payload](https://github.com/crushforyou/CVE-2024-4367_payload)	<img alt="forks" src="https://img.shields.io/github/forks/crushforyou/CVE-2024-4367_payload">	<img alt="stars" src="https://img.shields.io/github/stars/crushforyou/CVE-2024-4367_payload">
 
 ---
 ## CVE-2024-43639 ()
