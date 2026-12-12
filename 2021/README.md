@@ -2791,6 +2791,7 @@
 - [buonguquaaa/soc-home-lab](https://github.com/buonguquaaa/soc-home-lab)	<img alt="forks" src="https://img.shields.io/github/forks/buonguquaaa/soc-home-lab">	<img alt="stars" src="https://img.shields.io/github/stars/buonguquaaa/soc-home-lab">
 - [timerlut/-11](https://github.com/timerlut/-11)	<img alt="forks" src="https://img.shields.io/github/forks/timerlut/-11">	<img alt="stars" src="https://img.shields.io/github/stars/timerlut/-11">
 - [Sadia-tahir2309/Nuclei-Custom-Template](https://github.com/Sadia-tahir2309/Nuclei-Custom-Template)	<img alt="forks" src="https://img.shields.io/github/forks/Sadia-tahir2309/Nuclei-Custom-Template">	<img alt="stars" src="https://img.shields.io/github/stars/Sadia-tahir2309/Nuclei-Custom-Template">
+- [Bl00dr4yne/cve-2021-41773-lab](https://github.com/Bl00dr4yne/cve-2021-41773-lab)	<img alt="forks" src="https://img.shields.io/github/forks/Bl00dr4yne/cve-2021-41773-lab">	<img alt="stars" src="https://img.shields.io/github/stars/Bl00dr4yne/cve-2021-41773-lab">
 
 ---
 ## CVE-2021-41771 (2021-11-08T06:15:00)

@@ -6862,6 +6862,8 @@ If a principal is compromised it means the attacker would be able to retrieve ti
 - [mcpmark-eval-liuhezi/security-digest-modern-classics](https://github.com/mcpmark-eval-liuhezi/security-digest-modern-classics)	<img alt="forks" src="https://img.shields.io/github/forks/mcpmark-eval-liuhezi/security-digest-modern-classics">	<img alt="stars" src="https://img.shields.io/github/stars/mcpmark-eval-liuhezi/security-digest-modern-classics">
 - [Seif-Abdelhamid/tarball-tag-audit](https://github.com/Seif-Abdelhamid/tarball-tag-audit)	<img alt="forks" src="https://img.shields.io/github/forks/Seif-Abdelhamid/tarball-tag-audit">	<img alt="stars" src="https://img.shields.io/github/stars/Seif-Abdelhamid/tarball-tag-audit">
 - [Skytheguy7/xz-utils-case-study](https://github.com/Skytheguy7/xz-utils-case-study)	<img alt="forks" src="https://img.shields.io/github/forks/Skytheguy7/xz-utils-case-study">	<img alt="stars" src="https://img.shields.io/github/stars/Skytheguy7/xz-utils-case-study">
+- [yyerenburh/xz-cve-2024-3094-audit](https://github.com/yyerenburh/xz-cve-2024-3094-audit)	<img alt="forks" src="https://img.shields.io/github/forks/yyerenburh/xz-cve-2024-3094-audit">	<img alt="stars" src="https://img.shields.io/github/stars/yyerenburh/xz-cve-2024-3094-audit">
+- [Cruxia-Labs/campanile](https://github.com/Cruxia-Labs/campanile)	<img alt="forks" src="https://img.shields.io/github/forks/Cruxia-Labs/campanile">	<img alt="stars" src="https://img.shields.io/github/stars/Cruxia-Labs/campanile">
 
 ---
 ## CVE-2024-3090 (2024-03-30T13:15:00)
@@ -10999,6 +11001,11 @@ We recommend upgrading past commit f342de4e2f33e0e39165d8639387aa6c19dff660.
 - [b1nhack/CVE-2024-1086](https://github.com/b1nhack/CVE-2024-1086)	<img alt="forks" src="https://img.shields.io/github/forks/b1nhack/CVE-2024-1086">	<img alt="stars" src="https://img.shields.io/github/stars/b1nhack/CVE-2024-1086">
 - [garatc/bitpixie](https://github.com/garatc/bitpixie)	<img alt="forks" src="https://img.shields.io/github/forks/garatc/bitpixie">	<img alt="stars" src="https://img.shields.io/github/stars/garatc/bitpixie">
 - [Luisbuilds-data/cve-2024-1086-writeup](https://github.com/Luisbuilds-data/cve-2024-1086-writeup)	<img alt="forks" src="https://img.shields.io/github/forks/Luisbuilds-data/cve-2024-1086-writeup">	<img alt="stars" src="https://img.shields.io/github/stars/Luisbuilds-data/cve-2024-1086-writeup">
+- [JashanVirk07/cve-2024-1086-project](https://github.com/JashanVirk07/cve-2024-1086-project)	<img alt="forks" src="https://img.shields.io/github/forks/JashanVirk07/cve-2024-1086-project">	<img alt="stars" src="https://img.shields.io/github/stars/JashanVirk07/cve-2024-1086-project">
+- [mc493/kshield](https://github.com/mc493/kshield)	<img alt="forks" src="https://img.shields.io/github/forks/mc493/kshield">	<img alt="stars" src="https://img.shields.io/github/stars/mc493/kshield">
+- [Vedantk6403/KOOBE-Guard](https://github.com/Vedantk6403/KOOBE-Guard)	<img alt="forks" src="https://img.shields.io/github/forks/Vedantk6403/KOOBE-Guard">	<img alt="stars" src="https://img.shields.io/github/stars/Vedantk6403/KOOBE-Guard">
+- [dopaminauta/onetwoseven-writeup](https://github.com/dopaminauta/onetwoseven-writeup)	<img alt="forks" src="https://img.shields.io/github/forks/dopaminauta/onetwoseven-writeup">	<img alt="stars" src="https://img.shields.io/github/stars/dopaminauta/onetwoseven-writeup">
+- [JHarv613/CVE_2024_1086_vulnerability_check](https://github.com/JHarv613/CVE_2024_1086_vulnerability_check)	<img alt="forks" src="https://img.shields.io/github/forks/JHarv613/CVE_2024_1086_vulnerability_check">	<img alt="stars" src="https://img.shields.io/github/stars/JHarv613/CVE_2024_1086_vulnerability_check">
 
 ---
 ## CVE-2024-10858 ()

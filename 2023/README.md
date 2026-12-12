@@ -5336,6 +5336,7 @@ To prevent these attacks, users are recommended to upgrade to version 5.1.1 or a
 - [markutell/CVE-2023-33107-SO51A](https://github.com/markutell/CVE-2023-33107-SO51A)	<img alt="forks" src="https://img.shields.io/github/forks/markutell/CVE-2023-33107-SO51A">	<img alt="stars" src="https://img.shields.io/github/stars/markutell/CVE-2023-33107-SO51A">
 - [264312431/picohaxx](https://github.com/264312431/picohaxx)	<img alt="forks" src="https://img.shields.io/github/forks/264312431/picohaxx">	<img alt="stars" src="https://img.shields.io/github/stars/264312431/picohaxx">
 - [Xorriath/lg-velvet-eu-bootloader-unlock](https://github.com/Xorriath/lg-velvet-eu-bootloader-unlock)	<img alt="forks" src="https://img.shields.io/github/forks/Xorriath/lg-velvet-eu-bootloader-unlock">	<img alt="stars" src="https://img.shields.io/github/stars/Xorriath/lg-velvet-eu-bootloader-unlock">
+- [lokey0905/nokia34-cve-2023-33107](https://github.com/lokey0905/nokia34-cve-2023-33107)	<img alt="forks" src="https://img.shields.io/github/forks/lokey0905/nokia34-cve-2023-33107">	<img alt="stars" src="https://img.shields.io/github/stars/lokey0905/nokia34-cve-2023-33107">
 
 ---
 ## CVE-2023-33105 (2024-03-04T11:15:00)
