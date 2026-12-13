@@ -1863,6 +1863,7 @@ use after free.
 - [RxinnotRstar/CVE-2019-2215-ForMIpad4-NEW-GUI](https://github.com/RxinnotRstar/CVE-2019-2215-ForMIpad4-NEW-GUI)	<img alt="forks" src="https://img.shields.io/github/forks/RxinnotRstar/CVE-2019-2215-ForMIpad4-NEW-GUI">	<img alt="stars" src="https://img.shields.io/github/stars/RxinnotRstar/CVE-2019-2215-ForMIpad4-NEW-GUI">
 - [neohob/odinroot](https://github.com/neohob/odinroot)	<img alt="forks" src="https://img.shields.io/github/forks/neohob/odinroot">	<img alt="stars" src="https://img.shields.io/github/stars/neohob/odinroot">
 - [PerDaw/CVE-2019-2215-Samsung-SM-G930F](https://github.com/PerDaw/CVE-2019-2215-Samsung-SM-G930F)	<img alt="forks" src="https://img.shields.io/github/forks/PerDaw/CVE-2019-2215-Samsung-SM-G930F">	<img alt="stars" src="https://img.shields.io/github/stars/PerDaw/CVE-2019-2215-Samsung-SM-G930F">
+- [wzjwzjsd/cve-2019-2215-sagit-temp-root](https://github.com/wzjwzjsd/cve-2019-2215-sagit-temp-root)	<img alt="forks" src="https://img.shields.io/github/forks/wzjwzjsd/cve-2019-2215-sagit-temp-root">	<img alt="stars" src="https://img.shields.io/github/stars/wzjwzjsd/cve-2019-2215-sagit-temp-root">
 
 ---
 ## CVE-2019-2181 ()
@@ -3161,6 +3162,11 @@ use after free.
 > There is an out-of-bounds read in Exiv2::MrwImage::readMetadata in mrwimage.cpp in Exiv2 through 0.27.2.
 - [Live-Hack-CVE/CVE-2019-13504](https://github.com/Live-Hack-CVE/CVE-2019-13504)	<img alt="forks" src="https://img.shields.io/github/forks/Live-Hack-CVE/CVE-2019-13504">	<img alt="stars" src="https://img.shields.io/github/stars/Live-Hack-CVE/CVE-2019-13504">
 - [5l1v3r1/fuzzenv-exiv2](https://github.com/5l1v3r1/fuzzenv-exiv2)	<img alt="forks" src="https://img.shields.io/github/forks/5l1v3r1/fuzzenv-exiv2">	<img alt="stars" src="https://img.shields.io/github/stars/5l1v3r1/fuzzenv-exiv2">
+
+---
+## CVE-2019-13358 ()
+> 
+- [DevBlocks42/CVE-2019-13358](https://github.com/DevBlocks42/CVE-2019-13358)	<img alt="forks" src="https://img.shields.io/github/forks/DevBlocks42/CVE-2019-13358">	<img alt="stars" src="https://img.shields.io/github/stars/DevBlocks42/CVE-2019-13358">
 
 ---
 ## CVE-2019-1332 (2019-12-10T22:15:00)
