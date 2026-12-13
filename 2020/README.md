@@ -5518,6 +5518,11 @@
 - [Live-Hack-CVE/CVE-2020-10684](https://github.com/Live-Hack-CVE/CVE-2020-10684)	<img alt="forks" src="https://img.shields.io/github/forks/Live-Hack-CVE/CVE-2020-10684">	<img alt="stars" src="https://img.shields.io/github/stars/Live-Hack-CVE/CVE-2020-10684">
 
 ---
+## CVE-2020-10665 ()
+> 
+- [spaceraccoon/CVE-2020-10665](https://github.com/spaceraccoon/CVE-2020-10665)	<img alt="forks" src="https://img.shields.io/github/forks/spaceraccoon/CVE-2020-10665">	<img alt="stars" src="https://img.shields.io/github/stars/spaceraccoon/CVE-2020-10665">
+
+---
 ## CVE-2020-10627 (2021-12-01T16:15:00)
 > Insulet Omnipod Insulin Management System insulin pump product ID 19191 and 40160 is designed to communicate using a wireless RF with an Insulet manufactured Personal Diabetes Manager device. This wireless RF communication protocol does not properly implement authentication or authorization. An attacker with access to one of the affected insulin pump models may be able to modify and/or intercept data. This vulnerability could also allow attackers to change pump settings and control insulin delivery.
 - [Live-Hack-CVE/CVE-2020-10627](https://github.com/Live-Hack-CVE/CVE-2020-10627)	<img alt="forks" src="https://img.shields.io/github/forks/Live-Hack-CVE/CVE-2020-10627">	<img alt="stars" src="https://img.shields.io/github/stars/Live-Hack-CVE/CVE-2020-10627">
