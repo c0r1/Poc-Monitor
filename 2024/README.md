@@ -4937,6 +4937,11 @@ Substitutions in server context that use a backreferences or variables as the f
 - [syaifulandy/CVE-2024-38475](https://github.com/syaifulandy/CVE-2024-38475)	<img alt="forks" src="https://img.shields.io/github/forks/syaifulandy/CVE-2024-38475">	<img alt="stars" src="https://img.shields.io/github/stars/syaifulandy/CVE-2024-38475">
 
 ---
+## CVE-2024-38474 ()
+> 
+- [d13-l1t3/cve-2024-38474](https://github.com/d13-l1t3/cve-2024-38474)	<img alt="forks" src="https://img.shields.io/github/forks/d13-l1t3/cve-2024-38474">	<img alt="stars" src="https://img.shields.io/github/stars/d13-l1t3/cve-2024-38474">
+
+---
 ## CVE-2024-38473 (2024-07-01T19:15:00)
 > Encoding problem in mod_proxy in Apache HTTP Server 2.4.59 and earlier allows request URLs with incorrect encoding to be sent to backend services, potentially bypassing authentication via crafted requests.
 Users are recommended to upgrade to version 2.4.60, which fixes this issue.
@@ -9964,7 +9969,8 @@ See the release notes (https://confluence.atlassian.com/doc/confluence-release-n
 ---
 ## CVE-2024-21412 (2024-02-13T18:15:00)
 > Internet Shortcut Files Security Feature Bypass Vulnerability
-- [wr00t/CVE-2024-21412_Water-Hydra](https://github.com/wr00t/CVE-2024-21412_Water-Hydra)	<img alt="forks" src="https://img.shields.io/github/forks/wr00t/CVE-2024-21412_Water-Hydra">	<img alt="stars" src="https://img.shields.io/github/stars/wr00t/CVE-2024-21412_Water-Hydra">
+- [lsr00ter/CVE-2024-21412_Water-Hydra](https://github.com/lsr00ter/CVE-2024-21412_Water-Hydra)	<img alt="forks" src="https://img.shields.io/github/forks/lsr00ter/CVE-2024-21412_Water-Hydra">	<img alt="stars" src="https://img.shields.io/github/stars/lsr00ter/CVE-2024-21412_Water-Hydra">
+- [403F2E/CVE-2024-21412_Water-Hydra](https://github.com/403F2E/CVE-2024-21412_Water-Hydra)	<img alt="forks" src="https://img.shields.io/github/forks/403F2E/CVE-2024-21412_Water-Hydra">	<img alt="stars" src="https://img.shields.io/github/stars/403F2E/CVE-2024-21412_Water-Hydra">
 
 ---
 ## CVE-2024-21411 (2024-03-12T17:15:00)
