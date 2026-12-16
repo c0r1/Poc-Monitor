@@ -1798,6 +1798,7 @@ Users are recommended to upgrade to version 5.15.16, 5.16.7, 5.17.6, or 5.18.3, 
 - [basesixtythree/B63-POC-CVE-2023-46604](https://github.com/basesixtythree/B63-POC-CVE-2023-46604)	<img alt="forks" src="https://img.shields.io/github/forks/basesixtythree/B63-POC-CVE-2023-46604">	<img alt="stars" src="https://img.shields.io/github/stars/basesixtythree/B63-POC-CVE-2023-46604">
 - [Theocyg/CVE-2023-46604](https://github.com/Theocyg/CVE-2023-46604)	<img alt="forks" src="https://img.shields.io/github/forks/Theocyg/CVE-2023-46604">	<img alt="stars" src="https://img.shields.io/github/stars/Theocyg/CVE-2023-46604">
 - [krevetkqqq/cve-2023-46604-activemq-lab](https://github.com/krevetkqqq/cve-2023-46604-activemq-lab)	<img alt="forks" src="https://img.shields.io/github/forks/krevetkqqq/cve-2023-46604-activemq-lab">	<img alt="stars" src="https://img.shields.io/github/stars/krevetkqqq/cve-2023-46604-activemq-lab">
+- [Robzoly/alcad-activemq-cve-2023-46604-rce](https://github.com/Robzoly/alcad-activemq-cve-2023-46604-rce)	<img alt="forks" src="https://img.shields.io/github/forks/Robzoly/alcad-activemq-cve-2023-46604-rce">	<img alt="stars" src="https://img.shields.io/github/stars/Robzoly/alcad-activemq-cve-2023-46604-rce">
 
 ---
 ## CVE-2023-46501 (2023-11-07T18:15:00)

@@ -4940,6 +4940,7 @@ Substitutions in server context that use a backreferences or variables as the f
 ## CVE-2024-38474 ()
 > 
 - [d13-l1t3/cve-2024-38474](https://github.com/d13-l1t3/cve-2024-38474)	<img alt="forks" src="https://img.shields.io/github/forks/d13-l1t3/cve-2024-38474">	<img alt="stars" src="https://img.shields.io/github/stars/d13-l1t3/cve-2024-38474">
+- [mrmtwoj/apache-vulnerability-testing](https://github.com/mrmtwoj/apache-vulnerability-testing)	<img alt="forks" src="https://img.shields.io/github/forks/mrmtwoj/apache-vulnerability-testing">	<img alt="stars" src="https://img.shields.io/github/stars/mrmtwoj/apache-vulnerability-testing">
 
 ---
 ## CVE-2024-38473 (2024-07-01T19:15:00)
