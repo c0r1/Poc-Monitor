@@ -8822,6 +8822,7 @@
 - [zColdWater/vibeshield-cli](https://github.com/zColdWater/vibeshield-cli)	<img alt="forks" src="https://img.shields.io/github/forks/zColdWater/vibeshield-cli">	<img alt="stars" src="https://img.shields.io/github/stars/zColdWater/vibeshield-cli">
 - [dante2798/nextjs-cve-2025-29927-lab](https://github.com/dante2798/nextjs-cve-2025-29927-lab)	<img alt="forks" src="https://img.shields.io/github/forks/dante2798/nextjs-cve-2025-29927-lab">	<img alt="stars" src="https://img.shields.io/github/stars/dante2798/nextjs-cve-2025-29927-lab">
 - [Tw0side/cve-2025-29927-lab](https://github.com/Tw0side/cve-2025-29927-lab)	<img alt="forks" src="https://img.shields.io/github/forks/Tw0side/cve-2025-29927-lab">	<img alt="stars" src="https://img.shields.io/github/stars/Tw0side/cve-2025-29927-lab">
+- [Afrika-Vuln-Lab/js-web-nextjs-cve-2025-29927](https://github.com/Afrika-Vuln-Lab/js-web-nextjs-cve-2025-29927)	<img alt="forks" src="https://img.shields.io/github/forks/Afrika-Vuln-Lab/js-web-nextjs-cve-2025-29927">	<img alt="stars" src="https://img.shields.io/github/stars/Afrika-Vuln-Lab/js-web-nextjs-cve-2025-29927">
 
 ---
 ## CVE-2025-29891 ()
