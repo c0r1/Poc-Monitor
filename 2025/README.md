@@ -10870,6 +10870,7 @@
 - [Ghost-Bx1/cve-2025-1974-ingress-nginx-rce](https://github.com/Ghost-Bx1/cve-2025-1974-ingress-nginx-rce)	<img alt="forks" src="https://img.shields.io/github/forks/Ghost-Bx1/cve-2025-1974-ingress-nginx-rce">	<img alt="stars" src="https://img.shields.io/github/stars/Ghost-Bx1/cve-2025-1974-ingress-nginx-rce">
 - [Jonathan1010/CVE-2025-1974](https://github.com/Jonathan1010/CVE-2025-1974)	<img alt="forks" src="https://img.shields.io/github/forks/Jonathan1010/CVE-2025-1974">	<img alt="stars" src="https://img.shields.io/github/stars/Jonathan1010/CVE-2025-1974">
 - [y0gesh-verma/Blackash-CVE-2025-1974](https://github.com/y0gesh-verma/Blackash-CVE-2025-1974)	<img alt="forks" src="https://img.shields.io/github/forks/y0gesh-verma/Blackash-CVE-2025-1974">	<img alt="stars" src="https://img.shields.io/github/stars/y0gesh-verma/Blackash-CVE-2025-1974">
+- [dundun93/cve_2025_1974_poc](https://github.com/dundun93/cve_2025_1974_poc)	<img alt="forks" src="https://img.shields.io/github/forks/dundun93/cve_2025_1974_poc">	<img alt="stars" src="https://img.shields.io/github/stars/dundun93/cve_2025_1974_poc">
 
 ---
 ## CVE-2025-1913 ()
