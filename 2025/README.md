@@ -10744,6 +10744,11 @@
 - [Alex-Acero-Security/CVE-2025-20260-POC](https://github.com/Alex-Acero-Security/CVE-2025-20260-POC)	<img alt="forks" src="https://img.shields.io/github/forks/Alex-Acero-Security/CVE-2025-20260-POC">	<img alt="stars" src="https://img.shields.io/github/stars/Alex-Acero-Security/CVE-2025-20260-POC">
 
 ---
+## CVE-2025-2026 ()
+> 
+- [sweetpotatohack/iis-cve-2025-2026](https://github.com/sweetpotatohack/iis-cve-2025-2026)	<img alt="forks" src="https://img.shields.io/github/forks/sweetpotatohack/iis-cve-2025-2026">	<img alt="stars" src="https://img.shields.io/github/stars/sweetpotatohack/iis-cve-2025-2026">
+
+---
 ## CVE-2025-2025 ()
 > 
 - [SuJing-cy/CVE-2025-2025-52691-SmarterMail-Exp](https://github.com/SuJing-cy/CVE-2025-2025-52691-SmarterMail-Exp)	<img alt="forks" src="https://img.shields.io/github/forks/SuJing-cy/CVE-2025-2025-52691-SmarterMail-Exp">	<img alt="stars" src="https://img.shields.io/github/stars/SuJing-cy/CVE-2025-2025-52691-SmarterMail-Exp">
