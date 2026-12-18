@@ -2454,6 +2454,7 @@ use after free.
 - [rogerzeferino/cve-2019-17558-apache-solr-rce](https://github.com/rogerzeferino/cve-2019-17558-apache-solr-rce)	<img alt="forks" src="https://img.shields.io/github/forks/rogerzeferino/cve-2019-17558-apache-solr-rce">	<img alt="stars" src="https://img.shields.io/github/stars/rogerzeferino/cve-2019-17558-apache-solr-rce">
 - [thelostworldFree/CVE-2019-17558_Solr_Vul_Tool](https://github.com/thelostworldFree/CVE-2019-17558_Solr_Vul_Tool)	<img alt="forks" src="https://img.shields.io/github/forks/thelostworldFree/CVE-2019-17558_Solr_Vul_Tool">	<img alt="stars" src="https://img.shields.io/github/stars/thelostworldFree/CVE-2019-17558_Solr_Vul_Tool">
 - [CyberCTF/vulhub-solr-cve-2019-17558](https://github.com/CyberCTF/vulhub-solr-cve-2019-17558)	<img alt="forks" src="https://img.shields.io/github/forks/CyberCTF/vulhub-solr-cve-2019-17558">	<img alt="stars" src="https://img.shields.io/github/stars/CyberCTF/vulhub-solr-cve-2019-17558">
+- [komalprasadpandey241-cyber/cve-2019-17558](https://github.com/komalprasadpandey241-cyber/cve-2019-17558)	<img alt="forks" src="https://img.shields.io/github/forks/komalprasadpandey241-cyber/cve-2019-17558">	<img alt="stars" src="https://img.shields.io/github/stars/komalprasadpandey241-cyber/cve-2019-17558">
 
 ---
 ## CVE-2019-17531 (2019-10-12T21:15:00)
