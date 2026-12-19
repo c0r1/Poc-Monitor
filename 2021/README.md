@@ -694,6 +694,7 @@
 ## CVE-2021-44595 (2022-04-29T12:15:00)
 > Wondershare Dr. Fone Latest version as of 2021-12-06 is vulnerable to Incorrect Access Control. A normal user can send manually crafted packets to the ElevationService.exe and execute arbitrary code without any validation with SYSTEM privileges.
 - [Live-Hack-CVE/CVE-2021-44595](https://github.com/Live-Hack-CVE/CVE-2021-44595)	<img alt="forks" src="https://img.shields.io/github/forks/Live-Hack-CVE/CVE-2021-44595">	<img alt="stars" src="https://img.shields.io/github/stars/Live-Hack-CVE/CVE-2021-44595">
+- [hackpatato/cve-2021-44595](https://github.com/hackpatato/cve-2021-44595)	<img alt="forks" src="https://img.shields.io/github/forks/hackpatato/cve-2021-44595">	<img alt="stars" src="https://img.shields.io/github/stars/hackpatato/cve-2021-44595">
 
 ---
 ## CVE-2021-44537 (2022-01-15T21:15:00)
@@ -1483,12 +1484,14 @@
 - [Asbawy/GrafTraverse-CVE-2021-43798](https://github.com/Asbawy/GrafTraverse-CVE-2021-43798)	<img alt="forks" src="https://img.shields.io/github/forks/Asbawy/GrafTraverse-CVE-2021-43798">	<img alt="stars" src="https://img.shields.io/github/stars/Asbawy/GrafTraverse-CVE-2021-43798">
 - [Lim-ahmin/CVE-2021-43798](https://github.com/Lim-ahmin/CVE-2021-43798)	<img alt="forks" src="https://img.shields.io/github/forks/Lim-ahmin/CVE-2021-43798">	<img alt="stars" src="https://img.shields.io/github/stars/Lim-ahmin/CVE-2021-43798">
 - [sbimoxa/cve-2021-43798-lab](https://github.com/sbimoxa/cve-2021-43798-lab)	<img alt="forks" src="https://img.shields.io/github/forks/sbimoxa/cve-2021-43798-lab">	<img alt="stars" src="https://img.shields.io/github/stars/sbimoxa/cve-2021-43798-lab">
-- [Squ1shification/Grafana-Plugin-Enumerator-CVE-2021-43798](https://github.com/Squ1shification/Grafana-Plugin-Enumerator-CVE-2021-43798)	<img alt="forks" src="https://img.shields.io/github/forks/Squ1shification/Grafana-Plugin-Enumerator-CVE-2021-43798">	<img alt="stars" src="https://img.shields.io/github/stars/Squ1shification/Grafana-Plugin-Enumerator-CVE-2021-43798">
+- [Squ1shification/Grafana-Plugin-Enumerator](https://github.com/Squ1shification/Grafana-Plugin-Enumerator)	<img alt="forks" src="https://img.shields.io/github/forks/Squ1shification/Grafana-Plugin-Enumerator">	<img alt="stars" src="https://img.shields.io/github/stars/Squ1shification/Grafana-Plugin-Enumerator">
 - [khanna419/cve-2021-43798-lab](https://github.com/khanna419/cve-2021-43798-lab)	<img alt="forks" src="https://img.shields.io/github/forks/khanna419/cve-2021-43798-lab">	<img alt="stars" src="https://img.shields.io/github/stars/khanna419/cve-2021-43798-lab">
 - [CyberCTF/vulhub-grafana-cve-2021-43798](https://github.com/CyberCTF/vulhub-grafana-cve-2021-43798)	<img alt="forks" src="https://img.shields.io/github/forks/CyberCTF/vulhub-grafana-cve-2021-43798">	<img alt="stars" src="https://img.shields.io/github/stars/CyberCTF/vulhub-grafana-cve-2021-43798">
 - [str1keboo/CVE-2021-43798](https://github.com/str1keboo/CVE-2021-43798)	<img alt="forks" src="https://img.shields.io/github/forks/str1keboo/CVE-2021-43798">	<img alt="stars" src="https://img.shields.io/github/stars/str1keboo/CVE-2021-43798">
 - [Jiahe114514/hdu-is-lab1-secure-api](https://github.com/Jiahe114514/hdu-is-lab1-secure-api)	<img alt="forks" src="https://img.shields.io/github/forks/Jiahe114514/hdu-is-lab1-secure-api">	<img alt="stars" src="https://img.shields.io/github/stars/Jiahe114514/hdu-is-lab1-secure-api">
 - [shivamg2004/-INE_Shivam_Gupta_23104003](https://github.com/shivamg2004/-INE_Shivam_Gupta_23104003)	<img alt="forks" src="https://img.shields.io/github/forks/shivamg2004/-INE_Shivam_Gupta_23104003">	<img alt="stars" src="https://img.shields.io/github/stars/shivamg2004/-INE_Shivam_Gupta_23104003">
+- [airou999/CVE-2021-43798-Grafana-Directory-Traversal-PoC](https://github.com/airou999/CVE-2021-43798-Grafana-Directory-Traversal-PoC)	<img alt="forks" src="https://img.shields.io/github/forks/airou999/CVE-2021-43798-Grafana-Directory-Traversal-PoC">	<img alt="stars" src="https://img.shields.io/github/stars/airou999/CVE-2021-43798-Grafana-Directory-Traversal-PoC">
+- [Wobomba/grafana-decrypt](https://github.com/Wobomba/grafana-decrypt)	<img alt="forks" src="https://img.shields.io/github/forks/Wobomba/grafana-decrypt">	<img alt="stars" src="https://img.shields.io/github/stars/Wobomba/grafana-decrypt">
 
 ---
 ## CVE-2021-43797 (2021-12-09T19:15:00)
