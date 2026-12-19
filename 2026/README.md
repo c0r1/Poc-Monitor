@@ -169,6 +169,7 @@
 - [Yunnijian/CVE-2026-99235](https://github.com/Yunnijian/CVE-2026-99235)	<img alt="forks" src="https://img.shields.io/github/forks/Yunnijian/CVE-2026-99235">	<img alt="stars" src="https://img.shields.io/github/stars/Yunnijian/CVE-2026-99235">
 - [Type010/tracing-cve-2026-99235](https://github.com/Type010/tracing-cve-2026-99235)	<img alt="forks" src="https://img.shields.io/github/forks/Type010/tracing-cve-2026-99235">	<img alt="stars" src="https://img.shields.io/github/stars/Type010/tracing-cve-2026-99235">
 - [xiaohainb666/cve-2026-99235-vivo6.12](https://github.com/xiaohainb666/cve-2026-99235-vivo6.12)	<img alt="forks" src="https://img.shields.io/github/forks/xiaohainb666/cve-2026-99235-vivo6.12">	<img alt="stars" src="https://img.shields.io/github/stars/xiaohainb666/cve-2026-99235-vivo6.12">
+- [MaheshSharan/CVE-2026-99235-Vivo-T3_Ultra](https://github.com/MaheshSharan/CVE-2026-99235-Vivo-T3_Ultra)	<img alt="forks" src="https://img.shields.io/github/forks/MaheshSharan/CVE-2026-99235-Vivo-T3_Ultra">	<img alt="stars" src="https://img.shields.io/github/stars/MaheshSharan/CVE-2026-99235-Vivo-T3_Ultra">
 
 ---
 ## CVE-2026-99233 ()
@@ -8264,6 +8265,9 @@
 - [xiaquwan1001/P40pro-ghostlock](https://github.com/xiaquwan1001/P40pro-ghostlock)	<img alt="forks" src="https://img.shields.io/github/forks/xiaquwan1001/P40pro-ghostlock">	<img alt="stars" src="https://img.shields.io/github/stars/xiaquwan1001/P40pro-ghostlock">
 - [Huy-y/ghostlock-pisarro](https://github.com/Huy-y/ghostlock-pisarro)	<img alt="forks" src="https://img.shields.io/github/forks/Huy-y/ghostlock-pisarro">	<img alt="stars" src="https://img.shields.io/github/stars/Huy-y/ghostlock-pisarro">
 - [A8Cl233395/smartisan-r2-ghostlock-root](https://github.com/A8Cl233395/smartisan-r2-ghostlock-root)	<img alt="forks" src="https://img.shields.io/github/forks/A8Cl233395/smartisan-r2-ghostlock-root">	<img alt="stars" src="https://img.shields.io/github/stars/A8Cl233395/smartisan-r2-ghostlock-root">
+- [heyang1743/JAD-AL80-CVE-2026-43499](https://github.com/heyang1743/JAD-AL80-CVE-2026-43499)	<img alt="forks" src="https://img.shields.io/github/forks/heyang1743/JAD-AL80-CVE-2026-43499">	<img alt="stars" src="https://img.shields.io/github/stars/heyang1743/JAD-AL80-CVE-2026-43499">
+- [PRTS168/nubia-Z40Pro-temproot](https://github.com/PRTS168/nubia-Z40Pro-temproot)	<img alt="forks" src="https://img.shields.io/github/forks/PRTS168/nubia-Z40Pro-temproot">	<img alt="stars" src="https://img.shields.io/github/stars/PRTS168/nubia-Z40Pro-temproot">
+- [kknong/KernelSU-WLZ-AN00](https://github.com/kknong/KernelSU-WLZ-AN00)	<img alt="forks" src="https://img.shields.io/github/forks/kknong/KernelSU-WLZ-AN00">	<img alt="stars" src="https://img.shields.io/github/stars/kknong/KernelSU-WLZ-AN00">
 
 ---
 ## CVE-2026-43494 ()
@@ -11503,6 +11507,11 @@
 ## CVE-2026-30048 ()
 > 
 - [0xN4no/CVE-2026-30048](https://github.com/0xN4no/CVE-2026-30048)	<img alt="forks" src="https://img.shields.io/github/forks/0xN4no/CVE-2026-30048">	<img alt="stars" src="https://img.shields.io/github/stars/0xN4no/CVE-2026-30048">
+
+---
+## CVE-2026-30007 ()
+> 
+- [lordjerry0x01/nconvert-cve-2026-30007-rce-poc](https://github.com/lordjerry0x01/nconvert-cve-2026-30007-rce-poc)	<img alt="forks" src="https://img.shields.io/github/forks/lordjerry0x01/nconvert-cve-2026-30007-rce-poc">	<img alt="stars" src="https://img.shields.io/github/stars/lordjerry0x01/nconvert-cve-2026-30007-rce-poc">
 
 ---
 ## CVE-2026-29971 ()
@@ -15876,6 +15885,7 @@
 - [cybernerddd/NemesIIS-CVE-2026-142748-Exploit](https://github.com/cybernerddd/NemesIIS-CVE-2026-142748-Exploit)	<img alt="forks" src="https://img.shields.io/github/forks/cybernerddd/NemesIIS-CVE-2026-142748-Exploit">	<img alt="stars" src="https://img.shields.io/github/stars/cybernerddd/NemesIIS-CVE-2026-142748-Exploit">
 - [rbinrs666-collab/NemesIIS-CVE-2026-142748-main-ENGLISH](https://github.com/rbinrs666-collab/NemesIIS-CVE-2026-142748-main-ENGLISH)	<img alt="forks" src="https://img.shields.io/github/forks/rbinrs666-collab/NemesIIS-CVE-2026-142748-main-ENGLISH">	<img alt="stars" src="https://img.shields.io/github/stars/rbinrs666-collab/NemesIIS-CVE-2026-142748-main-ENGLISH">
 - [johnlodan/nemesiis-rce](https://github.com/johnlodan/nemesiis-rce)	<img alt="forks" src="https://img.shields.io/github/forks/johnlodan/nemesiis-rce">	<img alt="stars" src="https://img.shields.io/github/stars/johnlodan/nemesiis-rce">
+- [Thorarin/RotateMachineKeys](https://github.com/Thorarin/RotateMachineKeys)	<img alt="forks" src="https://img.shields.io/github/forks/Thorarin/RotateMachineKeys">	<img alt="stars" src="https://img.shields.io/github/stars/Thorarin/RotateMachineKeys">
 
 ---
 ## CVE-2026-142700 ()
@@ -17170,6 +17180,7 @@
 - [raikoit/security-tools](https://github.com/raikoit/security-tools)	<img alt="forks" src="https://img.shields.io/github/forks/raikoit/security-tools">	<img alt="stars" src="https://img.shields.io/github/stars/raikoit/security-tools">
 - [raikoit/CVE-2026-131524-cisco-asa-check](https://github.com/raikoit/CVE-2026-131524-cisco-asa-check)	<img alt="forks" src="https://img.shields.io/github/forks/raikoit/CVE-2026-131524-cisco-asa-check">	<img alt="stars" src="https://img.shields.io/github/stars/raikoit/CVE-2026-131524-cisco-asa-check">
 - [pjcampbe11/asaftd-vpn-detection](https://github.com/pjcampbe11/asaftd-vpn-detection)	<img alt="forks" src="https://img.shields.io/github/forks/pjcampbe11/asaftd-vpn-detection">	<img alt="stars" src="https://img.shields.io/github/stars/pjcampbe11/asaftd-vpn-detection">
+- [foxcornlab/cisco-asa-ftd-scanner](https://github.com/foxcornlab/cisco-asa-ftd-scanner)	<img alt="forks" src="https://img.shields.io/github/forks/foxcornlab/cisco-asa-ftd-scanner">	<img alt="stars" src="https://img.shields.io/github/stars/foxcornlab/cisco-asa-ftd-scanner">
 
 ---
 ## CVE-2026-13152 ()
