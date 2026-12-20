@@ -15025,6 +15025,11 @@
 - [IamDremig/CVE-2026-15598](https://github.com/IamDremig/CVE-2026-15598)	<img alt="forks" src="https://img.shields.io/github/forks/IamDremig/CVE-2026-15598">	<img alt="stars" src="https://img.shields.io/github/stars/IamDremig/CVE-2026-15598">
 
 ---
+## CVE-2026-155970 ()
+> 
+- [miguelgonpam/CVE-2026-155970](https://github.com/miguelgonpam/CVE-2026-155970)	<img alt="forks" src="https://img.shields.io/github/forks/miguelgonpam/CVE-2026-155970">	<img alt="stars" src="https://img.shields.io/github/stars/miguelgonpam/CVE-2026-155970">
+
+---
 ## CVE-2026-155908 ()
 > 
 - [googlesky/CVE-2026-155908](https://github.com/googlesky/CVE-2026-155908)	<img alt="forks" src="https://img.shields.io/github/forks/googlesky/CVE-2026-155908">	<img alt="stars" src="https://img.shields.io/github/stars/googlesky/CVE-2026-155908">
@@ -15117,6 +15122,11 @@
 ## CVE-2026-152762 ()
 > 
 - [googlesky/CVE-2026-152762](https://github.com/googlesky/CVE-2026-152762)	<img alt="forks" src="https://img.shields.io/github/forks/googlesky/CVE-2026-152762">	<img alt="stars" src="https://img.shields.io/github/stars/googlesky/CVE-2026-152762">
+
+---
+## CVE-2026-152654 ()
+> 
+- [0x45dd/CVE-2026-152654](https://github.com/0x45dd/CVE-2026-152654)	<img alt="forks" src="https://img.shields.io/github/forks/0x45dd/CVE-2026-152654">	<img alt="stars" src="https://img.shields.io/github/stars/0x45dd/CVE-2026-152654">
 
 ---
 ## CVE-2026-152634 ()
@@ -15635,6 +15645,7 @@
 - [badrelhouari/cve-2026-143945](https://github.com/badrelhouari/cve-2026-143945)	<img alt="forks" src="https://img.shields.io/github/forks/badrelhouari/cve-2026-143945">	<img alt="stars" src="https://img.shields.io/github/stars/badrelhouari/cve-2026-143945">
 - [dringrayson/cve-2026-143945](https://github.com/dringrayson/cve-2026-143945)	<img alt="forks" src="https://img.shields.io/github/forks/dringrayson/cve-2026-143945">	<img alt="stars" src="https://img.shields.io/github/stars/dringrayson/cve-2026-143945">
 - [scriptssniper/CVE-2026-143945](https://github.com/scriptssniper/CVE-2026-143945)	<img alt="forks" src="https://img.shields.io/github/forks/scriptssniper/CVE-2026-143945">	<img alt="stars" src="https://img.shields.io/github/stars/scriptssniper/CVE-2026-143945">
+- [olise-j/CVE-2026-143945-poc](https://github.com/olise-j/CVE-2026-143945-poc)	<img alt="forks" src="https://img.shields.io/github/forks/olise-j/CVE-2026-143945-poc">	<img alt="stars" src="https://img.shields.io/github/stars/olise-j/CVE-2026-143945-poc">
 
 ---
 ## CVE-2026-14382 ()
