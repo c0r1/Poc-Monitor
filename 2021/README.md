@@ -2237,6 +2237,11 @@
 - [7BitsTeam/exch_CVE-2021-42321](https://github.com/7BitsTeam/exch_CVE-2021-42321)	<img alt="forks" src="https://img.shields.io/github/forks/7BitsTeam/exch_CVE-2021-42321">	<img alt="stars" src="https://img.shields.io/github/stars/7BitsTeam/exch_CVE-2021-42321">
 
 ---
+## CVE-2021-42278 ()
+> 
+- [araizcorp/CVE-2021-42278-CVE-2021-42287-FROSTPAC](https://github.com/araizcorp/CVE-2021-42278-CVE-2021-42287-FROSTPAC)	<img alt="forks" src="https://img.shields.io/github/forks/araizcorp/CVE-2021-42278-CVE-2021-42287-FROSTPAC">	<img alt="stars" src="https://img.shields.io/github/stars/araizcorp/CVE-2021-42278-CVE-2021-42287-FROSTPAC">
+
+---
 ## CVE-2021-42237 (2021-11-05T10:15:00)
 > Sitecore XP 7.5 Initial Release to Sitecore XP 8.2 Update-7 is vulnerable to an insecure deserialization attack where it is possible to achieve remote command execution on the machine. No authentication or special configuration is required to exploit this vulnerability.
 - [vesperp/CVE-2021-42237-SiteCore-XP](https://github.com/vesperp/CVE-2021-42237-SiteCore-XP)	<img alt="forks" src="https://img.shields.io/github/forks/vesperp/CVE-2021-42237-SiteCore-XP">	<img alt="stars" src="https://img.shields.io/github/stars/vesperp/CVE-2021-42237-SiteCore-XP">
