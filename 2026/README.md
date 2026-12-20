@@ -79,7 +79,7 @@
 - [FatBrother1/hapt-99491](https://github.com/FatBrother1/hapt-99491)	<img alt="forks" src="https://img.shields.io/github/forks/FatBrother1/hapt-99491">	<img alt="stars" src="https://img.shields.io/github/stars/FatBrother1/hapt-99491">
 - [Rachamchen/CVE-2026-99491-iQOO12-10.5-port](https://github.com/Rachamchen/CVE-2026-99491-iQOO12-10.5-port)	<img alt="forks" src="https://img.shields.io/github/forks/Rachamchen/CVE-2026-99491-iQOO12-10.5-port">	<img alt="stars" src="https://img.shields.io/github/stars/Rachamchen/CVE-2026-99491-iQOO12-10.5-port">
 - [gsmchen/CVE-2026-99491-SAMSUNG-S25-POC](https://github.com/gsmchen/CVE-2026-99491-SAMSUNG-S25-POC)	<img alt="forks" src="https://img.shields.io/github/forks/gsmchen/CVE-2026-99491-SAMSUNG-S25-POC">	<img alt="stars" src="https://img.shields.io/github/stars/gsmchen/CVE-2026-99491-SAMSUNG-S25-POC">
-- [MaheshSharan/T3Ultra-CVE-2026-99491](https://github.com/MaheshSharan/T3Ultra-CVE-2026-99491)	<img alt="forks" src="https://img.shields.io/github/forks/MaheshSharan/T3Ultra-CVE-2026-99491">	<img alt="stars" src="https://img.shields.io/github/stars/MaheshSharan/T3Ultra-CVE-2026-99491">
+- [MaheshSharan/Vivo-T3Ultra-CVE-2026-99491](https://github.com/MaheshSharan/Vivo-T3Ultra-CVE-2026-99491)	<img alt="forks" src="https://img.shields.io/github/forks/MaheshSharan/Vivo-T3Ultra-CVE-2026-99491">	<img alt="stars" src="https://img.shields.io/github/stars/MaheshSharan/Vivo-T3Ultra-CVE-2026-99491">
 - [Shiho-Patch/xiaowan12-cve-2026-99491-kernel-elevate](https://github.com/Shiho-Patch/xiaowan12-cve-2026-99491-kernel-elevate)	<img alt="forks" src="https://img.shields.io/github/forks/Shiho-Patch/xiaowan12-cve-2026-99491-kernel-elevate">	<img alt="stars" src="https://img.shields.io/github/stars/Shiho-Patch/xiaowan12-cve-2026-99491-kernel-elevate">
 - [Shiho-Patch/cve-2026-99491-kernel-elevate](https://github.com/Shiho-Patch/cve-2026-99491-kernel-elevate)	<img alt="forks" src="https://img.shields.io/github/forks/Shiho-Patch/cve-2026-99491-kernel-elevate">	<img alt="stars" src="https://img.shields.io/github/stars/Shiho-Patch/cve-2026-99491-kernel-elevate">
 - [Yukaneko520/RootMyZ9Turbo](https://github.com/Yukaneko520/RootMyZ9Turbo)	<img alt="forks" src="https://img.shields.io/github/forks/Yukaneko520/RootMyZ9Turbo">	<img alt="stars" src="https://img.shields.io/github/stars/Yukaneko520/RootMyZ9Turbo">
@@ -93,6 +93,15 @@
 - [xiaoyuyu6420/GTPro-TempRoot](https://github.com/xiaoyuyu6420/GTPro-TempRoot)	<img alt="forks" src="https://img.shields.io/github/forks/xiaoyuyu6420/GTPro-TempRoot">	<img alt="stars" src="https://img.shields.io/github/stars/xiaoyuyu6420/GTPro-TempRoot">
 - [antisuck/KSU_installer](https://github.com/antisuck/KSU_installer)	<img alt="forks" src="https://img.shields.io/github/forks/antisuck/KSU_installer">	<img alt="stars" src="https://img.shields.io/github/stars/antisuck/KSU_installer">
 - [YOUIMARK/cve-2026-99491-vivo-x100s-temproot](https://github.com/YOUIMARK/cve-2026-99491-vivo-x100s-temproot)	<img alt="forks" src="https://img.shields.io/github/forks/YOUIMARK/cve-2026-99491-vivo-x100s-temproot">	<img alt="stars" src="https://img.shields.io/github/stars/YOUIMARK/cve-2026-99491-vivo-x100s-temproot">
+- [aeroheaven/cve-2026-99491-kernel-elevate](https://github.com/aeroheaven/cve-2026-99491-kernel-elevate)	<img alt="forks" src="https://img.shields.io/github/forks/aeroheaven/cve-2026-99491-kernel-elevate">	<img alt="stars" src="https://img.shields.io/github/stars/aeroheaven/cve-2026-99491-kernel-elevate">
+- [shunyungwang/Root-My-Galaxy-S25](https://github.com/shunyungwang/Root-My-Galaxy-S25)	<img alt="forks" src="https://img.shields.io/github/forks/shunyungwang/Root-My-Galaxy-S25">	<img alt="stars" src="https://img.shields.io/github/stars/shunyungwang/Root-My-Galaxy-S25">
+- [cv-superding/stepx-neo-temp-root](https://github.com/cv-superding/stepx-neo-temp-root)	<img alt="forks" src="https://img.shields.io/github/forks/cv-superding/stepx-neo-temp-root">	<img alt="stars" src="https://img.shields.io/github/stars/cv-superding/stepx-neo-temp-root">
+- [touchscale/Oplus-Multi-Root](https://github.com/touchscale/Oplus-Multi-Root)	<img alt="forks" src="https://img.shields.io/github/forks/touchscale/Oplus-Multi-Root">	<img alt="stars" src="https://img.shields.io/github/stars/touchscale/Oplus-Multi-Root">
+- [Cast131/uhidroot](https://github.com/Cast131/uhidroot)	<img alt="forks" src="https://img.shields.io/github/forks/Cast131/uhidroot">	<img alt="stars" src="https://img.shields.io/github/stars/Cast131/uhidroot">
+- [LJ6776/HonorTempRoot](https://github.com/LJ6776/HonorTempRoot)	<img alt="forks" src="https://img.shields.io/github/forks/LJ6776/HonorTempRoot">	<img alt="stars" src="https://img.shields.io/github/stars/LJ6776/HonorTempRoot">
+- [mense/S24U-99491-RootTimer](https://github.com/mense/S24U-99491-RootTimer)	<img alt="forks" src="https://img.shields.io/github/forks/mense/S24U-99491-RootTimer">	<img alt="stars" src="https://img.shields.io/github/stars/mense/S24U-99491-RootTimer">
+- [jonrazta89/1Root-S26](https://github.com/jonrazta89/1Root-S26)	<img alt="forks" src="https://img.shields.io/github/forks/jonrazta89/1Root-S26">	<img alt="stars" src="https://img.shields.io/github/stars/jonrazta89/1Root-S26">
+- [dimashkrutoi88-lab/KSU_installer](https://github.com/dimashkrutoi88-lab/KSU_installer)	<img alt="forks" src="https://img.shields.io/github/forks/dimashkrutoi88-lab/KSU_installer">	<img alt="stars" src="https://img.shields.io/github/stars/dimashkrutoi88-lab/KSU_installer">
 
 ---
 ## CVE-2026-99490 ()
@@ -17680,6 +17689,7 @@
 - [moldabekov/cve-2026-127227](https://github.com/moldabekov/cve-2026-127227)	<img alt="forks" src="https://img.shields.io/github/forks/moldabekov/cve-2026-127227">	<img alt="stars" src="https://img.shields.io/github/stars/moldabekov/cve-2026-127227">
 - [Dancan254/keycloak-cve-2026-127227](https://github.com/Dancan254/keycloak-cve-2026-127227)	<img alt="forks" src="https://img.shields.io/github/forks/Dancan254/keycloak-cve-2026-127227">	<img alt="stars" src="https://img.shields.io/github/stars/Dancan254/keycloak-cve-2026-127227">
 - [techdevfun/brokerreach](https://github.com/techdevfun/brokerreach)	<img alt="forks" src="https://img.shields.io/github/forks/techdevfun/brokerreach">	<img alt="stars" src="https://img.shields.io/github/stars/techdevfun/brokerreach">
+- [BlackHatExploitation/CVE-2026-127227](https://github.com/BlackHatExploitation/CVE-2026-127227)	<img alt="forks" src="https://img.shields.io/github/forks/BlackHatExploitation/CVE-2026-127227">	<img alt="stars" src="https://img.shields.io/github/stars/BlackHatExploitation/CVE-2026-127227">
 
 ---
 ## CVE-2026-127222 ()
@@ -19332,6 +19342,11 @@
 ## CVE-2026-11450 ()
 > 
 - [Hunt-Benito/glinet-beryl-ax-triple-rce-cve-2026-11450-11451-11452-unauthenticated-root-on-travel-router](https://github.com/Hunt-Benito/glinet-beryl-ax-triple-rce-cve-2026-11450-11451-11452-unauthenticated-root-on-travel-router)	<img alt="forks" src="https://img.shields.io/github/forks/Hunt-Benito/glinet-beryl-ax-triple-rce-cve-2026-11450-11451-11452-unauthenticated-root-on-travel-router">	<img alt="stars" src="https://img.shields.io/github/stars/Hunt-Benito/glinet-beryl-ax-triple-rce-cve-2026-11450-11451-11452-unauthenticated-root-on-travel-router">
+
+---
+## CVE-2026-114461 ()
+> 
+- [shinyColumn/CVE-2026-114461](https://github.com/shinyColumn/CVE-2026-114461)	<img alt="forks" src="https://img.shields.io/github/forks/shinyColumn/CVE-2026-114461">	<img alt="stars" src="https://img.shields.io/github/stars/shinyColumn/CVE-2026-114461">
 
 ---
 ## CVE-2026-114432 ()
