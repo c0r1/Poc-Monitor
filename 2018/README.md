@@ -2219,6 +2219,8 @@
 - [johnyProDev/CVE-2018-1002200-Plexus-Archiver-Study](https://github.com/johnyProDev/CVE-2018-1002200-Plexus-Archiver-Study)	<img alt="forks" src="https://img.shields.io/github/forks/johnyProDev/CVE-2018-1002200-Plexus-Archiver-Study">	<img alt="stars" src="https://img.shields.io/github/stars/johnyProDev/CVE-2018-1002200-Plexus-Archiver-Study">
 - [johnyProDev/CVE-2018-1002200-PoC](https://github.com/johnyProDev/CVE-2018-1002200-PoC)	<img alt="forks" src="https://img.shields.io/github/forks/johnyProDev/CVE-2018-1002200-PoC">	<img alt="stars" src="https://img.shields.io/github/stars/johnyProDev/CVE-2018-1002200-PoC">
 - [johnyProDev/CVE-2018-1002200-Writeup](https://github.com/johnyProDev/CVE-2018-1002200-Writeup)	<img alt="forks" src="https://img.shields.io/github/forks/johnyProDev/CVE-2018-1002200-Writeup">	<img alt="stars" src="https://img.shields.io/github/stars/johnyProDev/CVE-2018-1002200-Writeup">
+- [johnyProDev/CVE-2018-1002200-Essay](https://github.com/johnyProDev/CVE-2018-1002200-Essay)	<img alt="forks" src="https://img.shields.io/github/forks/johnyProDev/CVE-2018-1002200-Essay">	<img alt="stars" src="https://img.shields.io/github/stars/johnyProDev/CVE-2018-1002200-Essay">
+- [johnyProDev/CVE-2018-1002200-Analysis-Detection-Modelling](https://github.com/johnyProDev/CVE-2018-1002200-Analysis-Detection-Modelling)	<img alt="forks" src="https://img.shields.io/github/forks/johnyProDev/CVE-2018-1002200-Analysis-Detection-Modelling">	<img alt="stars" src="https://img.shields.io/github/stars/johnyProDev/CVE-2018-1002200-Analysis-Detection-Modelling">
 
 ---
 ## CVE-2018-1000873 ()
