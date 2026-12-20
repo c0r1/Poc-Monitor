@@ -4426,6 +4426,7 @@
 - [zavisco/CVE-2026-64849.yaml](https://github.com/zavisco/CVE-2026-64849.yaml)	<img alt="forks" src="https://img.shields.io/github/forks/zavisco/CVE-2026-64849.yaml">	<img alt="stars" src="https://img.shields.io/github/stars/zavisco/CVE-2026-64849.yaml">
 - [isaca0315/CVE-2026-64849-poc-lab](https://github.com/isaca0315/CVE-2026-64849-poc-lab)	<img alt="forks" src="https://img.shields.io/github/forks/isaca0315/CVE-2026-64849-poc-lab">	<img alt="stars" src="https://img.shields.io/github/stars/isaca0315/CVE-2026-64849-poc-lab">
 - [maxprog-svg/CVE-2026-64849](https://github.com/maxprog-svg/CVE-2026-64849)	<img alt="forks" src="https://img.shields.io/github/forks/maxprog-svg/CVE-2026-64849">	<img alt="stars" src="https://img.shields.io/github/stars/maxprog-svg/CVE-2026-64849">
+- [federiconbaez/cortex9-mlflow-webhook-dns-rebinding-toctou-model](https://github.com/federiconbaez/cortex9-mlflow-webhook-dns-rebinding-toctou-model)	<img alt="forks" src="https://img.shields.io/github/forks/federiconbaez/cortex9-mlflow-webhook-dns-rebinding-toctou-model">	<img alt="stars" src="https://img.shields.io/github/stars/federiconbaez/cortex9-mlflow-webhook-dns-rebinding-toctou-model">
 
 ---
 ## CVE-2026-64824 ()
@@ -5853,6 +5854,7 @@
 - [sfewer-r7/CVE-2026-55040](https://github.com/sfewer-r7/CVE-2026-55040)	<img alt="forks" src="https://img.shields.io/github/forks/sfewer-r7/CVE-2026-55040">	<img alt="stars" src="https://img.shields.io/github/stars/sfewer-r7/CVE-2026-55040">
 - [l0ggg/CVE-2026-55040](https://github.com/l0ggg/CVE-2026-55040)	<img alt="forks" src="https://img.shields.io/github/forks/l0ggg/CVE-2026-55040">	<img alt="stars" src="https://img.shields.io/github/stars/l0ggg/CVE-2026-55040">
 - [maxprog-svg/CVE-2026-55040-Mass-Exploit](https://github.com/maxprog-svg/CVE-2026-55040-Mass-Exploit)	<img alt="forks" src="https://img.shields.io/github/forks/maxprog-svg/CVE-2026-55040-Mass-Exploit">	<img alt="stars" src="https://img.shields.io/github/stars/maxprog-svg/CVE-2026-55040-Mass-Exploit">
+- [virologi-info/mssharepoint-scanner](https://github.com/virologi-info/mssharepoint-scanner)	<img alt="forks" src="https://img.shields.io/github/forks/virologi-info/mssharepoint-scanner">	<img alt="stars" src="https://img.shields.io/github/stars/virologi-info/mssharepoint-scanner">
 
 ---
 ## CVE-2026-54998 ()
@@ -10576,6 +10578,7 @@
 - [K3ysTr0K3R/CVE-2026-33017](https://github.com/K3ysTr0K3R/CVE-2026-33017)	<img alt="forks" src="https://img.shields.io/github/forks/K3ysTr0K3R/CVE-2026-33017">	<img alt="stars" src="https://img.shields.io/github/stars/K3ysTr0K3R/CVE-2026-33017">
 - [NSK-394/kavach-loop](https://github.com/NSK-394/kavach-loop)	<img alt="forks" src="https://img.shields.io/github/forks/NSK-394/kavach-loop">	<img alt="stars" src="https://img.shields.io/github/stars/NSK-394/kavach-loop">
 - [HackfutSecRoot/LangFlow-Rce](https://github.com/HackfutSecRoot/LangFlow-Rce)	<img alt="forks" src="https://img.shields.io/github/forks/HackfutSecRoot/LangFlow-Rce">	<img alt="stars" src="https://img.shields.io/github/stars/HackfutSecRoot/LangFlow-Rce">
+- [OmarllAli/CVE-2026-33017-Langflow-RCE](https://github.com/OmarllAli/CVE-2026-33017-Langflow-RCE)	<img alt="forks" src="https://img.shields.io/github/forks/OmarllAli/CVE-2026-33017-Langflow-RCE">	<img alt="stars" src="https://img.shields.io/github/stars/OmarllAli/CVE-2026-33017-Langflow-RCE">
 
 ---
 ## CVE-2026-3300 ()
@@ -15743,6 +15746,7 @@
 - [BeiChouA/UAR-Android-CVE-2026-143466](https://github.com/BeiChouA/UAR-Android-CVE-2026-143466)	<img alt="forks" src="https://img.shields.io/github/forks/BeiChouA/UAR-Android-CVE-2026-143466">	<img alt="stars" src="https://img.shields.io/github/stars/BeiChouA/UAR-Android-CVE-2026-143466">
 - [FuckYourAndroid/UAR-Android-CVE-2026-143466](https://github.com/FuckYourAndroid/UAR-Android-CVE-2026-143466)	<img alt="forks" src="https://img.shields.io/github/forks/FuckYourAndroid/UAR-Android-CVE-2026-143466">	<img alt="stars" src="https://img.shields.io/github/stars/FuckYourAndroid/UAR-Android-CVE-2026-143466">
 - [FuckYourAndroid/CVE-2026-143466](https://github.com/FuckYourAndroid/CVE-2026-143466)	<img alt="forks" src="https://img.shields.io/github/forks/FuckYourAndroid/CVE-2026-143466">	<img alt="stars" src="https://img.shields.io/github/stars/FuckYourAndroid/CVE-2026-143466">
+- [mingyu0401/CVE-2026-143466-6.12.81](https://github.com/mingyu0401/CVE-2026-143466-6.12.81)	<img alt="forks" src="https://img.shields.io/github/forks/mingyu0401/CVE-2026-143466-6.12.81">	<img alt="stars" src="https://img.shields.io/github/stars/mingyu0401/CVE-2026-143466-6.12.81">
 
 ---
 ## CVE-2026-1434 ()
