@@ -8840,6 +8840,7 @@
 - [Tw0side/cve-2025-29927-lab](https://github.com/Tw0side/cve-2025-29927-lab)	<img alt="forks" src="https://img.shields.io/github/forks/Tw0side/cve-2025-29927-lab">	<img alt="stars" src="https://img.shields.io/github/stars/Tw0side/cve-2025-29927-lab">
 - [Afrika-Vuln-Lab/js-web-nextjs-cve-2025-29927](https://github.com/Afrika-Vuln-Lab/js-web-nextjs-cve-2025-29927)	<img alt="forks" src="https://img.shields.io/github/forks/Afrika-Vuln-Lab/js-web-nextjs-cve-2025-29927">	<img alt="stars" src="https://img.shields.io/github/stars/Afrika-Vuln-Lab/js-web-nextjs-cve-2025-29927">
 - [elmatador27/cve-2025-29927-nextjs-check](https://github.com/elmatador27/cve-2025-29927-nextjs-check)	<img alt="forks" src="https://img.shields.io/github/forks/elmatador27/cve-2025-29927-nextjs-check">	<img alt="stars" src="https://img.shields.io/github/stars/elmatador27/cve-2025-29927-nextjs-check">
+- [0x45dd/CVE-2025-29927](https://github.com/0x45dd/CVE-2025-29927)	<img alt="forks" src="https://img.shields.io/github/forks/0x45dd/CVE-2025-29927">	<img alt="stars" src="https://img.shields.io/github/stars/0x45dd/CVE-2025-29927">
 
 ---
 ## CVE-2025-29891 ()
