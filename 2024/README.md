@@ -2726,6 +2726,11 @@ length to be included in the checksum calculation is fully consumed.
 - [Dudasantluiz/Triagem-de-Explora-o-CVE-2024-49138-detectada](https://github.com/Dudasantluiz/Triagem-de-Explora-o-CVE-2024-49138-detectada)	<img alt="forks" src="https://img.shields.io/github/forks/Dudasantluiz/Triagem-de-Explora-o-CVE-2024-49138-detectada">	<img alt="stars" src="https://img.shields.io/github/stars/Dudasantluiz/Triagem-de-Explora-o-CVE-2024-49138-detectada">
 
 ---
+## CVE-2024-49133 ()
+> 
+- [overgrowncarrot1/CVE-2024-49133_RoundCube_ReverseShell](https://github.com/overgrowncarrot1/CVE-2024-49133_RoundCube_ReverseShell)	<img alt="forks" src="https://img.shields.io/github/forks/overgrowncarrot1/CVE-2024-49133_RoundCube_ReverseShell">	<img alt="stars" src="https://img.shields.io/github/stars/overgrowncarrot1/CVE-2024-49133_RoundCube_ReverseShell">
+
+---
 ## CVE-2024-49113 ()
 > 
 - [SafeBreach-Labs/CVE-2024-49113](https://github.com/SafeBreach-Labs/CVE-2024-49113)	<img alt="forks" src="https://img.shields.io/github/forks/SafeBreach-Labs/CVE-2024-49113">	<img alt="stars" src="https://img.shields.io/github/stars/SafeBreach-Labs/CVE-2024-49113">
@@ -4367,6 +4372,11 @@ Successful exploitation of this vulnerability could allow the attacker to access
 - [muhmad-umair/CVE-2024-415770-ssrf-rce](https://github.com/muhmad-umair/CVE-2024-415770-ssrf-rce)	<img alt="forks" src="https://img.shields.io/github/forks/muhmad-umair/CVE-2024-415770-ssrf-rce">	<img alt="stars" src="https://img.shields.io/github/stars/muhmad-umair/CVE-2024-415770-ssrf-rce">
 - [thisisveryfunny/CVE-2024-41570-Havoc-C2-RCE](https://github.com/thisisveryfunny/CVE-2024-41570-Havoc-C2-RCE)	<img alt="forks" src="https://img.shields.io/github/forks/thisisveryfunny/CVE-2024-41570-Havoc-C2-RCE">	<img alt="stars" src="https://img.shields.io/github/stars/thisisveryfunny/CVE-2024-41570-Havoc-C2-RCE">
 - [HimmeL-Byte/CVE-2024-41570-SSRF-RCE](https://github.com/HimmeL-Byte/CVE-2024-41570-SSRF-RCE)	<img alt="forks" src="https://img.shields.io/github/forks/HimmeL-Byte/CVE-2024-41570-SSRF-RCE">	<img alt="stars" src="https://img.shields.io/github/stars/HimmeL-Byte/CVE-2024-41570-SSRF-RCE">
+
+---
+## CVE-2024-41488 ()
+> 
+- [kele2016/CVE-2024-41488](https://github.com/kele2016/CVE-2024-41488)	<img alt="forks" src="https://img.shields.io/github/forks/kele2016/CVE-2024-41488">	<img alt="stars" src="https://img.shields.io/github/stars/kele2016/CVE-2024-41488">
 
 ---
 ## CVE-2024-41453 ()
