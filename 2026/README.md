@@ -165,6 +165,11 @@
 - [h0rn3t/noisytcp-lab](https://github.com/h0rn3t/noisytcp-lab)	<img alt="forks" src="https://img.shields.io/github/forks/h0rn3t/noisytcp-lab">	<img alt="stars" src="https://img.shields.io/github/stars/h0rn3t/noisytcp-lab">
 
 ---
+## CVE-2026-99284 ()
+> 
+- [Foresight5247/CVE-2026-99284-alpine-poc](https://github.com/Foresight5247/CVE-2026-99284-alpine-poc)	<img alt="forks" src="https://img.shields.io/github/forks/Foresight5247/CVE-2026-99284-alpine-poc">	<img alt="stars" src="https://img.shields.io/github/stars/Foresight5247/CVE-2026-99284-alpine-poc">
+
+---
 ## CVE-2026-99273 ()
 > 
 - [googlesky/CVE-2026-99273](https://github.com/googlesky/CVE-2026-99273)	<img alt="forks" src="https://img.shields.io/github/forks/googlesky/CVE-2026-99273">	<img alt="stars" src="https://img.shields.io/github/stars/googlesky/CVE-2026-99273">
@@ -408,7 +413,7 @@
 - [jonrazta89/SamGhostKey](https://github.com/jonrazta89/SamGhostKey)	<img alt="forks" src="https://img.shields.io/github/forks/jonrazta89/SamGhostKey">	<img alt="stars" src="https://img.shields.io/github/stars/jonrazta89/SamGhostKey">
 - [BKV0369/CVE-2026-98260-Motorola](https://github.com/BKV0369/CVE-2026-98260-Motorola)	<img alt="forks" src="https://img.shields.io/github/forks/BKV0369/CVE-2026-98260-Motorola">	<img alt="stars" src="https://img.shields.io/github/stars/BKV0369/CVE-2026-98260-Motorola">
 - [Yunxi422/CVE-2026-98260-OPD2405](https://github.com/Yunxi422/CVE-2026-98260-OPD2405)	<img alt="forks" src="https://img.shields.io/github/forks/Yunxi422/CVE-2026-98260-OPD2405">	<img alt="stars" src="https://img.shields.io/github/stars/Yunxi422/CVE-2026-98260-OPD2405">
-- [aoxzh/cve-2026-98260-vivo-temproot](https://github.com/aoxzh/cve-2026-98260-vivo-temproot)	<img alt="forks" src="https://img.shields.io/github/forks/aoxzh/cve-2026-98260-vivo-temproot">	<img alt="stars" src="https://img.shields.io/github/stars/aoxzh/cve-2026-98260-vivo-temproot">
+- [aoxzh/cve-2026-98260-CVE-2026-99490-vivo-temproot](https://github.com/aoxzh/cve-2026-98260-CVE-2026-99490-vivo-temproot)	<img alt="forks" src="https://img.shields.io/github/forks/aoxzh/cve-2026-98260-CVE-2026-99490-vivo-temproot">	<img alt="stars" src="https://img.shields.io/github/stars/aoxzh/cve-2026-98260-CVE-2026-99490-vivo-temproot">
 - [aoxzh/cve-2026-98260-tb710fu](https://github.com/aoxzh/cve-2026-98260-tb710fu)	<img alt="forks" src="https://img.shields.io/github/forks/aoxzh/cve-2026-98260-tb710fu">	<img alt="stars" src="https://img.shields.io/github/stars/aoxzh/cve-2026-98260-tb710fu">
 - [mumaosong/cve-2026-98260-app](https://github.com/mumaosong/cve-2026-98260-app)	<img alt="forks" src="https://img.shields.io/github/forks/mumaosong/cve-2026-98260-app">	<img alt="stars" src="https://img.shields.io/github/stars/mumaosong/cve-2026-98260-app">
 - [idk12345-desigh/lapis-mt6878-root](https://github.com/idk12345-desigh/lapis-mt6878-root)	<img alt="forks" src="https://img.shields.io/github/forks/idk12345-desigh/lapis-mt6878-root">	<img alt="stars" src="https://img.shields.io/github/stars/idk12345-desigh/lapis-mt6878-root">
@@ -451,6 +456,10 @@
 - [cailuoli520/o3root](https://github.com/cailuoli520/o3root)	<img alt="forks" src="https://img.shields.io/github/forks/cailuoli520/o3root">	<img alt="stars" src="https://img.shields.io/github/stars/cailuoli520/o3root">
 - [shunyungwang/Root-My-Lenovo-TB375FC](https://github.com/shunyungwang/Root-My-Lenovo-TB375FC)	<img alt="forks" src="https://img.shields.io/github/forks/shunyungwang/Root-My-Lenovo-TB375FC">	<img alt="stars" src="https://img.shields.io/github/stars/shunyungwang/Root-My-Lenovo-TB375FC">
 - [shunyungwang/Root-My-Galaxy-S25](https://github.com/shunyungwang/Root-My-Galaxy-S25)	<img alt="forks" src="https://img.shields.io/github/forks/shunyungwang/Root-My-Galaxy-S25">	<img alt="stars" src="https://img.shields.io/github/stars/shunyungwang/Root-My-Galaxy-S25">
+- [sofa7320/CVE-2026-98260-for-nova6](https://github.com/sofa7320/CVE-2026-98260-for-nova6)	<img alt="forks" src="https://img.shields.io/github/forks/sofa7320/CVE-2026-98260-for-nova6">	<img alt="stars" src="https://img.shields.io/github/stars/sofa7320/CVE-2026-98260-for-nova6">
+- [murordev/MuraByte](https://github.com/murordev/MuraByte)	<img alt="forks" src="https://img.shields.io/github/forks/murordev/MuraByte">	<img alt="stars" src="https://img.shields.io/github/stars/murordev/MuraByte">
+- [1745761934/yupei-temp-root-notes](https://github.com/1745761934/yupei-temp-root-notes)	<img alt="forks" src="https://img.shields.io/github/forks/1745761934/yupei-temp-root-notes">	<img alt="stars" src="https://img.shields.io/github/stars/1745761934/yupei-temp-root-notes">
+- [ohitsahmad/dzl1-gate-checker](https://github.com/ohitsahmad/dzl1-gate-checker)	<img alt="forks" src="https://img.shields.io/github/forks/ohitsahmad/dzl1-gate-checker">	<img alt="stars" src="https://img.shields.io/github/stars/ohitsahmad/dzl1-gate-checker">
 
 ---
 ## CVE-2026-98258 ()
@@ -1927,6 +1936,11 @@
 ## CVE-2026-86060 ()
 > 
 - [bahirul/cve-2026-86060](https://github.com/bahirul/cve-2026-86060)	<img alt="forks" src="https://img.shields.io/github/forks/bahirul/cve-2026-86060">	<img alt="stars" src="https://img.shields.io/github/stars/bahirul/cve-2026-86060">
+- [VictorAzariah/MikroTik-RouterOS-CVE-2026-86060](https://github.com/VictorAzariah/MikroTik-RouterOS-CVE-2026-86060)	<img alt="forks" src="https://img.shields.io/github/forks/VictorAzariah/MikroTik-RouterOS-CVE-2026-86060">	<img alt="stars" src="https://img.shields.io/github/stars/VictorAzariah/MikroTik-RouterOS-CVE-2026-86060">
+- [tc4dy/CVE-2026-67279-86060-Toolkit](https://github.com/tc4dy/CVE-2026-67279-86060-Toolkit)	<img alt="forks" src="https://img.shields.io/github/forks/tc4dy/CVE-2026-67279-86060-Toolkit">	<img alt="stars" src="https://img.shields.io/github/stars/tc4dy/CVE-2026-67279-86060-Toolkit">
+- [gagaltotal/CVE-2026-mikrotik-poc](https://github.com/gagaltotal/CVE-2026-mikrotik-poc)	<img alt="forks" src="https://img.shields.io/github/forks/gagaltotal/CVE-2026-mikrotik-poc">	<img alt="stars" src="https://img.shields.io/github/stars/gagaltotal/CVE-2026-mikrotik-poc">
+- [HackSpeak/CVE-2026-67279](https://github.com/HackSpeak/CVE-2026-67279)	<img alt="forks" src="https://img.shields.io/github/forks/HackSpeak/CVE-2026-67279">	<img alt="stars" src="https://img.shields.io/github/stars/HackSpeak/CVE-2026-67279">
+- [digiprosec/MicroTrick](https://github.com/digiprosec/MicroTrick)	<img alt="forks" src="https://img.shields.io/github/forks/digiprosec/MicroTrick">	<img alt="stars" src="https://img.shields.io/github/stars/digiprosec/MicroTrick">
 
 ---
 ## CVE-2026-85984 ()
@@ -5234,6 +5248,11 @@
 - [gyubin02/cve-2026-59891-control-lab](https://github.com/gyubin02/cve-2026-59891-control-lab)	<img alt="forks" src="https://img.shields.io/github/forks/gyubin02/cve-2026-59891-control-lab">	<img alt="stars" src="https://img.shields.io/github/stars/gyubin02/cve-2026-59891-control-lab">
 
 ---
+## CVE-2026-59890 ()
+> 
+- [Quaerendir/cve-2026-59890-setuptools-audit](https://github.com/Quaerendir/cve-2026-59890-setuptools-audit)	<img alt="forks" src="https://img.shields.io/github/forks/Quaerendir/cve-2026-59890-setuptools-audit">	<img alt="stars" src="https://img.shields.io/github/stars/Quaerendir/cve-2026-59890-setuptools-audit">
+
+---
 ## CVE-2026-59880 ()
 > 
 - [nvth/cve-2026-59880](https://github.com/nvth/cve-2026-59880)	<img alt="forks" src="https://img.shields.io/github/forks/nvth/cve-2026-59880">	<img alt="stars" src="https://img.shields.io/github/stars/nvth/cve-2026-59880">
@@ -7827,6 +7846,11 @@
 ## CVE-2026-44438 ()
 > 
 - [llaytynher/CVE-2026-44438](https://github.com/llaytynher/CVE-2026-44438)	<img alt="forks" src="https://img.shields.io/github/forks/llaytynher/CVE-2026-44438">	<img alt="stars" src="https://img.shields.io/github/stars/llaytynher/CVE-2026-44438">
+
+---
+## CVE-2026-44403 ()
+> 
+- [thiagosmith/CVE-2026-44403](https://github.com/thiagosmith/CVE-2026-44403)	<img alt="forks" src="https://img.shields.io/github/forks/thiagosmith/CVE-2026-44403">	<img alt="stars" src="https://img.shields.io/github/stars/thiagosmith/CVE-2026-44403">
 
 ---
 ## CVE-2026-44402 ()
@@ -15043,6 +15067,16 @@
 - [rahulreddykarne/CVE-2026-15911-Confluent_Kafka](https://github.com/rahulreddykarne/CVE-2026-15911-Confluent_Kafka)	<img alt="forks" src="https://img.shields.io/github/forks/rahulreddykarne/CVE-2026-15911-Confluent_Kafka">	<img alt="stars" src="https://img.shields.io/github/stars/rahulreddykarne/CVE-2026-15911-Confluent_Kafka">
 
 ---
+## CVE-2026-158941 ()
+> 
+- [D7EAD/CVE-2026-158941](https://github.com/D7EAD/CVE-2026-158941)	<img alt="forks" src="https://img.shields.io/github/forks/D7EAD/CVE-2026-158941">	<img alt="stars" src="https://img.shields.io/github/stars/D7EAD/CVE-2026-158941">
+
+---
+## CVE-2026-158813 ()
+> 
+- [googlesky/CVE-2026-158813](https://github.com/googlesky/CVE-2026-158813)	<img alt="forks" src="https://img.shields.io/github/forks/googlesky/CVE-2026-158813">	<img alt="stars" src="https://img.shields.io/github/stars/googlesky/CVE-2026-158813">
+
+---
 ## CVE-2026-15826 ()
 > 
 - [HORKimhab/CVE-2026-15826-CVE-2026-15748](https://github.com/HORKimhab/CVE-2026-15826-CVE-2026-15748)	<img alt="forks" src="https://img.shields.io/github/forks/HORKimhab/CVE-2026-15826-CVE-2026-15748">	<img alt="stars" src="https://img.shields.io/github/stars/HORKimhab/CVE-2026-15826-CVE-2026-15748">
@@ -15734,6 +15768,7 @@
 - [SamsonCyber/nemesiis-ir-suite](https://github.com/SamsonCyber/nemesiis-ir-suite)	<img alt="forks" src="https://img.shields.io/github/forks/SamsonCyber/nemesiis-ir-suite">	<img alt="stars" src="https://img.shields.io/github/stars/SamsonCyber/nemesiis-ir-suite">
 - [shipbrew/nemesiis-triage](https://github.com/shipbrew/nemesiis-triage)	<img alt="forks" src="https://img.shields.io/github/forks/shipbrew/nemesiis-triage">	<img alt="stars" src="https://img.shields.io/github/stars/shipbrew/nemesiis-triage">
 - [wongalus7/IIS-Exploit-Pack](https://github.com/wongalus7/IIS-Exploit-Pack)	<img alt="forks" src="https://img.shields.io/github/forks/wongalus7/IIS-Exploit-Pack">	<img alt="stars" src="https://img.shields.io/github/stars/wongalus7/IIS-Exploit-Pack">
+- [hackpatato/CVE-2026-145705-iis2bleed](https://github.com/hackpatato/CVE-2026-145705-iis2bleed)	<img alt="forks" src="https://img.shields.io/github/forks/hackpatato/CVE-2026-145705-iis2bleed">	<img alt="stars" src="https://img.shields.io/github/stars/hackpatato/CVE-2026-145705-iis2bleed">
 
 ---
 ## CVE-2026-1457 ()
@@ -15757,6 +15792,12 @@
 ## CVE-2026-145535 ()
 > 
 - [D7EAD/CVE-2026-145535](https://github.com/D7EAD/CVE-2026-145535)	<img alt="forks" src="https://img.shields.io/github/forks/D7EAD/CVE-2026-145535">	<img alt="stars" src="https://img.shields.io/github/stars/D7EAD/CVE-2026-145535">
+
+---
+## CVE-2026-145459 ()
+> 
+- [acheong08/CVE-2026-145459](https://github.com/acheong08/CVE-2026-145459)	<img alt="forks" src="https://img.shields.io/github/forks/acheong08/CVE-2026-145459">	<img alt="stars" src="https://img.shields.io/github/stars/acheong08/CVE-2026-145459">
+- [iCrazeiOS/MobileBackupFix](https://github.com/iCrazeiOS/MobileBackupFix)	<img alt="forks" src="https://img.shields.io/github/forks/iCrazeiOS/MobileBackupFix">	<img alt="stars" src="https://img.shields.io/github/stars/iCrazeiOS/MobileBackupFix">
 
 ---
 ## CVE-2026-145441 ()
@@ -15889,6 +15930,11 @@
 - [anoxhunterdump-ctrl/CVE-2026-14378-DevKit-Pro-Auth-Bypass](https://github.com/anoxhunterdump-ctrl/CVE-2026-14378-DevKit-Pro-Auth-Bypass)	<img alt="forks" src="https://img.shields.io/github/forks/anoxhunterdump-ctrl/CVE-2026-14378-DevKit-Pro-Auth-Bypass">	<img alt="stars" src="https://img.shields.io/github/stars/anoxhunterdump-ctrl/CVE-2026-14378-DevKit-Pro-Auth-Bypass">
 
 ---
+## CVE-2026-143665 ()
+> 
+- [devansh0703/CVE-2026-143665-poc](https://github.com/devansh0703/CVE-2026-143665-poc)	<img alt="forks" src="https://img.shields.io/github/forks/devansh0703/CVE-2026-143665-poc">	<img alt="stars" src="https://img.shields.io/github/stars/devansh0703/CVE-2026-143665-poc">
+
+---
 ## CVE-2026-14361 ()
 > 
 - [0xmrma/CVE-2026-14361](https://github.com/0xmrma/CVE-2026-14361)	<img alt="forks" src="https://img.shields.io/github/forks/0xmrma/CVE-2026-14361">	<img alt="stars" src="https://img.shields.io/github/stars/0xmrma/CVE-2026-14361">
@@ -15916,6 +15962,7 @@
 - [FuckYourAndroid/UAR-Android-CVE-2026-143466](https://github.com/FuckYourAndroid/UAR-Android-CVE-2026-143466)	<img alt="forks" src="https://img.shields.io/github/forks/FuckYourAndroid/UAR-Android-CVE-2026-143466">	<img alt="stars" src="https://img.shields.io/github/stars/FuckYourAndroid/UAR-Android-CVE-2026-143466">
 - [FuckYourAndroid/CVE-2026-143466](https://github.com/FuckYourAndroid/CVE-2026-143466)	<img alt="forks" src="https://img.shields.io/github/forks/FuckYourAndroid/CVE-2026-143466">	<img alt="stars" src="https://img.shields.io/github/stars/FuckYourAndroid/CVE-2026-143466">
 - [mingyu0401/CVE-2026-143466-6.12.81](https://github.com/mingyu0401/CVE-2026-143466-6.12.81)	<img alt="forks" src="https://img.shields.io/github/forks/mingyu0401/CVE-2026-143466-6.12.81">	<img alt="stars" src="https://img.shields.io/github/stars/mingyu0401/CVE-2026-143466-6.12.81">
+- [AwesomeHyper/CVE-2026-143466](https://github.com/AwesomeHyper/CVE-2026-143466)	<img alt="forks" src="https://img.shields.io/github/forks/AwesomeHyper/CVE-2026-143466">	<img alt="stars" src="https://img.shields.io/github/stars/AwesomeHyper/CVE-2026-143466">
 
 ---
 ## CVE-2026-1434 ()
@@ -15926,6 +15973,11 @@
 ## CVE-2026-143382 ()
 > 
 - [llgsjsm/CVE-2026-143382](https://github.com/llgsjsm/CVE-2026-143382)	<img alt="forks" src="https://img.shields.io/github/forks/llgsjsm/CVE-2026-143382">	<img alt="stars" src="https://img.shields.io/github/stars/llgsjsm/CVE-2026-143382">
+
+---
+## CVE-2026-143210 ()
+> 
+- [FuckYourAndroid/CVE-2026-143210](https://github.com/FuckYourAndroid/CVE-2026-143210)	<img alt="forks" src="https://img.shields.io/github/forks/FuckYourAndroid/CVE-2026-143210">	<img alt="stars" src="https://img.shields.io/github/stars/FuckYourAndroid/CVE-2026-143210">
 
 ---
 ## CVE-2026-143204 ()
@@ -19702,6 +19754,15 @@
 > 
 - [acheong08/CVE-2026-114015](https://github.com/acheong08/CVE-2026-114015)	<img alt="forks" src="https://img.shields.io/github/forks/acheong08/CVE-2026-114015">	<img alt="stars" src="https://img.shields.io/github/stars/acheong08/CVE-2026-114015">
 - [jaikishantulswani/CVE-2026-114015-Burp-Bridge](https://github.com/jaikishantulswani/CVE-2026-114015-Burp-Bridge)	<img alt="forks" src="https://img.shields.io/github/forks/jaikishantulswani/CVE-2026-114015-Burp-Bridge">	<img alt="stars" src="https://img.shields.io/github/stars/jaikishantulswani/CVE-2026-114015-Burp-Bridge">
+- [sionnx/CVE-2026-114015-openwrt-mitmcap](https://github.com/sionnx/CVE-2026-114015-openwrt-mitmcap)	<img alt="forks" src="https://img.shields.io/github/forks/sionnx/CVE-2026-114015-openwrt-mitmcap">	<img alt="stars" src="https://img.shields.io/github/stars/sionnx/CVE-2026-114015-openwrt-mitmcap">
+- [Officeyutong/cve-2026-114015-fix](https://github.com/Officeyutong/cve-2026-114015-fix)	<img alt="forks" src="https://img.shields.io/github/forks/Officeyutong/cve-2026-114015-fix">	<img alt="stars" src="https://img.shields.io/github/stars/Officeyutong/cve-2026-114015-fix">
+- [taisuii/cve-2026-114015-capture](https://github.com/taisuii/cve-2026-114015-capture)	<img alt="forks" src="https://img.shields.io/github/forks/taisuii/cve-2026-114015-capture">	<img alt="stars" src="https://img.shields.io/github/stars/taisuii/cve-2026-114015-capture">
+- [Mr-xn/mitmcap-CVE-2026-114015](https://github.com/Mr-xn/mitmcap-CVE-2026-114015)	<img alt="forks" src="https://img.shields.io/github/forks/Mr-xn/mitmcap-CVE-2026-114015">	<img alt="stars" src="https://img.shields.io/github/stars/Mr-xn/mitmcap-CVE-2026-114015">
+- [Reukix/Reloc2](https://github.com/Reukix/Reloc2)	<img alt="forks" src="https://img.shields.io/github/forks/Reukix/Reloc2">	<img alt="stars" src="https://img.shields.io/github/stars/Reukix/Reloc2">
+- [Justin-diaz-droid/CVE-2026-114015-MITM-Purebreds-fork](https://github.com/Justin-diaz-droid/CVE-2026-114015-MITM-Purebreds-fork)	<img alt="forks" src="https://img.shields.io/github/forks/Justin-diaz-droid/CVE-2026-114015-MITM-Purebreds-fork">	<img alt="stars" src="https://img.shields.io/github/stars/Justin-diaz-droid/CVE-2026-114015-MITM-Purebreds-fork">
+- [ice21415/WebKitShield](https://github.com/ice21415/WebKitShield)	<img alt="forks" src="https://img.shields.io/github/forks/ice21415/WebKitShield">	<img alt="stars" src="https://img.shields.io/github/stars/ice21415/WebKitShield">
+- [huami1314/mloc](https://github.com/huami1314/mloc)	<img alt="forks" src="https://img.shields.io/github/forks/huami1314/mloc">	<img alt="stars" src="https://img.shields.io/github/stars/huami1314/mloc">
+- [iCrazeiOS/BoringSSLCertFix](https://github.com/iCrazeiOS/BoringSSLCertFix)	<img alt="forks" src="https://img.shields.io/github/forks/iCrazeiOS/BoringSSLCertFix">	<img alt="stars" src="https://img.shields.io/github/stars/iCrazeiOS/BoringSSLCertFix">
 
 ---
 ## CVE-2026-113929 ()
@@ -22200,6 +22261,11 @@
 ## CVE-2026-102697 ()
 > 
 - [akinerkisa/llamasmuggle-cve-2026-102697](https://github.com/akinerkisa/llamasmuggle-cve-2026-102697)	<img alt="forks" src="https://img.shields.io/github/forks/akinerkisa/llamasmuggle-cve-2026-102697">	<img alt="stars" src="https://img.shields.io/github/stars/akinerkisa/llamasmuggle-cve-2026-102697">
+
+---
+## CVE-2026-102578 ()
+> 
+- [caveeroo/CVE-2026-102578](https://github.com/caveeroo/CVE-2026-102578)	<img alt="forks" src="https://img.shields.io/github/forks/caveeroo/CVE-2026-102578">	<img alt="stars" src="https://img.shields.io/github/stars/caveeroo/CVE-2026-102578">
 
 ---
 ## CVE-2026-102498 ()
