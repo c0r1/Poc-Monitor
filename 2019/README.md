@@ -1877,6 +1877,11 @@ use after free.
 - [Fred12301/CVE-2019-2115-Pixel-2-2-XL](https://github.com/Fred12301/CVE-2019-2115-Pixel-2-2-XL)	<img alt="forks" src="https://img.shields.io/github/forks/Fred12301/CVE-2019-2115-Pixel-2-2-XL">	<img alt="stars" src="https://img.shields.io/github/stars/Fred12301/CVE-2019-2115-Pixel-2-2-XL">
 
 ---
+## CVE-2019-2107 ()
+> 
+- [CrackerCat/CVE-2019-2107](https://github.com/CrackerCat/CVE-2019-2107)	<img alt="forks" src="https://img.shields.io/github/forks/CrackerCat/CVE-2019-2107">	<img alt="stars" src="https://img.shields.io/github/stars/CrackerCat/CVE-2019-2107">
+
+---
 ## CVE-2019-20933 ()
 > 
 - [Dungsocool/CVE-2019-20933](https://github.com/Dungsocool/CVE-2019-20933)	<img alt="forks" src="https://img.shields.io/github/forks/Dungsocool/CVE-2019-20933">	<img alt="stars" src="https://img.shields.io/github/stars/Dungsocool/CVE-2019-20933">
@@ -2205,6 +2210,7 @@ use after free.
 - [menashe12346/CVE-2019-18935](https://github.com/menashe12346/CVE-2019-18935)	<img alt="forks" src="https://img.shields.io/github/forks/menashe12346/CVE-2019-18935">	<img alt="stars" src="https://img.shields.io/github/stars/menashe12346/CVE-2019-18935">
 - [alanbarret/CVE-2019-18935](https://github.com/alanbarret/CVE-2019-18935)	<img alt="forks" src="https://img.shields.io/github/forks/alanbarret/CVE-2019-18935">	<img alt="stars" src="https://img.shields.io/github/stars/alanbarret/CVE-2019-18935">
 - [piecar21/CVE-2019-18935](https://github.com/piecar21/CVE-2019-18935)	<img alt="forks" src="https://img.shields.io/github/forks/piecar21/CVE-2019-18935">	<img alt="stars" src="https://img.shields.io/github/stars/piecar21/CVE-2019-18935">
+- [Jammysk8/CVE-2019-18935](https://github.com/Jammysk8/CVE-2019-18935)	<img alt="forks" src="https://img.shields.io/github/forks/Jammysk8/CVE-2019-18935">	<img alt="stars" src="https://img.shields.io/github/stars/Jammysk8/CVE-2019-18935">
 
 ---
 ## CVE-2019-18901 (2020-03-02T16:15:00)

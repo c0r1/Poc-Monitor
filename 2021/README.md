@@ -1281,6 +1281,7 @@
 - [initconf/log4j](https://github.com/initconf/log4j)	<img alt="forks" src="https://img.shields.io/github/forks/initconf/log4j">	<img alt="stars" src="https://img.shields.io/github/stars/initconf/log4j">
 - [Sardrji/HTB-Threat-Hunting-DNS](https://github.com/Sardrji/HTB-Threat-Hunting-DNS)	<img alt="forks" src="https://img.shields.io/github/forks/Sardrji/HTB-Threat-Hunting-DNS">	<img alt="stars" src="https://img.shields.io/github/stars/Sardrji/HTB-Threat-Hunting-DNS">
 - [shenmi-666/load-kernel-module](https://github.com/shenmi-666/load-kernel-module)	<img alt="forks" src="https://img.shields.io/github/forks/shenmi-666/load-kernel-module">	<img alt="stars" src="https://img.shields.io/github/stars/shenmi-666/load-kernel-module">
+- [CrackerCat/CVE-2021-44228-Log4j-Payloads](https://github.com/CrackerCat/CVE-2021-44228-Log4j-Payloads)	<img alt="forks" src="https://img.shields.io/github/forks/CrackerCat/CVE-2021-44228-Log4j-Payloads">	<img alt="stars" src="https://img.shields.io/github/stars/CrackerCat/CVE-2021-44228-Log4j-Payloads">
 
 ---
 ## CVE-2021-44186 (2021-12-07T14:15:00)
@@ -2811,6 +2812,7 @@
 - [Sadia-tahir2309/Nuclei-Custom-Template](https://github.com/Sadia-tahir2309/Nuclei-Custom-Template)	<img alt="forks" src="https://img.shields.io/github/forks/Sadia-tahir2309/Nuclei-Custom-Template">	<img alt="stars" src="https://img.shields.io/github/stars/Sadia-tahir2309/Nuclei-Custom-Template">
 - [Bl00dr4yne/cve-2021-41773-lab](https://github.com/Bl00dr4yne/cve-2021-41773-lab)	<img alt="forks" src="https://img.shields.io/github/forks/Bl00dr4yne/cve-2021-41773-lab">	<img alt="stars" src="https://img.shields.io/github/stars/Bl00dr4yne/cve-2021-41773-lab">
 - [mkyUt321/cve-2021-41773-docker-demo](https://github.com/mkyUt321/cve-2021-41773-docker-demo)	<img alt="forks" src="https://img.shields.io/github/forks/mkyUt321/cve-2021-41773-docker-demo">	<img alt="stars" src="https://img.shields.io/github/stars/mkyUt321/cve-2021-41773-docker-demo">
+- [Sadia-tahir2309/nuclei-cve-2021-41773](https://github.com/Sadia-tahir2309/nuclei-cve-2021-41773)	<img alt="forks" src="https://img.shields.io/github/forks/Sadia-tahir2309/nuclei-cve-2021-41773">	<img alt="stars" src="https://img.shields.io/github/stars/Sadia-tahir2309/nuclei-cve-2021-41773">
 
 ---
 ## CVE-2021-41771 (2021-11-08T06:15:00)

@@ -507,6 +507,11 @@
 - [ylh440104/InfinityCore-Android-CVE-2026-97941](https://github.com/ylh440104/InfinityCore-Android-CVE-2026-97941)	<img alt="forks" src="https://img.shields.io/github/forks/ylh440104/InfinityCore-Android-CVE-2026-97941">	<img alt="stars" src="https://img.shields.io/github/stars/ylh440104/InfinityCore-Android-CVE-2026-97941">
 
 ---
+## CVE-2026-97935 ()
+> 
+- [fvhfn-ai/CVE-2026-97935](https://github.com/fvhfn-ai/CVE-2026-97935)	<img alt="forks" src="https://img.shields.io/github/forks/fvhfn-ai/CVE-2026-97935">	<img alt="stars" src="https://img.shields.io/github/stars/fvhfn-ai/CVE-2026-97935">
+
+---
 ## CVE-2026-9789 ()
 > 
 - [ugvxb/CVE-2026-9789](https://github.com/ugvxb/CVE-2026-9789)	<img alt="forks" src="https://img.shields.io/github/forks/ugvxb/CVE-2026-9789">	<img alt="stars" src="https://img.shields.io/github/stars/ugvxb/CVE-2026-9789">
@@ -15048,9 +15053,19 @@
 - [googlesky/CVE-2026-158251](https://github.com/googlesky/CVE-2026-158251)	<img alt="forks" src="https://img.shields.io/github/forks/googlesky/CVE-2026-158251">	<img alt="stars" src="https://img.shields.io/github/stars/googlesky/CVE-2026-158251">
 
 ---
+## CVE-2026-158243 ()
+> 
+- [googlesky/CVE-2026-158243](https://github.com/googlesky/CVE-2026-158243)	<img alt="forks" src="https://img.shields.io/github/forks/googlesky/CVE-2026-158243">	<img alt="stars" src="https://img.shields.io/github/stars/googlesky/CVE-2026-158243">
+
+---
 ## CVE-2026-1581 ()
 > 
 - [rootdirective-sec/CVE-2026-1581-Analysis-Lab](https://github.com/rootdirective-sec/CVE-2026-1581-Analysis-Lab)	<img alt="forks" src="https://img.shields.io/github/forks/rootdirective-sec/CVE-2026-1581-Analysis-Lab">	<img alt="stars" src="https://img.shields.io/github/stars/rootdirective-sec/CVE-2026-1581-Analysis-Lab">
+
+---
+## CVE-2026-157914 ()
+> 
+- [dinosn/CVE-2026-157914](https://github.com/dinosn/CVE-2026-157914)	<img alt="forks" src="https://img.shields.io/github/forks/dinosn/CVE-2026-157914">	<img alt="stars" src="https://img.shields.io/github/stars/dinosn/CVE-2026-157914">
 
 ---
 ## CVE-2026-15748 ()
@@ -16411,6 +16426,16 @@
 - [basesixtythree/B63-POC-CVE-2026-137827](https://github.com/basesixtythree/B63-POC-CVE-2026-137827)	<img alt="forks" src="https://img.shields.io/github/forks/basesixtythree/B63-POC-CVE-2026-137827">	<img alt="stars" src="https://img.shields.io/github/stars/basesixtythree/B63-POC-CVE-2026-137827">
 
 ---
+## CVE-2026-137824 ()
+> 
+- [st4inl3s5/CVE-2026-137824-Yordam-OPAC-SSRF](https://github.com/st4inl3s5/CVE-2026-137824-Yordam-OPAC-SSRF)	<img alt="forks" src="https://img.shields.io/github/forks/st4inl3s5/CVE-2026-137824-Yordam-OPAC-SSRF">	<img alt="stars" src="https://img.shields.io/github/stars/st4inl3s5/CVE-2026-137824-Yordam-OPAC-SSRF">
+
+---
+## CVE-2026-137819 ()
+> 
+- [st4inl3s5/CVE-2026-137819-Yordam-OPAC-REST-System-Record](https://github.com/st4inl3s5/CVE-2026-137819-Yordam-OPAC-REST-System-Record)	<img alt="forks" src="https://img.shields.io/github/forks/st4inl3s5/CVE-2026-137819-Yordam-OPAC-REST-System-Record">	<img alt="stars" src="https://img.shields.io/github/stars/st4inl3s5/CVE-2026-137819-Yordam-OPAC-REST-System-Record">
+
+---
 ## CVE-2026-13768 ()
 > 
 - [MichaelAdamGroberman/CVE-2026-13768](https://github.com/MichaelAdamGroberman/CVE-2026-13768)	<img alt="forks" src="https://img.shields.io/github/forks/MichaelAdamGroberman/CVE-2026-13768">	<img alt="stars" src="https://img.shields.io/github/stars/MichaelAdamGroberman/CVE-2026-13768">
@@ -17150,6 +17175,11 @@
 - [googlesky/CVE-2026-133624](https://github.com/googlesky/CVE-2026-133624)	<img alt="forks" src="https://img.shields.io/github/forks/googlesky/CVE-2026-133624">	<img alt="stars" src="https://img.shields.io/github/stars/googlesky/CVE-2026-133624">
 
 ---
+## CVE-2026-133614 ()
+> 
+- [st4inl3s5/CVE-2026-133614-Yordam-Medas-CWP-Bridge](https://github.com/st4inl3s5/CVE-2026-133614-Yordam-Medas-CWP-Bridge)	<img alt="forks" src="https://img.shields.io/github/forks/st4inl3s5/CVE-2026-133614-Yordam-Medas-CWP-Bridge">	<img alt="stars" src="https://img.shields.io/github/stars/st4inl3s5/CVE-2026-133614-Yordam-Medas-CWP-Bridge">
+
+---
 ## CVE-2026-13355 ()
 > 
 - [murrez/CVE-2026-13355](https://github.com/murrez/CVE-2026-13355)	<img alt="forks" src="https://img.shields.io/github/forks/murrez/CVE-2026-13355">	<img alt="stars" src="https://img.shields.io/github/stars/murrez/CVE-2026-13355">
@@ -17168,6 +17198,7 @@
 ## CVE-2026-133469 ()
 > 
 - [alpha-bet-404/CVE-2026-133469-Exploit](https://github.com/alpha-bet-404/CVE-2026-133469-Exploit)	<img alt="forks" src="https://img.shields.io/github/forks/alpha-bet-404/CVE-2026-133469-Exploit">	<img alt="stars" src="https://img.shields.io/github/stars/alpha-bet-404/CVE-2026-133469-Exploit">
+- [googlesky/CVE-2026-133469](https://github.com/googlesky/CVE-2026-133469)	<img alt="forks" src="https://img.shields.io/github/forks/googlesky/CVE-2026-133469">	<img alt="stars" src="https://img.shields.io/github/stars/googlesky/CVE-2026-133469">
 
 ---
 ## CVE-2026-133430 ()
@@ -17266,6 +17297,16 @@
 ## CVE-2026-133112 ()
 > 
 - [capivara-research/CVE-2026-133112](https://github.com/capivara-research/CVE-2026-133112)	<img alt="forks" src="https://img.shields.io/github/forks/capivara-research/CVE-2026-133112">	<img alt="stars" src="https://img.shields.io/github/stars/capivara-research/CVE-2026-133112">
+
+---
+## CVE-2026-133008 ()
+> 
+- [st4inl3s5/CVE-2026-133008-Yordam-Medas-File-Upload-RCE](https://github.com/st4inl3s5/CVE-2026-133008-Yordam-Medas-File-Upload-RCE)	<img alt="forks" src="https://img.shields.io/github/forks/st4inl3s5/CVE-2026-133008-Yordam-Medas-File-Upload-RCE">	<img alt="stars" src="https://img.shields.io/github/stars/st4inl3s5/CVE-2026-133008-Yordam-Medas-File-Upload-RCE">
+
+---
+## CVE-2026-132852 ()
+> 
+- [st4inl3s5/CVE-2026-132852-Yordam-Medas-Path-Traversal](https://github.com/st4inl3s5/CVE-2026-132852-Yordam-Medas-Path-Traversal)	<img alt="forks" src="https://img.shields.io/github/forks/st4inl3s5/CVE-2026-132852-Yordam-Medas-Path-Traversal">	<img alt="stars" src="https://img.shields.io/github/stars/st4inl3s5/CVE-2026-132852-Yordam-Medas-Path-Traversal">
 
 ---
 ## CVE-2026-132829 ()
@@ -18779,6 +18820,11 @@
 ## CVE-2026-120705 ()
 > 
 - [googlesky/CVE-2026-120705](https://github.com/googlesky/CVE-2026-120705)	<img alt="forks" src="https://img.shields.io/github/forks/googlesky/CVE-2026-120705">	<img alt="stars" src="https://img.shields.io/github/stars/googlesky/CVE-2026-120705">
+
+---
+## CVE-2026-120704 ()
+> 
+- [rimuruA1/CVE-2026-120704](https://github.com/rimuruA1/CVE-2026-120704)	<img alt="forks" src="https://img.shields.io/github/forks/rimuruA1/CVE-2026-120704">	<img alt="stars" src="https://img.shields.io/github/stars/rimuruA1/CVE-2026-120704">
 
 ---
 ## CVE-2026-120523 ()
