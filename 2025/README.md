@@ -8022,6 +8022,7 @@
 - [jigrit/CVE_Analysis](https://github.com/jigrit/CVE_Analysis)	<img alt="forks" src="https://img.shields.io/github/forks/jigrit/CVE_Analysis">	<img alt="stars" src="https://img.shields.io/github/stars/jigrit/CVE_Analysis">
 - [roock3t/CVE-2025-32463](https://github.com/roock3t/CVE-2025-32463)	<img alt="forks" src="https://img.shields.io/github/forks/roock3t/CVE-2025-32463">	<img alt="stars" src="https://img.shields.io/github/stars/roock3t/CVE-2025-32463">
 - [chenceyang/cve-2025-32463-presentation](https://github.com/chenceyang/cve-2025-32463-presentation)	<img alt="forks" src="https://img.shields.io/github/forks/chenceyang/cve-2025-32463-presentation">	<img alt="stars" src="https://img.shields.io/github/stars/chenceyang/cve-2025-32463-presentation">
+- [DeddCode31251/CVE-2025-32463-Sudo-Chroot-Privilege-Escalation.](https://github.com/DeddCode31251/CVE-2025-32463-Sudo-Chroot-Privilege-Escalation.)	<img alt="forks" src="https://img.shields.io/github/forks/DeddCode31251/CVE-2025-32463-Sudo-Chroot-Privilege-Escalation.">	<img alt="stars" src="https://img.shields.io/github/stars/DeddCode31251/CVE-2025-32463-Sudo-Chroot-Privilege-Escalation.">
 
 ---
 ## CVE-2025-32462 ()
