@@ -186,6 +186,8 @@
 - [Type010/tracing-cve-2026-99235](https://github.com/Type010/tracing-cve-2026-99235)	<img alt="forks" src="https://img.shields.io/github/forks/Type010/tracing-cve-2026-99235">	<img alt="stars" src="https://img.shields.io/github/stars/Type010/tracing-cve-2026-99235">
 - [xiaohainb666/cve-2026-99235-vivo6.12](https://github.com/xiaohainb666/cve-2026-99235-vivo6.12)	<img alt="forks" src="https://img.shields.io/github/forks/xiaohainb666/cve-2026-99235-vivo6.12">	<img alt="stars" src="https://img.shields.io/github/stars/xiaohainb666/cve-2026-99235-vivo6.12">
 - [MaheshSharan/CVE-2026-99235-Vivo-T3_Ultra](https://github.com/MaheshSharan/CVE-2026-99235-Vivo-T3_Ultra)	<img alt="forks" src="https://img.shields.io/github/forks/MaheshSharan/CVE-2026-99235-Vivo-T3_Ultra">	<img alt="stars" src="https://img.shields.io/github/stars/MaheshSharan/CVE-2026-99235-Vivo-T3_Ultra">
+- [xiaohainb666/railgun-app](https://github.com/xiaohainb666/railgun-app)	<img alt="forks" src="https://img.shields.io/github/forks/xiaohainb666/railgun-app">	<img alt="stars" src="https://img.shields.io/github/stars/xiaohainb666/railgun-app">
+- [Yukaneko520/RootMyZ9Turbo](https://github.com/Yukaneko520/RootMyZ9Turbo)	<img alt="forks" src="https://img.shields.io/github/forks/Yukaneko520/RootMyZ9Turbo">	<img alt="stars" src="https://img.shields.io/github/stars/Yukaneko520/RootMyZ9Turbo">
 
 ---
 ## CVE-2026-99233 ()
@@ -520,6 +522,7 @@
 ## CVE-2026-97935 ()
 > 
 - [fvhfn-ai/CVE-2026-97935](https://github.com/fvhfn-ai/CVE-2026-97935)	<img alt="forks" src="https://img.shields.io/github/forks/fvhfn-ai/CVE-2026-97935">	<img alt="stars" src="https://img.shields.io/github/stars/fvhfn-ai/CVE-2026-97935">
+- [AwesomeHyper/CVE-2026-97935](https://github.com/AwesomeHyper/CVE-2026-97935)	<img alt="forks" src="https://img.shields.io/github/forks/AwesomeHyper/CVE-2026-97935">	<img alt="stars" src="https://img.shields.io/github/stars/AwesomeHyper/CVE-2026-97935">
 
 ---
 ## CVE-2026-9789 ()
@@ -8359,6 +8362,7 @@
 - [heyang1743/JAD-AL80-CVE-2026-43499](https://github.com/heyang1743/JAD-AL80-CVE-2026-43499)	<img alt="forks" src="https://img.shields.io/github/forks/heyang1743/JAD-AL80-CVE-2026-43499">	<img alt="stars" src="https://img.shields.io/github/stars/heyang1743/JAD-AL80-CVE-2026-43499">
 - [PRTS168/nubia-Z40Pro-temproot](https://github.com/PRTS168/nubia-Z40Pro-temproot)	<img alt="forks" src="https://img.shields.io/github/forks/PRTS168/nubia-Z40Pro-temproot">	<img alt="stars" src="https://img.shields.io/github/stars/PRTS168/nubia-Z40Pro-temproot">
 - [kknong/KernelSU-WLZ-AN00](https://github.com/kknong/KernelSU-WLZ-AN00)	<img alt="forks" src="https://img.shields.io/github/forks/kknong/KernelSU-WLZ-AN00">	<img alt="stars" src="https://img.shields.io/github/stars/kknong/KernelSU-WLZ-AN00">
+- [zz1231me/ghostlock-a54x-CVE-2026-43499](https://github.com/zz1231me/ghostlock-a54x-CVE-2026-43499)	<img alt="forks" src="https://img.shields.io/github/forks/zz1231me/ghostlock-a54x-CVE-2026-43499">	<img alt="stars" src="https://img.shields.io/github/stars/zz1231me/ghostlock-a54x-CVE-2026-43499">
 
 ---
 ## CVE-2026-43494 ()
@@ -15096,6 +15100,11 @@
 ## CVE-2026-159417 ()
 > 
 - [googlesky/CVE-2026-159417](https://github.com/googlesky/CVE-2026-159417)	<img alt="forks" src="https://img.shields.io/github/forks/googlesky/CVE-2026-159417">	<img alt="stars" src="https://img.shields.io/github/stars/googlesky/CVE-2026-159417">
+
+---
+## CVE-2026-159278 ()
+> 
+- [googlesky/CVE-2026-159278](https://github.com/googlesky/CVE-2026-159278)	<img alt="forks" src="https://img.shields.io/github/forks/googlesky/CVE-2026-159278">	<img alt="stars" src="https://img.shields.io/github/stars/googlesky/CVE-2026-159278">
 
 ---
 ## CVE-2026-159159 ()
