@@ -3660,7 +3660,7 @@
 - [mac3d0/CVE-2021-4034-pwnkit](https://github.com/mac3d0/CVE-2021-4034-pwnkit)	<img alt="forks" src="https://img.shields.io/github/forks/mac3d0/CVE-2021-4034-pwnkit">	<img alt="stars" src="https://img.shields.io/github/stars/mac3d0/CVE-2021-4034-pwnkit">
 - [jeffmarlonmandela/CVE-2021-4034-PwnKit](https://github.com/jeffmarlonmandela/CVE-2021-4034-PwnKit)	<img alt="forks" src="https://img.shields.io/github/forks/jeffmarlonmandela/CVE-2021-4034-PwnKit">	<img alt="stars" src="https://img.shields.io/github/stars/jeffmarlonmandela/CVE-2021-4034-PwnKit">
 - [jeffmarlonmandela/CVE-2021-4034-PwnKit](https://github.com/jeffmarlonmandela/CVE-2021-4034-PwnKit)	<img alt="forks" src="https://img.shields.io/github/forks/jeffmarlonmandela/CVE-2021-4034-PwnKit">	<img alt="stars" src="https://img.shields.io/github/stars/jeffmarlonmandela/CVE-2021-4034-PwnKit">
-- [Pinkish-Warrior/local](https://github.com/Pinkish-Warrior/local)	<img alt="forks" src="https://img.shields.io/github/forks/Pinkish-Warrior/local">	<img alt="stars" src="https://img.shields.io/github/stars/Pinkish-Warrior/local">
+- [Pinkish-Warrior/pwnkit-privesc-writeup](https://github.com/Pinkish-Warrior/pwnkit-privesc-writeup)	<img alt="forks" src="https://img.shields.io/github/forks/Pinkish-Warrior/pwnkit-privesc-writeup">	<img alt="stars" src="https://img.shields.io/github/stars/Pinkish-Warrior/pwnkit-privesc-writeup">
 - [nicoibarburu/CVE-2021-4034](https://github.com/nicoibarburu/CVE-2021-4034)	<img alt="forks" src="https://img.shields.io/github/forks/nicoibarburu/CVE-2021-4034">	<img alt="stars" src="https://img.shields.io/github/stars/nicoibarburu/CVE-2021-4034">
 - [jeffmarlonmandela/CVE-2021-4034-PwnKit](https://github.com/jeffmarlonmandela/CVE-2021-4034-PwnKit)	<img alt="forks" src="https://img.shields.io/github/forks/jeffmarlonmandela/CVE-2021-4034-PwnKit">	<img alt="stars" src="https://img.shields.io/github/stars/jeffmarlonmandela/CVE-2021-4034-PwnKit">
 - [jeffmarlonmandela/CVE-2021-4034-PwnKit](https://github.com/jeffmarlonmandela/CVE-2021-4034-PwnKit)	<img alt="forks" src="https://img.shields.io/github/forks/jeffmarlonmandela/CVE-2021-4034-PwnKit">	<img alt="stars" src="https://img.shields.io/github/stars/jeffmarlonmandela/CVE-2021-4034-PwnKit">
@@ -3675,6 +3675,8 @@
 - [vukma25/CVE-2021-4034](https://github.com/vukma25/CVE-2021-4034)	<img alt="forks" src="https://img.shields.io/github/forks/vukma25/CVE-2021-4034">	<img alt="stars" src="https://img.shields.io/github/stars/vukma25/CVE-2021-4034">
 - [FDlucifer/Pwnkit-go](https://github.com/FDlucifer/Pwnkit-go)	<img alt="forks" src="https://img.shields.io/github/forks/FDlucifer/Pwnkit-go">	<img alt="stars" src="https://img.shields.io/github/stars/FDlucifer/Pwnkit-go">
 - [MarcelloMorettoni/CVE-2021-4034](https://github.com/MarcelloMorettoni/CVE-2021-4034)	<img alt="forks" src="https://img.shields.io/github/forks/MarcelloMorettoni/CVE-2021-4034">	<img alt="stars" src="https://img.shields.io/github/stars/MarcelloMorettoni/CVE-2021-4034">
+- [Kelnor/CVE-2021-4034_Verification](https://github.com/Kelnor/CVE-2021-4034_Verification)	<img alt="forks" src="https://img.shields.io/github/forks/Kelnor/CVE-2021-4034_Verification">	<img alt="stars" src="https://img.shields.io/github/stars/Kelnor/CVE-2021-4034_Verification">
+- [Lumyos/CVE-2021-40346](https://github.com/Lumyos/CVE-2021-40346)	<img alt="forks" src="https://img.shields.io/github/forks/Lumyos/CVE-2021-40346">	<img alt="stars" src="https://img.shields.io/github/stars/Lumyos/CVE-2021-40346">
 
 ---
 ## CVE-2021-40326 (2022-08-29T05:15:00)
