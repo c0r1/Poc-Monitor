@@ -847,6 +847,7 @@
 - [liaomilk/CVE-2025-69212-for-myself](https://github.com/liaomilk/CVE-2025-69212-for-myself)	<img alt="forks" src="https://img.shields.io/github/forks/liaomilk/CVE-2025-69212-for-myself">	<img alt="stars" src="https://img.shields.io/github/stars/liaomilk/CVE-2025-69212-for-myself">
 - [lolw0/OpenSTA-Exploit](https://github.com/lolw0/OpenSTA-Exploit)	<img alt="forks" src="https://img.shields.io/github/forks/lolw0/OpenSTA-Exploit">	<img alt="stars" src="https://img.shields.io/github/stars/lolw0/OpenSTA-Exploit">
 - [Pasindu-sd/CVE-2025-69212-Exploit](https://github.com/Pasindu-sd/CVE-2025-69212-Exploit)	<img alt="forks" src="https://img.shields.io/github/forks/Pasindu-sd/CVE-2025-69212-Exploit">	<img alt="stars" src="https://img.shields.io/github/stars/Pasindu-sd/CVE-2025-69212-Exploit">
+- [Amoru-Bek/CVE-2025-69212-POC](https://github.com/Amoru-Bek/CVE-2025-69212-POC)	<img alt="forks" src="https://img.shields.io/github/forks/Amoru-Bek/CVE-2025-69212-POC">	<img alt="stars" src="https://img.shields.io/github/stars/Amoru-Bek/CVE-2025-69212-POC">
 
 ---
 ## CVE-2025-69194 ()
@@ -4644,6 +4645,7 @@
 - [zuwasi/rsc-demo-dashboard](https://github.com/zuwasi/rsc-demo-dashboard)	<img alt="forks" src="https://img.shields.io/github/forks/zuwasi/rsc-demo-dashboard">	<img alt="stars" src="https://img.shields.io/github/stars/zuwasi/rsc-demo-dashboard">
 - [zuwasi/rsc-demo-storefront](https://github.com/zuwasi/rsc-demo-storefront)	<img alt="forks" src="https://img.shields.io/github/forks/zuwasi/rsc-demo-storefront">	<img alt="stars" src="https://img.shields.io/github/stars/zuwasi/rsc-demo-storefront">
 - [BxOne1/React2Shell-Post-Exploitation-Shenanigans](https://github.com/BxOne1/React2Shell-Post-Exploitation-Shenanigans)	<img alt="forks" src="https://img.shields.io/github/forks/BxOne1/React2Shell-Post-Exploitation-Shenanigans">	<img alt="stars" src="https://img.shields.io/github/stars/BxOne1/React2Shell-Post-Exploitation-Shenanigans">
+- [chadzaid/CVE-2025-55182-PoC](https://github.com/chadzaid/CVE-2025-55182-PoC)	<img alt="forks" src="https://img.shields.io/github/forks/chadzaid/CVE-2025-55182-PoC">	<img alt="stars" src="https://img.shields.io/github/stars/chadzaid/CVE-2025-55182-PoC">
 
 ---
 ## CVE-2025-55130 ()
