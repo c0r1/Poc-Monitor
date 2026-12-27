@@ -119,6 +119,7 @@
 - [aoxzh/cve-2026-98260-CVE-2026-99490-vivo-temproot](https://github.com/aoxzh/cve-2026-98260-CVE-2026-99490-vivo-temproot)	<img alt="forks" src="https://img.shields.io/github/forks/aoxzh/cve-2026-98260-CVE-2026-99490-vivo-temproot">	<img alt="stars" src="https://img.shields.io/github/stars/aoxzh/cve-2026-98260-CVE-2026-99490-vivo-temproot">
 - [lcx266/xiaojing-root](https://github.com/lcx266/xiaojing-root)	<img alt="forks" src="https://img.shields.io/github/forks/lcx266/xiaojing-root">	<img alt="stars" src="https://img.shields.io/github/stars/lcx266/xiaojing-root">
 - [bili2233-bili/cve-2026-99490-shizuku-root](https://github.com/bili2233-bili/cve-2026-99490-shizuku-root)	<img alt="forks" src="https://img.shields.io/github/forks/bili2233-bili/cve-2026-99490-shizuku-root">	<img alt="stars" src="https://img.shields.io/github/stars/bili2233-bili/cve-2026-99490-shizuku-root">
+- [carry1173567519/honor-ptp-rootone-three-channel](https://github.com/carry1173567519/honor-ptp-rootone-three-channel)	<img alt="forks" src="https://img.shields.io/github/forks/carry1173567519/honor-ptp-rootone-three-channel">	<img alt="stars" src="https://img.shields.io/github/stars/carry1173567519/honor-ptp-rootone-three-channel">
 
 ---
 ## CVE-2026-99489 ()
@@ -8418,6 +8419,7 @@
 - [67833672/LIO-AN00-KernelSU](https://github.com/67833672/LIO-AN00-KernelSU)	<img alt="forks" src="https://img.shields.io/github/forks/67833672/LIO-AN00-KernelSU">	<img alt="stars" src="https://img.shields.io/github/stars/67833672/LIO-AN00-KernelSU">
 - [asp345/pd1981-jailbreak](https://github.com/asp345/pd1981-jailbreak)	<img alt="forks" src="https://img.shields.io/github/forks/asp345/pd1981-jailbreak">	<img alt="stars" src="https://img.shields.io/github/stars/asp345/pd1981-jailbreak">
 - [LinkCo-null/ghostlock-rmx2051](https://github.com/LinkCo-null/ghostlock-rmx2051)	<img alt="forks" src="https://img.shields.io/github/forks/LinkCo-null/ghostlock-rmx2051">	<img alt="stars" src="https://img.shields.io/github/stars/LinkCo-null/ghostlock-rmx2051">
+- [janethan/CVE-2026-43499-root-KernelSU](https://github.com/janethan/CVE-2026-43499-root-KernelSU)	<img alt="forks" src="https://img.shields.io/github/forks/janethan/CVE-2026-43499-root-KernelSU">	<img alt="stars" src="https://img.shields.io/github/stars/janethan/CVE-2026-43499-root-KernelSU">
 
 ---
 ## CVE-2026-43494 ()
@@ -17710,6 +17712,11 @@
 ## CVE-2026-132658 ()
 > 
 - [cveForge/CVE-2026-132658](https://github.com/cveForge/CVE-2026-132658)	<img alt="forks" src="https://img.shields.io/github/forks/cveForge/CVE-2026-132658">	<img alt="stars" src="https://img.shields.io/github/stars/cveForge/CVE-2026-132658">
+
+---
+## CVE-2026-132566 ()
+> 
+- [Dannners/CVE-2026-132566_POC](https://github.com/Dannners/CVE-2026-132566_POC)	<img alt="forks" src="https://img.shields.io/github/forks/Dannners/CVE-2026-132566_POC">	<img alt="stars" src="https://img.shields.io/github/stars/Dannners/CVE-2026-132566_POC">
 
 ---
 ## CVE-2026-13249 ()
