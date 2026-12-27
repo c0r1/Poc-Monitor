@@ -848,6 +848,7 @@
 - [lolw0/OpenSTA-Exploit](https://github.com/lolw0/OpenSTA-Exploit)	<img alt="forks" src="https://img.shields.io/github/forks/lolw0/OpenSTA-Exploit">	<img alt="stars" src="https://img.shields.io/github/stars/lolw0/OpenSTA-Exploit">
 - [Pasindu-sd/CVE-2025-69212-Exploit](https://github.com/Pasindu-sd/CVE-2025-69212-Exploit)	<img alt="forks" src="https://img.shields.io/github/forks/Pasindu-sd/CVE-2025-69212-Exploit">	<img alt="stars" src="https://img.shields.io/github/stars/Pasindu-sd/CVE-2025-69212-Exploit">
 - [Amoru-Bek/CVE-2025-69212-POC](https://github.com/Amoru-Bek/CVE-2025-69212-POC)	<img alt="forks" src="https://img.shields.io/github/forks/Amoru-Bek/CVE-2025-69212-POC">	<img alt="stars" src="https://img.shields.io/github/stars/Amoru-Bek/CVE-2025-69212-POC">
+- [d0lf1/htb-enigma-poc](https://github.com/d0lf1/htb-enigma-poc)	<img alt="forks" src="https://img.shields.io/github/forks/d0lf1/htb-enigma-poc">	<img alt="stars" src="https://img.shields.io/github/stars/d0lf1/htb-enigma-poc">
 
 ---
 ## CVE-2025-69194 ()

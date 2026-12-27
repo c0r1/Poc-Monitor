@@ -15140,9 +15140,24 @@
 - [HELLBOY3110/cve-2026-16219-croogo-lab](https://github.com/HELLBOY3110/cve-2026-16219-croogo-lab)	<img alt="forks" src="https://img.shields.io/github/forks/HELLBOY3110/cve-2026-16219-croogo-lab">	<img alt="stars" src="https://img.shields.io/github/stars/HELLBOY3110/cve-2026-16219-croogo-lab">
 
 ---
+## CVE-2026-160584 ()
+> 
+- [superslop/CVE-2026-160584](https://github.com/superslop/CVE-2026-160584)	<img alt="forks" src="https://img.shields.io/github/forks/superslop/CVE-2026-160584">	<img alt="stars" src="https://img.shields.io/github/stars/superslop/CVE-2026-160584">
+
+---
 ## CVE-2026-160577 ()
 > 
 - [zapstiko/CVE-2026-160577](https://github.com/zapstiko/CVE-2026-160577)	<img alt="forks" src="https://img.shields.io/github/forks/zapstiko/CVE-2026-160577">	<img alt="stars" src="https://img.shields.io/github/stars/zapstiko/CVE-2026-160577">
+
+---
+## CVE-2026-160569 ()
+> 
+- [superslop/CVE-2026-160569](https://github.com/superslop/CVE-2026-160569)	<img alt="forks" src="https://img.shields.io/github/forks/superslop/CVE-2026-160569">	<img alt="stars" src="https://img.shields.io/github/stars/superslop/CVE-2026-160569">
+
+---
+## CVE-2026-160567 ()
+> 
+- [googlesky/CVE-2026-160567](https://github.com/googlesky/CVE-2026-160567)	<img alt="forks" src="https://img.shields.io/github/forks/googlesky/CVE-2026-160567">	<img alt="stars" src="https://img.shields.io/github/stars/googlesky/CVE-2026-160567">
 
 ---
 ## CVE-2026-160417 ()
@@ -15982,6 +15997,7 @@
 > 
 - [Sable-Research/CVE-2026-145717](https://github.com/Sable-Research/CVE-2026-145717)	<img alt="forks" src="https://img.shields.io/github/forks/Sable-Research/CVE-2026-145717">	<img alt="stars" src="https://img.shields.io/github/stars/Sable-Research/CVE-2026-145717">
 - [CaptainAI-Labs/BIG-IP-F5-CVE-2026-145717](https://github.com/CaptainAI-Labs/BIG-IP-F5-CVE-2026-145717)	<img alt="forks" src="https://img.shields.io/github/forks/CaptainAI-Labs/BIG-IP-F5-CVE-2026-145717">	<img alt="stars" src="https://img.shields.io/github/stars/CaptainAI-Labs/BIG-IP-F5-CVE-2026-145717">
+- [ashrafzaryouh/CVE-2026-145717](https://github.com/ashrafzaryouh/CVE-2026-145717)	<img alt="forks" src="https://img.shields.io/github/forks/ashrafzaryouh/CVE-2026-145717">	<img alt="stars" src="https://img.shields.io/github/stars/ashrafzaryouh/CVE-2026-145717">
 
 ---
 ## CVE-2026-145705 ()
@@ -16070,6 +16086,11 @@
 ## CVE-2026-145441 ()
 > 
 - [spencerzach70-sketch/cve-2026-145441-appleavd](https://github.com/spencerzach70-sketch/cve-2026-145441-appleavd)	<img alt="forks" src="https://img.shields.io/github/forks/spencerzach70-sketch/cve-2026-145441-appleavd">	<img alt="stars" src="https://img.shields.io/github/stars/spencerzach70-sketch/cve-2026-145441-appleavd">
+
+---
+## CVE-2026-145420 ()
+> 
+- [SpyGdev/CVE-2026-145420](https://github.com/SpyGdev/CVE-2026-145420)	<img alt="forks" src="https://img.shields.io/github/forks/SpyGdev/CVE-2026-145420">	<img alt="stars" src="https://img.shields.io/github/stars/SpyGdev/CVE-2026-145420">
 
 ---
 ## CVE-2026-145404 ()
