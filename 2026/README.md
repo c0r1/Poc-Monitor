@@ -15998,6 +15998,7 @@
 - [Sable-Research/CVE-2026-145717](https://github.com/Sable-Research/CVE-2026-145717)	<img alt="forks" src="https://img.shields.io/github/forks/Sable-Research/CVE-2026-145717">	<img alt="stars" src="https://img.shields.io/github/stars/Sable-Research/CVE-2026-145717">
 - [CaptainAI-Labs/BIG-IP-F5-CVE-2026-145717](https://github.com/CaptainAI-Labs/BIG-IP-F5-CVE-2026-145717)	<img alt="forks" src="https://img.shields.io/github/forks/CaptainAI-Labs/BIG-IP-F5-CVE-2026-145717">	<img alt="stars" src="https://img.shields.io/github/stars/CaptainAI-Labs/BIG-IP-F5-CVE-2026-145717">
 - [ashrafzaryouh/CVE-2026-145717](https://github.com/ashrafzaryouh/CVE-2026-145717)	<img alt="forks" src="https://img.shields.io/github/forks/ashrafzaryouh/CVE-2026-145717">	<img alt="stars" src="https://img.shields.io/github/stars/ashrafzaryouh/CVE-2026-145717">
+- [dinosn/CVE-2026-145717](https://github.com/dinosn/CVE-2026-145717)	<img alt="forks" src="https://img.shields.io/github/forks/dinosn/CVE-2026-145717">	<img alt="stars" src="https://img.shields.io/github/stars/dinosn/CVE-2026-145717">
 
 ---
 ## CVE-2026-145705 ()
@@ -16063,6 +16064,11 @@
 > 
 - [AmesianX/CVE-2026-145693-poc](https://github.com/AmesianX/CVE-2026-145693-poc)	<img alt="forks" src="https://img.shields.io/github/forks/AmesianX/CVE-2026-145693-poc">	<img alt="stars" src="https://img.shields.io/github/stars/AmesianX/CVE-2026-145693-poc">
 - [slabbdev/exchange-owa-cve-2026-145693](https://github.com/slabbdev/exchange-owa-cve-2026-145693)	<img alt="forks" src="https://img.shields.io/github/forks/slabbdev/exchange-owa-cve-2026-145693">	<img alt="stars" src="https://img.shields.io/github/stars/slabbdev/exchange-owa-cve-2026-145693">
+
+---
+## CVE-2026-145683 ()
+> 
+- [Dannners/CVE-2026-145683_POC](https://github.com/Dannners/CVE-2026-145683_POC)	<img alt="forks" src="https://img.shields.io/github/forks/Dannners/CVE-2026-145683_POC">	<img alt="stars" src="https://img.shields.io/github/stars/Dannners/CVE-2026-145683_POC">
 
 ---
 ## CVE-2026-145672 ()

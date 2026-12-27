@@ -2815,6 +2815,7 @@
 - [mkyUt321/cve-2021-41773-docker-demo](https://github.com/mkyUt321/cve-2021-41773-docker-demo)	<img alt="forks" src="https://img.shields.io/github/forks/mkyUt321/cve-2021-41773-docker-demo">	<img alt="stars" src="https://img.shields.io/github/stars/mkyUt321/cve-2021-41773-docker-demo">
 - [Sadia-tahir2309/nuclei-cve-2021-41773](https://github.com/Sadia-tahir2309/nuclei-cve-2021-41773)	<img alt="forks" src="https://img.shields.io/github/forks/Sadia-tahir2309/nuclei-cve-2021-41773">	<img alt="stars" src="https://img.shields.io/github/stars/Sadia-tahir2309/nuclei-cve-2021-41773">
 - [ilostmypassword/Melissae-Honeypot-Framework](https://github.com/ilostmypassword/Melissae-Honeypot-Framework)	<img alt="forks" src="https://img.shields.io/github/forks/ilostmypassword/Melissae-Honeypot-Framework">	<img alt="stars" src="https://img.shields.io/github/stars/ilostmypassword/Melissae-Honeypot-Framework">
+- [Fadiminuru05/apache-cve-2021-41773-lab](https://github.com/Fadiminuru05/apache-cve-2021-41773-lab)	<img alt="forks" src="https://img.shields.io/github/forks/Fadiminuru05/apache-cve-2021-41773-lab">	<img alt="stars" src="https://img.shields.io/github/stars/Fadiminuru05/apache-cve-2021-41773-lab">
 
 ---
 ## CVE-2021-41771 (2021-11-08T06:15:00)
