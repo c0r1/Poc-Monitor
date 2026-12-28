@@ -10780,6 +10780,7 @@
 - [ill-deed/Cisco-CVE-2025-20281-illdeed](https://github.com/ill-deed/Cisco-CVE-2025-20281-illdeed)	<img alt="forks" src="https://img.shields.io/github/forks/ill-deed/Cisco-CVE-2025-20281-illdeed">	<img alt="stars" src="https://img.shields.io/github/stars/ill-deed/Cisco-CVE-2025-20281-illdeed">
 - [B1ack4sh/Blackash-CVE-2025-20281](https://github.com/B1ack4sh/Blackash-CVE-2025-20281)	<img alt="forks" src="https://img.shields.io/github/forks/B1ack4sh/Blackash-CVE-2025-20281">	<img alt="stars" src="https://img.shields.io/github/stars/B1ack4sh/Blackash-CVE-2025-20281">
 - [Jonathan1010/CVE-2025-20281](https://github.com/Jonathan1010/CVE-2025-20281)	<img alt="forks" src="https://img.shields.io/github/forks/Jonathan1010/CVE-2025-20281">	<img alt="stars" src="https://img.shields.io/github/stars/Jonathan1010/CVE-2025-20281">
+- [mister-utka/CVE-2025-20281-PoC](https://github.com/mister-utka/CVE-2025-20281-PoC)	<img alt="forks" src="https://img.shields.io/github/forks/mister-utka/CVE-2025-20281-PoC">	<img alt="stars" src="https://img.shields.io/github/stars/mister-utka/CVE-2025-20281-PoC">
 
 ---
 ## CVE-2025-20260 ()
