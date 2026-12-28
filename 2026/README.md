@@ -15140,6 +15140,16 @@
 - [HELLBOY3110/cve-2026-16219-croogo-lab](https://github.com/HELLBOY3110/cve-2026-16219-croogo-lab)	<img alt="forks" src="https://img.shields.io/github/forks/HELLBOY3110/cve-2026-16219-croogo-lab">	<img alt="stars" src="https://img.shields.io/github/stars/HELLBOY3110/cve-2026-16219-croogo-lab">
 
 ---
+## CVE-2026-160639 ()
+> 
+- [googlesky/CVE-2026-160639](https://github.com/googlesky/CVE-2026-160639)	<img alt="forks" src="https://img.shields.io/github/forks/googlesky/CVE-2026-160639">	<img alt="stars" src="https://img.shields.io/github/stars/googlesky/CVE-2026-160639">
+
+---
+## CVE-2026-160591 ()
+> 
+- [superslop/CVE-2026-160591](https://github.com/superslop/CVE-2026-160591)	<img alt="forks" src="https://img.shields.io/github/forks/superslop/CVE-2026-160591">	<img alt="stars" src="https://img.shields.io/github/stars/superslop/CVE-2026-160591">
+
+---
 ## CVE-2026-160584 ()
 > 
 - [superslop/CVE-2026-160584](https://github.com/superslop/CVE-2026-160584)	<img alt="forks" src="https://img.shields.io/github/forks/superslop/CVE-2026-160584">	<img alt="stars" src="https://img.shields.io/github/stars/superslop/CVE-2026-160584">
@@ -22263,6 +22273,11 @@
 ## CVE-2026-105481 ()
 > 
 - [completetech-security/node-cve-2026-105481-check](https://github.com/completetech-security/node-cve-2026-105481-check)	<img alt="forks" src="https://img.shields.io/github/forks/completetech-security/node-cve-2026-105481-check">	<img alt="stars" src="https://img.shields.io/github/stars/completetech-security/node-cve-2026-105481-check">
+
+---
+## CVE-2026-105478 ()
+> 
+- [suce0155/CVE-2026-105478](https://github.com/suce0155/CVE-2026-105478)	<img alt="forks" src="https://img.shields.io/github/forks/suce0155/CVE-2026-105478">	<img alt="stars" src="https://img.shields.io/github/stars/suce0155/CVE-2026-105478">
 
 ---
 ## CVE-2026-105445 ()
