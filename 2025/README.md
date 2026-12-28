@@ -4647,6 +4647,7 @@
 - [zuwasi/rsc-demo-storefront](https://github.com/zuwasi/rsc-demo-storefront)	<img alt="forks" src="https://img.shields.io/github/forks/zuwasi/rsc-demo-storefront">	<img alt="stars" src="https://img.shields.io/github/stars/zuwasi/rsc-demo-storefront">
 - [BxOne1/React2Shell-Post-Exploitation-Shenanigans](https://github.com/BxOne1/React2Shell-Post-Exploitation-Shenanigans)	<img alt="forks" src="https://img.shields.io/github/forks/BxOne1/React2Shell-Post-Exploitation-Shenanigans">	<img alt="stars" src="https://img.shields.io/github/stars/BxOne1/React2Shell-Post-Exploitation-Shenanigans">
 - [chadzaid/CVE-2025-55182-PoC](https://github.com/chadzaid/CVE-2025-55182-PoC)	<img alt="forks" src="https://img.shields.io/github/forks/chadzaid/CVE-2025-55182-PoC">	<img alt="stars" src="https://img.shields.io/github/stars/chadzaid/CVE-2025-55182-PoC">
+- [securityhamzariaz/React2Shell-CVE-2025-55182](https://github.com/securityhamzariaz/React2Shell-CVE-2025-55182)	<img alt="forks" src="https://img.shields.io/github/forks/securityhamzariaz/React2Shell-CVE-2025-55182">	<img alt="stars" src="https://img.shields.io/github/stars/securityhamzariaz/React2Shell-CVE-2025-55182">
 
 ---
 ## CVE-2025-55130 ()
@@ -7688,6 +7689,11 @@
 > 
 - [MrjHaxcore/CVE-2025-34077](https://github.com/MrjHaxcore/CVE-2025-34077)	<img alt="forks" src="https://img.shields.io/github/forks/MrjHaxcore/CVE-2025-34077">	<img alt="stars" src="https://img.shields.io/github/stars/MrjHaxcore/CVE-2025-34077">
 - [0xgh057r3c0n/CVE-2025-34077](https://github.com/0xgh057r3c0n/CVE-2025-34077)	<img alt="forks" src="https://img.shields.io/github/forks/0xgh057r3c0n/CVE-2025-34077">	<img alt="stars" src="https://img.shields.io/github/stars/0xgh057r3c0n/CVE-2025-34077">
+
+---
+## CVE-2025-34073 ()
+> 
+- [Anirudh958/CVE-2025-34073](https://github.com/Anirudh958/CVE-2025-34073)	<img alt="forks" src="https://img.shields.io/github/forks/Anirudh958/CVE-2025-34073">	<img alt="stars" src="https://img.shields.io/github/stars/Anirudh958/CVE-2025-34073">
 
 ---
 ## CVE-2025-34071 ()
