@@ -1871,6 +1871,7 @@ use after free.
 - [PerDaw/CVE-2019-2215-Samsung-SM-G930F](https://github.com/PerDaw/CVE-2019-2215-Samsung-SM-G930F)	<img alt="forks" src="https://img.shields.io/github/forks/PerDaw/CVE-2019-2215-Samsung-SM-G930F">	<img alt="stars" src="https://img.shields.io/github/stars/PerDaw/CVE-2019-2215-Samsung-SM-G930F">
 - [wzjwzjsd/cve-2019-2215-sagit-temp-root](https://github.com/wzjwzjsd/cve-2019-2215-sagit-temp-root)	<img alt="forks" src="https://img.shields.io/github/forks/wzjwzjsd/cve-2019-2215-sagit-temp-root">	<img alt="stars" src="https://img.shields.io/github/stars/wzjwzjsd/cve-2019-2215-sagit-temp-root">
 - [lyzyyds66/mi-max2-cve-2019-2215](https://github.com/lyzyyds66/mi-max2-cve-2019-2215)	<img alt="forks" src="https://img.shields.io/github/forks/lyzyyds66/mi-max2-cve-2019-2215">	<img alt="stars" src="https://img.shields.io/github/stars/lyzyyds66/mi-max2-cve-2019-2215">
+- [KanameRana0222/xperia-xzs-cve-2019-2215-temproot](https://github.com/KanameRana0222/xperia-xzs-cve-2019-2215-temproot)	<img alt="forks" src="https://img.shields.io/github/forks/KanameRana0222/xperia-xzs-cve-2019-2215-temproot">	<img alt="stars" src="https://img.shields.io/github/stars/KanameRana0222/xperia-xzs-cve-2019-2215-temproot">
 
 ---
 ## CVE-2019-2181 ()
