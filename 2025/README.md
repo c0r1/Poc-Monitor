@@ -4861,6 +4861,7 @@
 - [Riquelme54322/CVE-2025-5419](https://github.com/Riquelme54322/CVE-2025-5419)	<img alt="forks" src="https://img.shields.io/github/forks/Riquelme54322/CVE-2025-5419">	<img alt="stars" src="https://img.shields.io/github/stars/Riquelme54322/CVE-2025-5419">
 - [Riquelme54322/riquelme54322.github.io](https://github.com/Riquelme54322/riquelme54322.github.io)	<img alt="forks" src="https://img.shields.io/github/forks/Riquelme54322/riquelme54322.github.io">	<img alt="stars" src="https://img.shields.io/github/stars/Riquelme54322/riquelme54322.github.io">
 - [dexteon/cve-2025-5419-poc](https://github.com/dexteon/cve-2025-5419-poc)	<img alt="forks" src="https://img.shields.io/github/forks/dexteon/cve-2025-5419-poc">	<img alt="stars" src="https://img.shields.io/github/stars/dexteon/cve-2025-5419-poc">
+- [himazawa/CVE-2025-5419](https://github.com/himazawa/CVE-2025-5419)	<img alt="forks" src="https://img.shields.io/github/forks/himazawa/CVE-2025-5419">	<img alt="stars" src="https://img.shields.io/github/stars/himazawa/CVE-2025-5419">
 
 ---
 ## CVE-2025-54136 ()
