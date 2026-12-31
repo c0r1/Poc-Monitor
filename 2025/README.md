@@ -5922,6 +5922,7 @@
 - [V0idW1re/HTB-Pterodactyl-Writeup](https://github.com/V0idW1re/HTB-Pterodactyl-Writeup)	<img alt="forks" src="https://img.shields.io/github/forks/V0idW1re/HTB-Pterodactyl-Writeup">	<img alt="stars" src="https://img.shields.io/github/stars/V0idW1re/HTB-Pterodactyl-Writeup">
 - [symphony2colour/HTB-Pterodactyl-RCE-CVE-2025-49132](https://github.com/symphony2colour/HTB-Pterodactyl-RCE-CVE-2025-49132)	<img alt="forks" src="https://img.shields.io/github/forks/symphony2colour/HTB-Pterodactyl-RCE-CVE-2025-49132">	<img alt="stars" src="https://img.shields.io/github/stars/symphony2colour/HTB-Pterodactyl-RCE-CVE-2025-49132">
 - [vimmwy/CVE-2025-49132](https://github.com/vimmwy/CVE-2025-49132)	<img alt="forks" src="https://img.shields.io/github/forks/vimmwy/CVE-2025-49132">	<img alt="stars" src="https://img.shields.io/github/stars/vimmwy/CVE-2025-49132">
+- [rippsec/CVE-2025-49132-PHP-PEAR](https://github.com/rippsec/CVE-2025-49132-PHP-PEAR)	<img alt="forks" src="https://img.shields.io/github/forks/rippsec/CVE-2025-49132-PHP-PEAR">	<img alt="stars" src="https://img.shields.io/github/stars/rippsec/CVE-2025-49132-PHP-PEAR">
 
 ---
 ## CVE-2025-49131 ()
@@ -9892,6 +9893,7 @@
 - [endusdksla/xwiki-cve-2025-24893](https://github.com/endusdksla/xwiki-cve-2025-24893)	<img alt="forks" src="https://img.shields.io/github/forks/endusdksla/xwiki-cve-2025-24893">	<img alt="stars" src="https://img.shields.io/github/stars/endusdksla/xwiki-cve-2025-24893">
 - [MattiaCervelli/CVE-2025-24893_Analysis](https://github.com/MattiaCervelli/CVE-2025-24893_Analysis)	<img alt="forks" src="https://img.shields.io/github/forks/MattiaCervelli/CVE-2025-24893_Analysis">	<img alt="stars" src="https://img.shields.io/github/stars/MattiaCervelli/CVE-2025-24893_Analysis">
 - [Jonathan1010/CVE-2025-24893](https://github.com/Jonathan1010/CVE-2025-24893)	<img alt="forks" src="https://img.shields.io/github/forks/Jonathan1010/CVE-2025-24893">	<img alt="stars" src="https://img.shields.io/github/stars/Jonathan1010/CVE-2025-24893">
+- [rippsec/CVE-2025-24893-XWiki-SSTI-RCE](https://github.com/rippsec/CVE-2025-24893-XWiki-SSTI-RCE)	<img alt="forks" src="https://img.shields.io/github/forks/rippsec/CVE-2025-24893-XWiki-SSTI-RCE">	<img alt="stars" src="https://img.shields.io/github/stars/rippsec/CVE-2025-24893-XWiki-SSTI-RCE">
 
 ---
 ## CVE-2025-24813 ()
