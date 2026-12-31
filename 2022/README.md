@@ -36701,6 +36701,7 @@ The ping process runs in a capability mode sandbox on all affected versions of 
 - [smallcat9612/CVE-2022-0492-Docker-Breakout-Checker-and-PoC](https://github.com/smallcat9612/CVE-2022-0492-Docker-Breakout-Checker-and-PoC)	<img alt="forks" src="https://img.shields.io/github/forks/smallcat9612/CVE-2022-0492-Docker-Breakout-Checker-and-PoC">	<img alt="stars" src="https://img.shields.io/github/stars/smallcat9612/CVE-2022-0492-Docker-Breakout-Checker-and-PoC">
 - [Perimora/cve_2022_0492](https://github.com/Perimora/cve_2022_0492)	<img alt="forks" src="https://img.shields.io/github/forks/Perimora/cve_2022_0492">	<img alt="stars" src="https://img.shields.io/github/stars/Perimora/cve_2022_0492">
 - [bb33bb/CVE-2022-0492](https://github.com/bb33bb/CVE-2022-0492)	<img alt="forks" src="https://img.shields.io/github/forks/bb33bb/CVE-2022-0492">	<img alt="stars" src="https://img.shields.io/github/stars/bb33bb/CVE-2022-0492">
+- [Frank-lab-hash/syssec-lab4-cve-2022-0492](https://github.com/Frank-lab-hash/syssec-lab4-cve-2022-0492)	<img alt="forks" src="https://img.shields.io/github/forks/Frank-lab-hash/syssec-lab4-cve-2022-0492">	<img alt="stars" src="https://img.shields.io/github/stars/Frank-lab-hash/syssec-lab4-cve-2022-0492">
 
 ---
 ## CVE-2022-0482 (2022-03-09T11:15:00)
