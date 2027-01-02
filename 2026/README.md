@@ -489,6 +489,10 @@
 - [GetLogBy/HNMTN-Q-Jailbreak](https://github.com/GetLogBy/HNMTN-Q-Jailbreak)	<img alt="forks" src="https://img.shields.io/github/forks/GetLogBy/HNMTN-Q-Jailbreak">	<img alt="stars" src="https://img.shields.io/github/stars/GetLogBy/HNMTN-Q-Jailbreak">
 - [OswaldBrown/Root-OnePlusAce5Racing-Edition-Using-CVE-2026-98260](https://github.com/OswaldBrown/Root-OnePlusAce5Racing-Edition-Using-CVE-2026-98260)	<img alt="forks" src="https://img.shields.io/github/forks/OswaldBrown/Root-OnePlusAce5Racing-Edition-Using-CVE-2026-98260">	<img alt="stars" src="https://img.shields.io/github/stars/OswaldBrown/Root-OnePlusAce5Racing-Edition-Using-CVE-2026-98260">
 - [JJJJCG/sm-f7410-temp-root](https://github.com/JJJJCG/sm-f7410-temp-root)	<img alt="forks" src="https://img.shields.io/github/forks/JJJJCG/sm-f7410-temp-root">	<img alt="stars" src="https://img.shields.io/github/stars/JJJJCG/sm-f7410-temp-root">
+- [anxi78/CVE-2026-98260-OPD2501-6172](https://github.com/anxi78/CVE-2026-98260-OPD2501-6172)	<img alt="forks" src="https://img.shields.io/github/forks/anxi78/CVE-2026-98260-OPD2501-6172">	<img alt="stars" src="https://img.shields.io/github/stars/anxi78/CVE-2026-98260-OPD2501-6172">
+- [asd75399/HAN-Root-Magic5](https://github.com/asd75399/HAN-Root-Magic5)	<img alt="forks" src="https://img.shields.io/github/forks/asd75399/HAN-Root-Magic5">	<img alt="stars" src="https://img.shields.io/github/stars/asd75399/HAN-Root-Magic5">
+- [windowsclean/iQOO-Z10x-temproot](https://github.com/windowsclean/iQOO-Z10x-temproot)	<img alt="forks" src="https://img.shields.io/github/forks/windowsclean/iQOO-Z10x-temproot">	<img alt="stars" src="https://img.shields.io/github/stars/windowsclean/iQOO-Z10x-temproot">
+- [ProofPage/Root-My-Galaxy-Payloads](https://github.com/ProofPage/Root-My-Galaxy-Payloads)	<img alt="forks" src="https://img.shields.io/github/forks/ProofPage/Root-My-Galaxy-Payloads">	<img alt="stars" src="https://img.shields.io/github/stars/ProofPage/Root-My-Galaxy-Payloads">
 
 ---
 ## CVE-2026-98258 ()
@@ -7748,6 +7752,7 @@
 - [Neccie/YellowKey-Bitlocker-CVE-2026-45585](https://github.com/Neccie/YellowKey-Bitlocker-CVE-2026-45585)	<img alt="forks" src="https://img.shields.io/github/forks/Neccie/YellowKey-Bitlocker-CVE-2026-45585">	<img alt="stars" src="https://img.shields.io/github/stars/Neccie/YellowKey-Bitlocker-CVE-2026-45585">
 - [sinhalese-congocopal6379/YellowKey-BitLocker-CVE-2026-45585](https://github.com/sinhalese-congocopal6379/YellowKey-BitLocker-CVE-2026-45585)	<img alt="forks" src="https://img.shields.io/github/forks/sinhalese-congocopal6379/YellowKey-BitLocker-CVE-2026-45585">	<img alt="stars" src="https://img.shields.io/github/stars/sinhalese-congocopal6379/YellowKey-BitLocker-CVE-2026-45585">
 - [sinhalese-congocopal6379/sinhalese-congocopal6379.github.io](https://github.com/sinhalese-congocopal6379/sinhalese-congocopal6379.github.io)	<img alt="forks" src="https://img.shields.io/github/forks/sinhalese-congocopal6379/sinhalese-congocopal6379.github.io">	<img alt="stars" src="https://img.shields.io/github/stars/sinhalese-congocopal6379/sinhalese-congocopal6379.github.io">
+- [YellowKey-Bit-Locker/YellowKey-BitLocker-CVE-2026-45585](https://github.com/YellowKey-Bit-Locker/YellowKey-BitLocker-CVE-2026-45585)	<img alt="forks" src="https://img.shields.io/github/forks/YellowKey-Bit-Locker/YellowKey-BitLocker-CVE-2026-45585">	<img alt="stars" src="https://img.shields.io/github/stars/YellowKey-Bit-Locker/YellowKey-BitLocker-CVE-2026-45585">
 
 ---
 ## CVE-2026-45584 ()
@@ -15877,6 +15882,11 @@
 - [googlesky/CVE-2026-156554](https://github.com/googlesky/CVE-2026-156554)	<img alt="forks" src="https://img.shields.io/github/forks/googlesky/CVE-2026-156554">	<img alt="stars" src="https://img.shields.io/github/stars/googlesky/CVE-2026-156554">
 
 ---
+## CVE-2026-156503 ()
+> 
+- [dan-codeScript/CVE-2026-156503](https://github.com/dan-codeScript/CVE-2026-156503)	<img alt="forks" src="https://img.shields.io/github/forks/dan-codeScript/CVE-2026-156503">	<img alt="stars" src="https://img.shields.io/github/stars/dan-codeScript/CVE-2026-156503">
+
+---
 ## CVE-2026-156489 ()
 > 
 - [wioui/logfire-CVE-2026-156489-exploit-provefinch](https://github.com/wioui/logfire-CVE-2026-156489-exploit-provefinch)	<img alt="forks" src="https://img.shields.io/github/forks/wioui/logfire-CVE-2026-156489-exploit-provefinch">	<img alt="stars" src="https://img.shields.io/github/stars/wioui/logfire-CVE-2026-156489-exploit-provefinch">
@@ -19850,6 +19860,11 @@
 - [rimuruA1/CVE-2026-120704](https://github.com/rimuruA1/CVE-2026-120704)	<img alt="forks" src="https://img.shields.io/github/forks/rimuruA1/CVE-2026-120704">	<img alt="stars" src="https://img.shields.io/github/stars/rimuruA1/CVE-2026-120704">
 
 ---
+## CVE-2026-120674 ()
+> 
+- [FaLLenSKiLL1/CVE-2026-120674](https://github.com/FaLLenSKiLL1/CVE-2026-120674)	<img alt="forks" src="https://img.shields.io/github/forks/FaLLenSKiLL1/CVE-2026-120674">	<img alt="stars" src="https://img.shields.io/github/stars/FaLLenSKiLL1/CVE-2026-120674">
+
+---
 ## CVE-2026-120523 ()
 > 
 - [im0xfay/CVE-2026-120523](https://github.com/im0xfay/CVE-2026-120523)	<img alt="forks" src="https://img.shields.io/github/forks/im0xfay/CVE-2026-120523">	<img alt="stars" src="https://img.shields.io/github/stars/im0xfay/CVE-2026-120523">
@@ -20643,6 +20658,7 @@
 - [shanon00/CVE-2026-114938-poc](https://github.com/shanon00/CVE-2026-114938-poc)	<img alt="forks" src="https://img.shields.io/github/forks/shanon00/CVE-2026-114938-poc">	<img alt="stars" src="https://img.shields.io/github/stars/shanon00/CVE-2026-114938-poc">
 - [CG-Security/java4shell-audit-tools](https://github.com/CG-Security/java4shell-audit-tools)	<img alt="forks" src="https://img.shields.io/github/forks/CG-Security/java4shell-audit-tools">	<img alt="stars" src="https://img.shields.io/github/stars/CG-Security/java4shell-audit-tools">
 - [SharpIceX/CVE-2026-114938](https://github.com/SharpIceX/CVE-2026-114938)	<img alt="forks" src="https://img.shields.io/github/forks/SharpIceX/CVE-2026-114938">	<img alt="stars" src="https://img.shields.io/github/stars/SharpIceX/CVE-2026-114938">
+- [minasemengesha/java4shell-analysis](https://github.com/minasemengesha/java4shell-analysis)	<img alt="forks" src="https://img.shields.io/github/forks/minasemengesha/java4shell-analysis">	<img alt="stars" src="https://img.shields.io/github/stars/minasemengesha/java4shell-analysis">
 
 ---
 ## CVE-2026-114820 ()
